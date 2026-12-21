@@ -1,0 +1,14 @@
+{
+  "game_date": "1997-07-16",
+  "run": "doncaster-pilot-1",
+  "source_revision": "bea8beffcc77ad54f6ce27187d1610645e29ed2c",
+  "player_count": 5000,
+  "club_count": 2085,
+  "division3_rows": 0,
+  "doncaster_squad_count": 14,
+  "limitations": [
+    "Candidate fields are provisional; confirm with operator.",
+    "Fixtures, match results, match performances, finances, morale and transfer status not exported yet.",
+    "League table only English Division 3."
+  ]
+}
