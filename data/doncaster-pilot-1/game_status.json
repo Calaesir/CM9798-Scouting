@@ -1,11 +1,11 @@
 {
-  "game_date": "1997-07-30",
+  "game_date": "1997-08-02",
   "run": "doncaster-pilot-1",
-  "source_revision": "3a00bc4b0ed64d8170f2c3eac66aad9b8985f2a8",
+  "source_revision": "4ac9811d71449227366f52f301dd5cef39d48f71",
   "player_count": 5000,
   "club_count": 2085,
   "division3_rows": 0,
-  "doncaster_squad_count": 19,
+  "doncaster_squad_count": 21,
   "limitations": [
     "Morale and form category thresholds are approximate.",
     "Injury duration is decoded as remaining days; injury type is not exported.",
