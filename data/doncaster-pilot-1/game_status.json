@@ -8,8 +8,10 @@
   "doncaster_squad_count": 14,
   "limitations": [
     "Morale and form category thresholds are approximate.",
-    "Next five Doncaster fixtures, suspensions and match dates require operator confirmation. Injury duration is decoded from offset 203; exact injury type is not exported.",
+    "Injury duration is decoded as remaining days; injury type is not exported.",
+    "Next five Doncaster fixtures, suspensions and match dates require operator confirmation.",
     "Match results and ratings are experimental, Division 3 only; dates unavailable. Confirm with operator.",
-    "League table only English Division 3."
+    "League table only English Division 3.",
+    "Active Doncaster negotiations: observed stages 1 and 3 only; competing offers, interested clubs and future transfers not decoded."
   ]
 }
