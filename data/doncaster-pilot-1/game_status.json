@@ -1,13 +1,13 @@
 {
-  "game_date": "1997-08-14",
+  "game_date": "1997-08-16",
   "run": "doncaster-pilot-1",
-  "source_revision": "c124916687cabae034c5ffbb90bd27cc3782dfd6",
+  "source_revision": "894541d743477e0c76836068d3c5381950ff2140",
   "player_count": 5000,
   "club_count": 2085,
   "division3_rows": 24,
   "league_table_rows": 92,
-  "current_match_report_count": 23,
-  "doncaster_squad_count": 26,
+  "current_match_report_count": 24,
+  "doncaster_squad_count": 27,
   "limitations": [
     "Morale and form category thresholds are approximate.",
     "Active injuries are determined by positive remaining days; zero days clears the injury flag and restores condition. Injury type is not exported.",

@@ -1,158 +1,158 @@
 id,date,player_id,player,from_club,to_club,type,fee
-doncaster-pilot-1:1997-07-16:3677:1043:0:4:0.0,1997-07-16,3677,Fabien Ho-A-Hing,PSV,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1778:1706:0:4:0.0,1997-07-16,1778,Gerard Lyttle,Celtic,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1822:699:0:4:0.0,1997-07-16,1822,Richard Mason,Sheff Wed,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:4058:629:0:4:0.0,1997-07-16,4058,Colin Hawkins,Coventry,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1336:599:0:4:0.0,1997-07-16,1336,Jerry Gill,Birmingham,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:3677:1043:0:4:0.0,1997-07-16,3677,Fabien Ho-A-Hing,PSV Eindhoven,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1778:1706:0:4:0.0,1997-07-16,1778,Gerard Lyttle,Glasgow Celtic,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1822:699:0:4:0.0,1997-07-16,1822,Richard Mason,Sheffield Wednesday,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:4058:629:0:4:0.0,1997-07-16,4058,Colin Hawkins,Coventry City,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1336:599:0:4:0.0,1997-07-16,1336,Jerry Gill,Birmingham City,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:3800:644:0:4:0.0,1997-07-16,3800,Rodney McAree,Fulham,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:2445:644:0:4:0.0,1997-07-16,2445,Simon Stewart,Fulham,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:1497:689:0:4:0.0,1997-07-16,1497,Danny Hinshelwood,Portsmouth,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:988:654:0:4:0.0,1997-07-16,988,Sam Collins,Huddersfield,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:988:654:0:4:0.0,1997-07-16,988,Sam Collins,Huddersfield Town,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:2011:688:0:4:0.0,1997-07-16,2011,Justin O'Reilly,Port Vale,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:98:692:0:4:0.0,1997-07-16,98,Steve Mautone,Reading,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1057:631:0:4:0.0,1997-07-16,1057,Neil Cutler,Crewe,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:2493:715:0:4:0.0,1997-07-16,2493,Craig Taylor,Swindon,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:2379:715:0:4:0.0,1997-07-16,2379,Alex Smith,Swindon,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1057:631:0:4:0.0,1997-07-16,1057,Neil Cutler,Crewe Alexandra,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:2493:715:0:4:0.0,1997-07-16,2493,Craig Taylor,Swindon Town,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:2379:715:0:4:0.0,1997-07-16,2379,Alex Smith,Swindon Town,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-07-16:3095:676:0:4:0.0,1997-07-16,3095,Kim Grant,Millwall,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1530:684:0:4:0.0,1997-07-16,1530,Andrew Holt,Oldham,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:87:684:0:4:0.0,1997-07-16,87,Doug Hodgson,Oldham,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:2842:609:0:4:0.0,1997-07-16,2842,Mommainais Bokoto,Bristol C,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:985:610:0:4:0.0,1997-07-16,985,Andy Collett,Bristol R,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1294:610:0:4:0.0,1997-07-16,1294,John French,Bristol R,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1736:704:0:4:0.0,1997-07-16,1736,Ben Lewis,Southend,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1209:667:0:4:0.0,1997-07-16,1209,Sean Evers,Luton,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:2093:690:0:4:0.0,1997-07-16,2093,Gary Peters,Preston,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1917:690:0:4:0.0,1997-07-16,1917,Mark Morgan,Preston,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:1835:616:0:4:0.0,1997-07-16,1835,Gareth McAlindon,Carlisle,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:2565:679:0:4:0.0,1997-07-16,2565,Billy Turley,Northampton,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:3705:1005:1009:4:0.0,1997-07-16,3705,Rody Turpijn,Ajax,Ajax 2,Free,0.0
+doncaster-pilot-1:1997-07-16:1530:684:0:4:0.0,1997-07-16,1530,Andrew Holt,Oldham Athletic,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:87:684:0:4:0.0,1997-07-16,87,Doug Hodgson,Oldham Athletic,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:2842:609:0:4:0.0,1997-07-16,2842,Mommainais Bokoto,Bristol City,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:985:610:0:4:0.0,1997-07-16,985,Andy Collett,Bristol Rovers,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1294:610:0:4:0.0,1997-07-16,1294,John French,Bristol Rovers,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1736:704:0:4:0.0,1997-07-16,1736,Ben Lewis,Southend United,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1209:667:0:4:0.0,1997-07-16,1209,Sean Evers,Luton Town,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:2093:690:0:4:0.0,1997-07-16,2093,Gary Peters,Preston North End,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1917:690:0:4:0.0,1997-07-16,1917,Mark Morgan,Preston North End,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:1835:616:0:4:0.0,1997-07-16,1835,Gareth McAlindon,Carlisle United,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:2565:679:0:4:0.0,1997-07-16,2565,Billy Turley,Northampton Town,Free Transfer,Free,0.0
+doncaster-pilot-1:1997-07-16:3705:1005:1009:4:0.0,1997-07-16,3705,Rody Turpijn,Ajax Amsterdam,Ajax 2,Free,0.0
 doncaster-pilot-1:1997-07-16:3705:1009:0:4:0.0,1997-07-16,3705,Rody Turpijn,Ajax 2,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-16:4456:1843:1803:4:0.0,1997-07-16,4456,Francesc Arnau,Barcelona,Barcelona B,Free,0.0
+doncaster-pilot-1:1997-07-16:4456:1843:1803:4:0.0,1997-07-16,4456,Francesc Arnau,FC Barcelona,Barcelona B,Free,0.0
 doncaster-pilot-1:1997-07-16:4456:1803:0:4:0.0,1997-07-16,4456,Francesc Arnau,Barcelona B,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-07-17:1311:0:654:4:0.0,1997-07-17,1311,Peter Garland,Free Transfer,Huddersfield,Free,0.0
+doncaster-pilot-1:1997-07-17:1311:0:654:4:0.0,1997-07-17,1311,Peter Garland,Free Transfer,Huddersfield Town,Free,0.0
 doncaster-pilot-1:1997-07-17:1349:0:696:4:0.0,1997-07-17,1349,Mick Gooding,Free Transfer,Scarborough,Free,0.0
 doncaster-pilot-1:1997-07-17:3055:0:1127:4:0.0,1997-07-17,3055,Michael Schulz,Free Transfer,Bari,Free,0.0
-doncaster-pilot-1:1997-07-17:4480:1843:1869:1:1900000.0,1997-07-17,4480,Albert Ferrer,Barcelona,Real Madrid,Paid,1900000.0
-doncaster-pilot-1:1997-07-18:1949:0:690:4:0.0,1997-07-18,1949,Denny Mundee,Free Transfer,Preston,Free,0.0
-doncaster-pilot-1:1997-07-18:4120:0:669:4:0.0,1997-07-18,4120,Tony Sheridan,Free Transfer,Man City,Free,0.0
-doncaster-pilot-1:1997-07-18:3936:1560:1840:1:725000.0,1997-07-18,3936,José Barroso,Porto,Deportivo,Paid,725000.0
-doncaster-pilot-1:1997-07-18:3121:984:966:0:300000.0,1997-07-18,3121,Mihalis Kassapis,AEK Athens,Munich 1860,Paid,300000.0
+doncaster-pilot-1:1997-07-17:4480:1843:1869:1:1900000.0,1997-07-17,4480,Albert Ferrer,FC Barcelona,Real Madrid,Paid,1900000.0
+doncaster-pilot-1:1997-07-18:1949:0:690:4:0.0,1997-07-18,1949,Denny Mundee,Free Transfer,Preston North End,Free,0.0
+doncaster-pilot-1:1997-07-18:4120:0:669:4:0.0,1997-07-18,4120,Tony Sheridan,Free Transfer,Manchester City,Free,0.0
+doncaster-pilot-1:1997-07-18:3936:1560:1840:1:725000.0,1997-07-18,3936,José Barroso,FC Porto,Deportivo La Coruna,Paid,725000.0
+doncaster-pilot-1:1997-07-18:3121:984:966:0:300000.0,1997-07-18,3121,Mihalis Kassapis,AEK Athens,TSV Munich 1860,Paid,300000.0
 doncaster-pilot-1:1997-07-18:4738:0:1150:4:0.0,1997-07-18,4738,Gustavo Matosas,Free Transfer,Genoa,Free,0.0
 doncaster-pilot-1:1997-07-18:3490:1166:1186:0:950000.0,1997-07-18,3490,Sean Sogliano,Lucchese,Reggiana,Paid,950000.0
 doncaster-pilot-1:1997-07-18:2386:0:612:4:0.0,1997-07-18,2386,James Smith,Free Transfer,Burnley,Free,0.0
-doncaster-pilot-1:1997-07-18:1172:0:691:4:0.0,1997-07-18,1172,Richard Edghill,Free Transfer,Q.P.R.,Free,0.0
-doncaster-pilot-1:1997-07-18:4844:0:618:4:0.0,1997-07-18,4844,David Parry,Free Transfer,Charlton,Free,0.0
-doncaster-pilot-1:1997-07-18:4232:4:629:4:0.0,1997-07-18,4232,John Brown,Schoolboy,Coventry,Free,0.0
-doncaster-pilot-1:1997-07-21:2712:0:636:4:0.0,1997-07-21,2712,Paul Wilkerson,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-21:1956:0:657:4:0.0,1997-07-21,1956,Nathan Murray,Free Transfer,Ipswich,Free,0.0
+doncaster-pilot-1:1997-07-18:1172:0:691:4:0.0,1997-07-18,1172,Richard Edghill,Free Transfer,Queens Park Rangers,Free,0.0
+doncaster-pilot-1:1997-07-18:4844:0:618:4:0.0,1997-07-18,4844,David Parry,Free Transfer,Charlton Athletic,Free,0.0
+doncaster-pilot-1:1997-07-18:4232:4:629:4:0.0,1997-07-18,4232,John Brown,Schoolboy,Coventry City,Free,0.0
+doncaster-pilot-1:1997-07-21:2712:0:636:4:0.0,1997-07-21,2712,Paul Wilkerson,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-21:1956:0:657:4:0.0,1997-07-21,1956,Nathan Murray,Free Transfer,Ipswich Town,Free,0.0
 doncaster-pilot-1:1997-07-21:2587:0:632:4:0.0,1997-07-21,2587,Tony Vaughan,Free Transfer,Crystal Palace,Free,0.0
-doncaster-pilot-1:1997-07-21:2588:0:614:4:0.0,1997-07-21,2588,Barry Venison,Free Transfer,Cambridge Utd,Free,0.0
-doncaster-pilot-1:1997-07-21:1903:0:636:4:0.0,1997-07-21,1903,Paul Mitten,Free Transfer,Doncaster,Free,0.0
+doncaster-pilot-1:1997-07-21:2588:0:614:4:0.0,1997-07-21,2588,Barry Venison,Free Transfer,Cambridge United,Free,0.0
+doncaster-pilot-1:1997-07-21:1903:0:636:4:0.0,1997-07-21,1903,Paul Mitten,Free Transfer,Doncaster Rovers,Free,0.0
 doncaster-pilot-1:1997-07-21:400:407:90:0:250000.0,1997-07-21,400,Herman Garivia,Atlet.Nacional,Independiente,Paid,250000.0
-doncaster-pilot-1:1997-07-21:2882:820:914:0:3300000.0,1997-07-21,2882,Ludovic Giuly,Monaco,Bayern Munich,Paid,3300000.0
-doncaster-pilot-1:1997-07-21:377:392:1941:2:130000.0,1997-07-21,377,Nelson Parraguez,Univ.Catolica,Malmö,Paid,130000.0
-doncaster-pilot-1:1997-07-21:2623:0:665:4:0.0,1997-07-21,2623,Mark Ward,Free Transfer,Lincoln,Free,0.0
-doncaster-pilot-1:1997-07-21:1200:0:671:4:0.0,1997-07-21,1200,Darren Evans,Free Transfer,Mansfield,Free,0.0
-doncaster-pilot-1:1997-07-21:2434:0:690:4:0.0,1997-07-21,2434,Trevor Steven,Free Transfer,Preston,Free,0.0
-doncaster-pilot-1:1997-07-21:1846:0:618:4:0.0,1997-07-21,1846,Junior McDougald,Free Transfer,Charlton,Free,0.0
+doncaster-pilot-1:1997-07-21:2882:820:914:0:3300000.0,1997-07-21,2882,Ludovic Giuly,AS Monaco,FC Bayern Munich,Paid,3300000.0
+doncaster-pilot-1:1997-07-21:377:392:1941:2:130000.0,1997-07-21,377,Nelson Parraguez,Univ.Catolica,Malmö FF,Paid,130000.0
+doncaster-pilot-1:1997-07-21:2623:0:665:4:0.0,1997-07-21,2623,Mark Ward,Free Transfer,Lincoln City,Free,0.0
+doncaster-pilot-1:1997-07-21:1200:0:671:4:0.0,1997-07-21,1200,Darren Evans,Free Transfer,Mansfield Town,Free,0.0
+doncaster-pilot-1:1997-07-21:2434:0:690:4:0.0,1997-07-21,2434,Trevor Steven,Free Transfer,Preston North End,Free,0.0
+doncaster-pilot-1:1997-07-21:1846:0:618:4:0.0,1997-07-21,1846,Junior McDougald,Free Transfer,Charlton Athletic,Free,0.0
 doncaster-pilot-1:1997-07-21:3427:1161:1172:0:2900000.0,1997-07-21,3427,Francesco Palmieri,Lecce,Napoli,Paid,2900000.0
-doncaster-pilot-1:1997-07-21:1651:0:654:4:0.0,1997-07-21,1651,Paul Jones,Free Transfer,Huddersfield,Free,0.0
-doncaster-pilot-1:1997-07-21:3520:0:260:4:0.0,1997-07-21,3520,Pietro Vierchowod,Free Transfer,Anderlecht,Free,0.0
+doncaster-pilot-1:1997-07-21:1651:0:654:4:0.0,1997-07-21,1651,Paul Jones,Free Transfer,Huddersfield Town,Free,0.0
+doncaster-pilot-1:1997-07-21:3520:0:260:4:0.0,1997-07-21,3520,Pietro Vierchowod,Free Transfer,RSC Anderlecht,Free,0.0
 doncaster-pilot-1:1997-07-22:3389:1202:1178:0:1300000.0,1997-07-22,3389,Nicola Marangon,Venezia,Perugia,Paid,1300000.0
-doncaster-pilot-1:1997-07-22:3659:1209:841:0:300000.0,1997-07-22,3659,Peter Bosz,JEF United,Bordeaux,Paid,300000.0
-doncaster-pilot-1:1997-07-22:138:932:1147:0:2000000.0,1997-07-22,138,Markus Schopp,Hamburg,Fiorentina,Paid,2000000.0
-doncaster-pilot-1:1997-07-22:3992:0:1860:4:0.0,1997-07-22,3992,Emilio Peixe,Free Transfer,Espanyol,Free,0.0
-doncaster-pilot-1:1997-07-22:3036:0:932:4:0.0,1997-07-22,3036,Frank Ordenewitz,Free Transfer,Hamburg,Free,0.0
-doncaster-pilot-1:1997-07-22:3990:0:1885:4:0.0,1997-07-22,3990, Paulo Torres,Free Transfer,Sevilla,Free,0.0
-doncaster-pilot-1:1997-07-23:933:0:714:4:0.0,1997-07-23,933,Daniel Chapman,Free Transfer,Swansea,Free,0.0
-doncaster-pilot-1:1997-07-23:2938:0:862:4:0.0,1997-07-23,2938,Christophe Robert,Free Transfer,Bastia,Free,0.0
+doncaster-pilot-1:1997-07-22:3659:1209:841:0:300000.0,1997-07-22,3659,Peter Bosz,JEF United,Girondins de Bordeaux,Paid,300000.0
+doncaster-pilot-1:1997-07-22:138:932:1147:0:2000000.0,1997-07-22,138,Markus Schopp,Hamburger SV,Fiorentina,Paid,2000000.0
+doncaster-pilot-1:1997-07-22:3992:0:1860:4:0.0,1997-07-22,3992,Emilio Peixe,Free Transfer,RCD Espanyol,Free,0.0
+doncaster-pilot-1:1997-07-22:3036:0:932:4:0.0,1997-07-22,3036,Frank Ordenewitz,Free Transfer,Hamburger SV,Free,0.0
+doncaster-pilot-1:1997-07-22:3990:0:1885:4:0.0,1997-07-22,3990, Paulo Torres,Free Transfer,Sevilla CF,Free,0.0
+doncaster-pilot-1:1997-07-23:933:0:714:4:0.0,1997-07-23,933,Daniel Chapman,Free Transfer,Swansea City,Free,0.0
+doncaster-pilot-1:1997-07-23:2938:0:862:4:0.0,1997-07-23,2938,Christophe Robert,Free Transfer,SC Bastia,Free,0.0
 doncaster-pilot-1:1997-07-23:3980:0:1619:4:0.0,1997-07-23,3980,António José Nogueira,Free Transfer,Sporting Lisbon,Free,0.0
-doncaster-pilot-1:1997-07-24:3261:1147:1118:0:2000000.0,1997-07-24,3261,Emiliano Bigica,Fiorentina,Roma,Paid,2000000.0
-doncaster-pilot-1:1997-07-24:2603:0:636:4:0.0,1997-07-24,2603,Richard Walker,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-24:1583:0:636:4:0.0,1997-07-24,1583,Christian Hyslop,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-24:1416:0:636:4:0.0,1997-07-24,1416,Alan Hamlet,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-24:3550:0:599:4:0.0,1997-07-24,3550,Serge-Alain Maguy,Free Transfer,Birmingham,Free,0.0
-doncaster-pilot-1:1997-07-24:4019:0:655:4:0.0,1997-07-24,4019,Pat Bonner,Free Transfer,Hull,Free,0.0
-doncaster-pilot-1:1997-07-24:574:0:687:4:0.0,1997-07-24,574,Julian Alsop,Free Transfer,Plymouth,Free,0.0
-doncaster-pilot-1:1997-07-24:1205:0:732:4:0.0,1997-07-24,1205,Richard Evans,Free Transfer,Wycombe,Free,0.0
-doncaster-pilot-1:1997-07-24:3032:0:906:4:0.0,1997-07-24,3032,Frank Mill,Free Transfer,Bielefeld,Free,0.0
-doncaster-pilot-1:1997-07-24:502:1:925:2:150000.0,1997-07-24,502,Peter Nielsen,Minor Team,Schalke 04,Paid,150000.0
+doncaster-pilot-1:1997-07-24:3261:1147:1118:0:2000000.0,1997-07-24,3261,Emiliano Bigica,Fiorentina,AS Roma,Paid,2000000.0
+doncaster-pilot-1:1997-07-24:2603:0:636:4:0.0,1997-07-24,2603,Richard Walker,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-24:1583:0:636:4:0.0,1997-07-24,1583,Christian Hyslop,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-24:1416:0:636:4:0.0,1997-07-24,1416,Alan Hamlet,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-24:3550:0:599:4:0.0,1997-07-24,3550,Serge-Alain Maguy,Free Transfer,Birmingham City,Free,0.0
+doncaster-pilot-1:1997-07-24:4019:0:655:4:0.0,1997-07-24,4019,Pat Bonner,Free Transfer,Hull City,Free,0.0
+doncaster-pilot-1:1997-07-24:574:0:687:4:0.0,1997-07-24,574,Julian Alsop,Free Transfer,Plymouth Argyle,Free,0.0
+doncaster-pilot-1:1997-07-24:1205:0:732:4:0.0,1997-07-24,1205,Richard Evans,Free Transfer,Wycombe Wanderers,Free,0.0
+doncaster-pilot-1:1997-07-24:3032:0:906:4:0.0,1997-07-24,3032,Frank Mill,Free Transfer,DSC Arminia Bielefeld,Free,0.0
+doncaster-pilot-1:1997-07-24:502:1:925:2:150000.0,1997-07-24,502,Peter Nielsen,Minor Team,FC Schalke 04,Paid,150000.0
 doncaster-pilot-1:1997-07-24:795:0:646:4:0.0,1997-07-24,795,Ged Brannan,Free Transfer,Gillingham,Free,0.0
-doncaster-pilot-1:1997-07-25:1162:681:620:2:5750000.0,1997-07-25,1162,Darren Eadie,Norwich,Chelsea,Paid,5750000.0
-doncaster-pilot-1:1997-07-25:2161:691:1707:2:5250000.0,1997-07-25,2161,Nigel Quashie,Q.P.R.,Rangers,Paid,5250000.0
-doncaster-pilot-1:1997-07-25:205:307:1021:2:600000.0,1997-07-25,205,Luis Cristaldo,Bolivar,Twente,Paid,600000.0
+doncaster-pilot-1:1997-07-25:1162:681:620:2:5750000.0,1997-07-25,1162,Darren Eadie,Norwich City,Chelsea,Paid,5750000.0
+doncaster-pilot-1:1997-07-25:2161:691:1707:2:5250000.0,1997-07-25,2161,Nigel Quashie,Queens Park Rangers,Glasgow Rangers,Paid,5250000.0
+doncaster-pilot-1:1997-07-25:205:307:1021:2:600000.0,1997-07-25,205,Luis Cristaldo,Bolivar,FC Twente,Paid,600000.0
 doncaster-pilot-1:1997-07-25:4303:0:612:4:0.0,1997-07-25,4303,Scott Marshall,Free Transfer,Burnley,Free,0.0
-doncaster-pilot-1:1997-07-25:3884:1224:715:0:78000.0,1997-07-25,3884,Juan Villamayor,Olympia Riga,Swindon,Paid,78000.0
-doncaster-pilot-1:1997-07-25:2295:0:683:4:0.0,1997-07-25,2295,Bradley Sandeman,Free Transfer,Notts C,Free,0.0
+doncaster-pilot-1:1997-07-25:3884:1224:715:0:78000.0,1997-07-25,3884,Juan Villamayor,Olympia Riga,Swindon Town,Paid,78000.0
+doncaster-pilot-1:1997-07-25:2295:0:683:4:0.0,1997-07-25,2295,Bradley Sandeman,Free Transfer,Notts County,Free,0.0
 doncaster-pilot-1:1997-07-25:483:493:1172:0:2400000.0,1997-07-25,483,Bjarne Goldbæk,FC København,Napoli,Paid,2400000.0
-doncaster-pilot-1:1997-07-25:2994:0:966:4:0.0,1997-07-25,2994,Franco Foda,Free Transfer,Munich 1860,Free,0.0
+doncaster-pilot-1:1997-07-25:2994:0:966:4:0.0,1997-07-25,2994,Franco Foda,Free Transfer,TSV Munich 1860,Free,0.0
 doncaster-pilot-1:1997-07-28:3350:1179:1201:0:2100000.0,1997-07-28,3350,Michele Gelsi,Pescara,Udinese,Paid,2100000.0
 doncaster-pilot-1:1997-07-28:2404:0:721:4:0.0,1997-07-28,2404,Ian Snodin,Free Transfer,Walsall,Free,0.0
-doncaster-pilot-1:1997-07-28:4517:0:1516:4:0.0,1997-07-28,4517,Sánchez Flores Quique,Free Transfer,Boavista,Free,0.0
-doncaster-pilot-1:1997-07-29:4269:1673:635:2:3500000.0,1997-07-29,4269,Stephen Glass,Aberdeen,Derby,Paid,3500000.0
-doncaster-pilot-1:1997-07-29:4343:1693:682:0:1900000.0,1997-07-29,4343,Steven Pressley,Dundee Utd,N.Forest,Paid,1900000.0
-doncaster-pilot-1:1997-07-29:4842:722:725:0:2900000.0,1997-07-29,4842,Robert Page,Watford,West Ham,Paid,2900000.0
+doncaster-pilot-1:1997-07-28:4517:0:1516:4:0.0,1997-07-28,4517,Sánchez Flores Quique,Free Transfer,Boavista FC,Free,0.0
+doncaster-pilot-1:1997-07-29:4269:1673:635:2:3500000.0,1997-07-29,4269,Stephen Glass,Aberdeen,Derby County,Paid,3500000.0
+doncaster-pilot-1:1997-07-29:4343:1693:682:0:1900000.0,1997-07-29,4343,Steven Pressley,Dundee United,Nottingham Forest,Paid,1900000.0
+doncaster-pilot-1:1997-07-29:4842:722:725:0:2900000.0,1997-07-29,4842,Robert Page,Watford,West Ham United,Paid,2900000.0
 doncaster-pilot-1:1997-07-29:3109:998:675:0:450000.0,1997-07-29,3109,Alexios Alexandris,Olympiakos,Middlesbrough,Paid,450000.0
 doncaster-pilot-1:1997-07-29:407:409:95:0:250000.0,1997-07-29,407,Luis Quinonez,Caldas,River Plate,Paid,250000.0
-doncaster-pilot-1:1997-07-29:4506:0:906:4:0.0,1997-07-29,4506,Rafael Martín Vázquez,Free Transfer,Bielefeld,Free,0.0
-doncaster-pilot-1:1997-07-29:2911:852:816:0:2200000.0,1997-07-29,2911,Marc Libbra,Marseille,Auxerre,Paid,2200000.0
-doncaster-pilot-1:1997-07-30:3994:1862:1869:0:6750000.0,1997-07-30,3994,Hugo Porfirio,Racing Santander,Real Madrid,Paid,6750000.0
+doncaster-pilot-1:1997-07-29:4506:0:906:4:0.0,1997-07-29,4506,Rafael Martín Vázquez,Free Transfer,DSC Arminia Bielefeld,Free,0.0
+doncaster-pilot-1:1997-07-29:2911:852:816:0:2200000.0,1997-07-29,2911,Marc Libbra,Olympique de Marseille,AJ Auxerre,Paid,2200000.0
+doncaster-pilot-1:1997-07-30:3994:1862:1869:0:6750000.0,1997-07-30,3994,Hugo Porfirio,Racing Club de Santander,Real Madrid,Paid,6750000.0
 doncaster-pilot-1:1997-07-30:373:392:484:2:190000.0,1997-07-30,373,Javier Margas,Univ.Catolica,Brøndby,Paid,190000.0
-doncaster-pilot-1:1997-07-30:137:634:687:0:325000.0,1997-07-30,137,Franz Resch,Darlington,Plymouth,Paid,325000.0
-doncaster-pilot-1:1997-07-30:2840:0:859:4:0.0,1997-07-30,2840,Patrick Blondeau,Free Transfer,Strasbourg,Free,0.0
+doncaster-pilot-1:1997-07-30:137:634:687:0:325000.0,1997-07-30,137,Franz Resch,Darlington,Plymouth Argyle,Paid,325000.0
+doncaster-pilot-1:1997-07-30:2840:0:859:4:0.0,1997-07-30,2840,Patrick Blondeau,Free Transfer,Racing Club Strasbourg,Free,0.0
 doncaster-pilot-1:1997-07-30:4272:0:612:4:0.0,1997-07-30,4272,Richard Gough,Free Transfer,Burnley,Free,0.0
-doncaster-pilot-1:1997-07-31:3489:1154:1155:0:5000000.0,1997-07-31,3489,Sebastiano Siviglia,Verona,Inter,Paid,5000000.0
-doncaster-pilot-1:1997-07-31:2525:0:636:4:0.0,1997-07-31,2525,Mark Thompson,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-31:979:0:636:4:0.0,1997-07-31,979,Robert Codner,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-07-31:2551:0:694:4:0.0,1997-07-31,2551,Graeme Tomlinson,Free Transfer,Rotherham,Free,0.0
-doncaster-pilot-1:1997-07-31:931:0:616:4:0.0,1997-07-31,931,Dean Chandler,Free Transfer,Carlisle,Free,0.0
+doncaster-pilot-1:1997-07-31:3489:1154:1155:0:5000000.0,1997-07-31,3489,Sebastiano Siviglia,Hellas Verona,Internazionale,Paid,5000000.0
+doncaster-pilot-1:1997-07-31:2525:0:636:4:0.0,1997-07-31,2525,Mark Thompson,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-31:979:0:636:4:0.0,1997-07-31,979,Robert Codner,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-07-31:2551:0:694:4:0.0,1997-07-31,2551,Graeme Tomlinson,Free Transfer,Rotherham United,Free,0.0
+doncaster-pilot-1:1997-07-31:931:0:616:4:0.0,1997-07-31,931,Dean Chandler,Free Transfer,Carlisle United,Free,0.0
 doncaster-pilot-1:1997-07-31:3182:1089:1150:2:130000.0,1997-07-31,3182,Sigursteinn Gislason,IA Akranes,Genoa,Paid,130000.0
-doncaster-pilot-1:1997-07-31:3948:1516:1610:0:1200000.0,1997-07-31,3948,Jorge Couto,Boavista,Benfica,Paid,1200000.0
+doncaster-pilot-1:1997-07-31:3948:1516:1610:0:1200000.0,1997-07-31,3948,Jorge Couto,Boavista FC,SL Benfica,Paid,1200000.0
 doncaster-pilot-1:1997-08-01:824:0:664:4:0.0,1997-08-01,824,David Brown,Free Transfer,Leyton Orient,Free,0.0
 doncaster-pilot-1:1997-08-01:3814:0:664:4:0.0,1997-08-01,3814,Michael O'Neill,Free Transfer,Leyton Orient,Free,0.0
-doncaster-pilot-1:1997-08-01:3328:1197:1129:2:3400000.0,1997-08-01,3328,Marco Ferrante,Torino,Bologna,Paid,3400000.0
-doncaster-pilot-1:1997-08-04:2890:632:820:0:6000000.0,1997-08-04,2890,Valérien Ismaël,Crystal Palace,Monaco,Paid,6000000.0
-doncaster-pilot-1:1997-08-04:4369:1707:663:1:550000.0,1997-08-04,4369,Stephen Wright,Rangers,Leicester,Paid,550000.0
-doncaster-pilot-1:1997-08-04:3685:1022:851:0:1300000.0,1997-08-04,3685,Michael Mols,Utrecht,Lyon,Paid,1300000.0
-doncaster-pilot-1:1997-08-04:1534:0:697:4:0.0,1997-08-04,1534,Mike Hooper,Free Transfer,Scunthorpe,Free,0.0
-doncaster-pilot-1:1997-08-05:3300:1202:1880:0:4300000.0,1997-08-05,3300,Alessandro Dal Canto,Venezia,Zaragoza,Paid,4300000.0
+doncaster-pilot-1:1997-08-01:3328:1197:1129:2:3400000.0,1997-08-01,3328,Marco Ferrante,Torino,Bologna 1909,Paid,3400000.0
+doncaster-pilot-1:1997-08-04:2890:632:820:0:6000000.0,1997-08-04,2890,Valérien Ismaël,Crystal Palace,AS Monaco,Paid,6000000.0
+doncaster-pilot-1:1997-08-04:4369:1707:663:1:550000.0,1997-08-04,4369,Stephen Wright,Glasgow Rangers,Leicester City,Paid,550000.0
+doncaster-pilot-1:1997-08-04:3685:1022:851:0:1300000.0,1997-08-04,3685,Michael Mols,FC Utrecht,Olympique Lyonnais,Paid,1300000.0
+doncaster-pilot-1:1997-08-04:1534:0:697:4:0.0,1997-08-04,1534,Mike Hooper,Free Transfer,Scunthorpe United,Free,0.0
+doncaster-pilot-1:1997-08-05:3300:1202:1880:0:4300000.0,1997-08-05,3300,Alessandro Dal Canto,Venezia,Real Zaragoza,Paid,4300000.0
 doncaster-pilot-1:1997-08-05:2727:2:646:2:3000.0,1997-08-05,2727,David Williams,Non League,Gillingham,Paid,3000.0
-doncaster-pilot-1:1997-08-05:2609:0:679:4:0.0,1997-08-05,2609,Ronnie Wallwork,Free Transfer,Northampton,Free,0.0
-doncaster-pilot-1:1997-08-05:2506:0:1022:4:0.0,1997-08-05,2506,Shaun Teale,Free Transfer,Utrecht,Free,0.0
-doncaster-pilot-1:1997-08-05:4256:1707:679:3:0.0,1997-08-05,4256,Barry Ferguson,Rangers,Northampton,Loan,0.0
+doncaster-pilot-1:1997-08-05:2609:0:679:4:0.0,1997-08-05,2609,Ronnie Wallwork,Free Transfer,Northampton Town,Free,0.0
+doncaster-pilot-1:1997-08-05:2506:0:1022:4:0.0,1997-08-05,2506,Shaun Teale,Free Transfer,FC Utrecht,Free,0.0
+doncaster-pilot-1:1997-08-05:4256:1707:679:3:0.0,1997-08-05,4256,Barry Ferguson,Glasgow Rangers,Northampton Town,Loan,0.0
 doncaster-pilot-1:1997-08-05:402:0:703:4:0.0,1997-08-05,402,John Harold Lozano,Free Transfer,Southampton,Free,0.0
-doncaster-pilot-1:1997-08-06:115:966:1866:0:2300000.0,1997-08-06,115,Harald Cerny,Munich 1860,Betis,Paid,2300000.0
+doncaster-pilot-1:1997-08-06:115:966:1866:0:2300000.0,1997-08-06,115,Harald Cerny,TSV Munich 1860,Real Betis Balompie,Paid,2300000.0
 doncaster-pilot-1:1997-08-06:3369:1175:1197:0:1700000.0,1997-08-06,3369,Christian Lantignotti,Padova,Torino,Paid,1700000.0
-doncaster-pilot-1:1997-08-06:144:162:657:2:69000.0,1997-08-06,144, Diniev,Turan,Ipswich,Paid,69000.0
-doncaster-pilot-1:1997-08-07:3720:973:1160:0:2200000.0,1997-08-07,3720,Franck Verlaat,Stuttgart,Lazio,Paid,2200000.0
-doncaster-pilot-1:1997-08-07:1612:632:725:2:2500000.0,1997-08-07,1612,Matthew Jansen,Crystal Palace,West Ham,Paid,2500000.0
-doncaster-pilot-1:1997-08-07:2702:0:636:4:0.0,1997-08-07,2702,David Whyte,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-08-07:1997:0:636:4:0.0,1997-08-07,1997,Lee Norfolk,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-08-07:1036:0:636:4:0.0,1997-08-07,1036,Matthew Crossley,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-08-07:1507:0:636:4:0.0,1997-08-07,1507,Carl Hoddle,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-08-07:2501:607:698:2:925000.0,1997-08-07,2501,Robert Taylor,Brentford,Sheff Utd,Paid,925000.0
-doncaster-pilot-1:1997-08-07:2273:618:699:0:4300000.0,1997-08-07,2273,Richard Rufus,Charlton,Sheff Wed,Paid,4300000.0
-doncaster-pilot-1:1997-08-07:584:0:608:4:0.0,1997-08-07,584,Andy Ansah,Free Transfer,Brighton,Free,0.0
-doncaster-pilot-1:1997-08-07:2251:0:717:4:0.0,1997-08-07,2251,Simon Rodger,Free Transfer,Torquay,Free,0.0
+doncaster-pilot-1:1997-08-06:144:162:657:2:69000.0,1997-08-06,144, Diniev,FC Turan,Ipswich Town,Paid,69000.0
+doncaster-pilot-1:1997-08-07:3720:973:1160:0:2200000.0,1997-08-07,3720,Franck Verlaat,VfB Stuttgart,Lazio,Paid,2200000.0
+doncaster-pilot-1:1997-08-07:1612:632:725:2:2500000.0,1997-08-07,1612,Matthew Jansen,Crystal Palace,West Ham United,Paid,2500000.0
+doncaster-pilot-1:1997-08-07:2702:0:636:4:0.0,1997-08-07,2702,David Whyte,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-07:1997:0:636:4:0.0,1997-08-07,1997,Lee Norfolk,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-07:1036:0:636:4:0.0,1997-08-07,1036,Matthew Crossley,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-07:1507:0:636:4:0.0,1997-08-07,1507,Carl Hoddle,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-07:2501:607:698:2:925000.0,1997-08-07,2501,Robert Taylor,Brentford,Sheffield United,Paid,925000.0
+doncaster-pilot-1:1997-08-07:2273:618:699:0:4300000.0,1997-08-07,2273,Richard Rufus,Charlton Athletic,Sheffield Wednesday,Paid,4300000.0
+doncaster-pilot-1:1997-08-07:584:0:608:4:0.0,1997-08-07,584,Andy Ansah,Free Transfer,Brighton & Hove Albion,Free,0.0
+doncaster-pilot-1:1997-08-07:2251:0:717:4:0.0,1997-08-07,2251,Simon Rodger,Free Transfer,Torquay United,Free,0.0
 doncaster-pilot-1:1997-08-07:119:160:1197:0:150000.0,1997-08-07,119,Hans Fruhwirth,St.Polten,Torino,Paid,150000.0
-doncaster-pilot-1:1997-08-08:2452:682:635:0:6500000.0,1997-08-08,2452,Steve Stone,N.Forest,Derby,Paid,6500000.0
-doncaster-pilot-1:1997-08-08:3278:699:1117:0:7500000.0,1997-08-08,3278,Benito Carbone,Sheff Wed,Milan,Paid,7500000.0
-doncaster-pilot-1:1997-08-08:4584:260:255:2:2200000.0,1997-08-08,4584,Pär Zetterberg,Anderlecht,Standard,Paid,2200000.0
-doncaster-pilot-1:1997-08-08:4807:615:682:0:1900000.0,1997-08-08,4807,Lee Jarman,Cardiff,N.Forest,Paid,1900000.0
+doncaster-pilot-1:1997-08-08:2452:682:635:0:6500000.0,1997-08-08,2452,Steve Stone,Nottingham Forest,Derby County,Paid,6500000.0
+doncaster-pilot-1:1997-08-08:3278:699:1117:0:7500000.0,1997-08-08,3278,Benito Carbone,Sheffield Wednesday,AC Milan,Paid,7500000.0
+doncaster-pilot-1:1997-08-08:4584:260:255:2:2200000.0,1997-08-08,4584,Pär Zetterberg,RSC Anderlecht,R. Standard Liege,Paid,2200000.0
+doncaster-pilot-1:1997-08-08:4807:615:682:0:1900000.0,1997-08-08,4807,Lee Jarman,Cardiff City,Nottingham Forest,Paid,1900000.0
 doncaster-pilot-1:1997-08-08:2167:593:595:3:0.0,1997-08-08,2167,Adam Rachel,Aston Villa,Barnet,Loan,0.0
-doncaster-pilot-1:1997-08-11:2866:816:820:0:3900000.0,1997-08-11,2866,Bernard Diomède,Auxerre,Monaco,Paid,3900000.0
+doncaster-pilot-1:1997-08-11:2866:816:820:0:3900000.0,1997-08-11,2866,Bernard Diomède,AJ Auxerre,AS Monaco,Paid,3900000.0
 doncaster-pilot-1:1997-08-11:3873:1:1197:2:140000.0,1997-08-11,3873,Francesco Arce,Minor Team,Torino,Paid,140000.0
-doncaster-pilot-1:1997-08-11:2402:0:636:4:0.0,1997-08-11,2402,Tony Smith,Free Transfer,Doncaster,Free,0.0
-doncaster-pilot-1:1997-08-11:4969:670:704:3:0.0,1997-08-11,4969,Alex Notman,Man Utd,Southend,Loan,0.0
-doncaster-pilot-1:1997-08-11:135:154:1905:2:275000.0,1997-08-11,135,Dieter Ramusch,GAK,AIK,Paid,275000.0
+doncaster-pilot-1:1997-08-11:2402:0:636:4:0.0,1997-08-11,2402,Tony Smith,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-11:4969:670:704:3:0.0,1997-08-11,4969,Alex Notman,Manchester United,Southend United,Loan,0.0
+doncaster-pilot-1:1997-08-11:135:154:1905:2:275000.0,1997-08-11,135,Dieter Ramusch,Grazer AK,AIK Stockholm,Paid,275000.0
 doncaster-pilot-1:1997-08-11:2219:0:692:4:0.0,1997-08-11,2219,Neill Rimmer,Free Transfer,Reading,Free,0.0
-doncaster-pilot-1:1997-08-11:440:421:675:2:1100000.0,1997-08-11,440,Dario Simic,FC Croatia,Middlesbrough,Paid,1100000.0
-doncaster-pilot-1:1997-08-11:3067:910:900:0:1300000.0,1997-08-11,3067,Ralf Weber,Frankfurt,Dortmund,Paid,1300000.0
-doncaster-pilot-1:1997-08-12:136:156:1874:0:1700000.0,1997-08-12,136,Hannes Reinmayr,Sturm Graz,Real Sociedad,Paid,1700000.0
-doncaster-pilot-1:1997-08-12:1069:703:1707:5:3200000.0,1997-08-12,1069,Kevin Davies,Southampton,Rangers,Paid,3200000.0
-doncaster-pilot-1:1997-08-12:1126:0:615:4:0.0,1997-08-12,1126,Wayne Dowell,Free Transfer,Cardiff,Free,0.0
-doncaster-pilot-1:1997-08-12:3660:1043:1005:0:1700000.0,1997-08-12,3660,Arnold Bruggink,PSV,Ajax,Paid,1700000.0
-doncaster-pilot-1:1997-08-12:4222:1735:681:2:425000.0,1997-08-12,4222,Neil Alexander,Stenhousemuir,Norwich,Paid,425000.0
+doncaster-pilot-1:1997-08-11:440:421:675:2:1100000.0,1997-08-11,440,Dario Simic,FC Croatia Zagreb,Middlesbrough,Paid,1100000.0
+doncaster-pilot-1:1997-08-11:3067:910:900:0:1300000.0,1997-08-11,3067,Ralf Weber,Eintracht Frankfurt,BV 09 Borussia Dortmund,Paid,1300000.0
+doncaster-pilot-1:1997-08-12:136:156:1874:0:1700000.0,1997-08-12,136,Hannes Reinmayr,SK Sturm Graz,Real Sociedad,Paid,1700000.0
+doncaster-pilot-1:1997-08-12:1069:703:1707:5:3200000.0,1997-08-12,1069,Kevin Davies,Southampton,Glasgow Rangers,Paid,3200000.0
+doncaster-pilot-1:1997-08-12:1126:0:615:4:0.0,1997-08-12,1126,Wayne Dowell,Free Transfer,Cardiff City,Free,0.0
+doncaster-pilot-1:1997-08-12:3660:1043:1005:0:1700000.0,1997-08-12,3660,Arnold Bruggink,PSV Eindhoven,Ajax Amsterdam,Paid,1700000.0
+doncaster-pilot-1:1997-08-12:4222:1735:681:2:425000.0,1997-08-12,4222,Neil Alexander,Stenhousemuir,Norwich City,Paid,425000.0
 doncaster-pilot-1:1997-08-13:8:1:0:4:0.0,1997-08-13,8,Ali Dahlab,Minor Team,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-08-13:26:1:0:4:0.0,1997-08-13,26,Nacer Zekri,Minor Team,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-08-13:271:1:0:4:0.0,1997-08-13,271,Augusto Rivas Guto,Minor Team,Free Transfer,Free,0.0
@@ -166,5 +166,14 @@ doncaster-pilot-1:1997-08-13:4625:1:0:4:0.0,1997-08-13,4625,Khaled Badra,Minor T
 doncaster-pilot-1:1997-08-13:4640:1:0:4:0.0,1997-08-13,4640,Jameleddine Limam,Minor Team,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-08-13:4924:1:0:4:0.0,1997-08-13,4924,Vladimir Subert,Minor Team,Free Transfer,Free,0.0
 doncaster-pilot-1:1997-08-13:4941:1:0:4:0.0,1997-08-13,4941,Alex Namzaba,Minor Team,Free Transfer,Free,0.0
-doncaster-pilot-1:1997-08-13:604:690:629:2:2700000.0,1997-08-13,604,Lee Ashcroft,Preston,Coventry,Paid,2700000.0
-doncaster-pilot-1:1997-08-13:4446:1843:1869:0:4200000.0,1997-08-13,4446,Fernández Abelardo,Barcelona,Real Madrid,Paid,4200000.0
+doncaster-pilot-1:1997-08-13:604:690:629:2:2700000.0,1997-08-13,604,Lee Ashcroft,Preston North End,Coventry City,Paid,2700000.0
+doncaster-pilot-1:1997-08-13:4446:1843:1869:0:4200000.0,1997-08-13,4446,Fernández Abelardo,FC Barcelona,Real Madrid,Paid,4200000.0
+doncaster-pilot-1:1997-08-14:3318:1189:1117:5:5250000.0,1997-08-14,3318,Marco Di Vaio,Salernitana,AC Milan,Paid,5250000.0
+doncaster-pilot-1:1997-08-14:2201:730:699:0:5000000.0,1997-08-14,2201,Dean Richards,Wolverhampton Wanderers,Sheffield Wednesday,Paid,5000000.0
+doncaster-pilot-1:1997-08-14:1070:0:636:4:0.0,1997-08-14,1070,Craig Davis,Free Transfer,Doncaster Rovers,Free,0.0
+doncaster-pilot-1:1997-08-14:1922:727:691:0:775000.0,1997-08-14,1922,Steve Morgan,Wigan Athletic,Queens Park Rangers,Paid,775000.0
+doncaster-pilot-1:1997-08-14:162:1:1025:0:56000.0,1997-08-14,162,Marc Emmers,Minor Team,Feyenoord Rotterdam,Paid,56000.0
+doncaster-pilot-1:1997-08-14:122:158:1203:0:350000.0,1997-08-14,122,Walter Kogler,SV Austria Salzburg,Vicenza,Paid,350000.0
+doncaster-pilot-1:1997-08-14:4547:0:265:4:0.0,1997-08-14,4547,Tomas Brolin,Free Transfer,Royal Antwerp FC,Free,0.0
+doncaster-pilot-1:1997-08-15:3488:1140:1127:2:1600000.0,1997-08-15,3488,Marco Sinigaglia,Chievo Verona,Bari,Paid,1600000.0
+doncaster-pilot-1:1997-08-15:3883:1479:710:2:100000.0,1997-08-15,3883,Estanisaiao Strunway,Cerro Porteno,Stockport County,Paid,100000.0
