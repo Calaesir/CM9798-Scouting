@@ -1,10 +1,10 @@
 {
-  "game_date": "1997-08-09",
+  "game_date": "1997-08-10",
   "run": "doncaster-pilot-1",
-  "source_revision": "5ce273303fd9d1ba0a785c10dbddd705326bc5dd",
+  "source_revision": "b2c69a3db1ab46594331c813d23c06f3b93e5650",
   "player_count": 5000,
   "club_count": 2085,
-  "division3_rows": 0,
+  "division3_rows": 24,
   "doncaster_squad_count": 25,
   "limitations": [
     "Morale and form category thresholds are approximate.",
