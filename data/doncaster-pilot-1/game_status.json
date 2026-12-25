@@ -5,13 +5,15 @@
   "player_count": 5000,
   "club_count": 2085,
   "division3_rows": 24,
+  "league_table_rows": 92,
+  "current_match_report_count": 33,
   "doncaster_squad_count": 26,
   "limitations": [
     "Morale and form category thresholds are approximate.",
     "Active injuries are determined by positive remaining days; zero days clears the injury flag and restores condition. Injury type is not exported.",
     "Next five Doncaster fixtures decoded for native save layout; unknown competitions may be unlabeled. Historical match dates require operator confirmation. Financial season mapping is provisional; last season omitted. Last month corroborated.",
-    "Match results and ratings are experimental, Division 3 only; dates unavailable. Confirm with operator.",
-    "League table only English Division 3.",
+    "Match results and ratings include all valid retained match reports without a competition filter; unknown competition names use numeric labels. Fixture-only results, historical dates, penalty shootout details and report-slot reuse are not yet decoded. Confirm with operator.",
+    "League table extraction expanded to other competition IDs using the Division 3 layout; other tables are provisional.",
     "Suspension dates and initial ban lengths verified; remaining-match countdown provisional. Upcoming bans do not prevent selection before the effective date.",
     "Estimated transfer budget uses current balance, not a verified board authorization. Board confidence not decoded.",
     "Own shortlist and active negotiation stages 1/2 (pending) and 3 (contract) exported; competing firm offers and future transfers not decoded. Interest count capped at 3+; shortlist count is a provisional proxy for visible interest."
