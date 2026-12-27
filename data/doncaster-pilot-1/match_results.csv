@@ -24,14 +24,14 @@ doncaster-pilot-1:1997:99,Competition 20,Northampton,Wrexham,0,2,0,1,,,,,,,,,,,
 doncaster-pilot-1:1997:100,Competition 20,Southend,Walsall,0,5,0,4,,,,,,,,,,,
 doncaster-pilot-1:1997:102,Competition 20,Wigan,Luton,1,0,1,0,1997-08-09,13,3,10,10,7,4,0,4,11,2
 doncaster-pilot-1:1997:156,League Cup,Bournemouth,Macclesfield,1,1,1,1,1997-08-13,6,3,3,7,7,25,9,16,11,20
-doncaster-pilot-1:1997:158,League Cup,Brighton,Swansea,0,4,0,4,,,,,,,,,,,
+doncaster-pilot-1:1997:158,League Cup,Brighton,Swansea,0,4,0,4,1997-08-13,2,2,0,13,2,10,4,6,8,7
 doncaster-pilot-1:1997:159,League Cup,Bury,Bristol R,2,1,1,0,1997-08-13,10,3,7,12,8,8,5,3,9,7
-doncaster-pilot-1:1997:160,League Cup,Cambridge Utd,Rotherham,0,1,0,1,,,,,,,,,,,
+doncaster-pilot-1:1997:160,League Cup,Cambridge Utd,Rotherham,0,1,0,1,1997-08-13,7,1,6,10,1,10,3,7,6,3
 doncaster-pilot-1:1997:163,League Cup,Colchester,Peterborough,1,1,0,1,1997-08-13,10,5,5,15,9,5,3,2,10,3
 doncaster-pilot-1:1997:168,League Cup,Hull,Mansfield,2,3,1,3,1997-08-13,12,4,8,5,2,11,5,6,7,5
-doncaster-pilot-1:1997:179,League Cup,Southend,Luton,0,0,0,0,,,,,,,,,,,
+doncaster-pilot-1:1997:179,League Cup,Southend,Luton,0,0,0,0,1997-08-13,2,0,2,12,2,14,5,9,8,9
 doncaster-pilot-1:1997:183,League Cup,Tranmere,Fulham,1,0,0,0,1997-08-13,6,1,5,6,0,13,6,7,12,6
-doncaster-pilot-1:1997:186,League Cup,Wycombe,Gillingham,4,1,1,1,,,,,,,,,,,
+doncaster-pilot-1:1997:186,League Cup,Wycombe,Gillingham,4,1,1,1,1997-08-13,18,8,10,11,8,4,3,1,8,1
 doncaster-pilot-1:1997:3,Competition 7,CSKA Sofia,Maccabi Haifa,2,2,1,1,1997-07-23,21,7,14,10,7,12,2,10,9,5
 doncaster-pilot-1:1997:5,Competition 7,Dinamo Kiev,Hajduk Split,2,1,0,0,1997-07-23,4,3,1,9,2,11,2,9,9,2
 doncaster-pilot-1:1997:20,Competition 9,FC Lahti,Lokomotiv Sofia,2,1,1,0,1997-07-23,7,2,5,7,5,15,3,12,5,9
@@ -128,3 +128,90 @@ doncaster-pilot-1:1997:275,Competition 2,Turkey,Wales,1,0,0,0,1997-08-20,8,4,4,1
 doncaster-pilot-1:1997:276,Competition 2,Eire,Lithuania,2,0,1,0,1997-08-20,15,3,12,12,4,5,1,4,9,2
 doncaster-pilot-1:1997:277,Competition 2,Romania,Macedonia,1,0,0,0,1997-08-20,8,1,7,9,0,5,2,3,8,6
 doncaster-pilot-1:1997:280,Competition 2,Ukraine,Albania,1,0,1,0,1997-08-20,14,4,10,11,13,5,2,3,5,2
+doncaster-pilot-1:1997:266,League Cup,Brentford,Stoke,1,1,1,0,1997-08-20,8,2,6,7,5,8,3,5,9,5
+doncaster-pilot-1:1997:303,League Cup,Bristol C,Scunthorpe,1,0,0,0,1997-08-20,8,2,6,9,5,10,3,7,10,8
+doncaster-pilot-1:1997:304,League Cup,Bristol R,Bury,1,3,1,1,1997-08-20,6,3,3,13,1,7,3,4,12,3
+doncaster-pilot-1:1997:305,League Cup,Burnley,Bradford,3,1,2,1,1997-08-20,16,6,10,7,3,2,2,0,6,4
+doncaster-pilot-1:1997:306,League Cup,Charlton,Cardiff,0,2,0,2,1997-08-20,6,1,5,6,4,8,5,3,16,5
+doncaster-pilot-1:1997:307,League Cup,Chester,Oxford,1,4,1,1,1997-08-20,8,4,4,6,7,16,7,9,10,9
+doncaster-pilot-1:1997:267,League Cup,Chesterfield,Doncaster,0,3,0,1,1997-08-20,3,0,3,13,1,16,10,6,8,8
+doncaster-pilot-1:1997:308,League Cup,Darlington,Crewe,1,2,0,2,1997-08-20,3,1,2,9,3,7,3,4,4,6
+doncaster-pilot-1:1997:309,League Cup,Fulham,Tranmere,2,0,1,0,1997-08-20,7,3,4,14,2,4,1,3,9,5
+doncaster-pilot-1:1997:310,League Cup,Gillingham,Wycombe,0,1,0,1,1997-08-20,6,2,4,10,4,15,5,10,14,12
+doncaster-pilot-1:1997:311,League Cup,Grimsby,Portsmouth,1,0,1,0,1997-08-20,4,1,3,6,4,3,0,3,9,1
+doncaster-pilot-1:1997:312,League Cup,Ipswich,Wrexham,1,0,1,0,1997-08-20,12,4,8,6,15,4,1,3,11,6
+doncaster-pilot-1:1997:313,League Cup,Leyton Orient,Huddersfield,0,3,0,2,1997-08-20,6,1,5,8,5,10,5,5,6,6
+doncaster-pilot-1:1997:314,League Cup,Luton,Southend,0,2,0,1,1997-08-20,6,2,4,8,6,12,4,8,12,5
+doncaster-pilot-1:1997:315,League Cup,Macclesfield,Bournemouth,3,0,0,0,1997-08-20,15,6,9,6,6,3,0,3,10,1
+doncaster-pilot-1:1997:316,League Cup,Mansfield,Hull,1,2,1,0,1997-08-20,9,2,7,10,7,10,2,8,11,3
+doncaster-pilot-1:1997:317,League Cup,Northampton,Lincoln,5,1,5,1,1997-08-20,16,8,8,9,12,6,1,5,10,4
+doncaster-pilot-1:1997:319,League Cup,Oldham,Blackpool,0,0,0,0,1997-08-20,10,3,7,2,9,7,2,5,8,4
+doncaster-pilot-1:1997:321,League Cup,Plymouth,W.B.A.,1,0,0,0,1997-08-20,15,5,10,9,11,4,2,2,6,4
+doncaster-pilot-1:1997:322,League Cup,Port Vale,Man City,2,2,1,0,1997-08-20,4,2,2,7,7,7,3,4,6,7
+doncaster-pilot-1:1997:323,League Cup,Reading,Barnet,3,0,2,0,1997-08-20,6,3,3,5,5,11,2,9,9,5
+doncaster-pilot-1:1997:324,League Cup,Rochdale,Sheff Utd,1,3,0,2,1997-08-20,5,1,4,9,2,12,5,7,10,8
+doncaster-pilot-1:1997:325,League Cup,Rotherham,Cambridge Utd,1,1,1,0,1997-08-20,15,3,12,10,12,8,2,6,8,2
+doncaster-pilot-1:1997:326,League Cup,Scarborough,Millwall,2,6,1,3,1997-08-20,12,5,7,5,2,16,9,7,10,5
+doncaster-pilot-1:1997:328,League Cup,Sunderland,Notts C,4,0,2,0,1997-08-20,14,7,7,8,5,5,1,4,8,5
+doncaster-pilot-1:1997:329,League Cup,Swansea,Brighton,4,3,3,2,1997-08-20,11,4,7,10,5,12,6,6,6,7
+doncaster-pilot-1:1997:330,League Cup,Swindon,Q.P.R.,5,0,0,0,1997-08-20,15,8,7,10,6,2,0,2,8,3
+doncaster-pilot-1:1997:331,League Cup,Walsall,Exeter,2,1,0,0,1997-08-20,5,4,1,12,2,7,3,4,10,4
+doncaster-pilot-1:1997:332,League Cup,Watford,Torquay,2,0,1,0,1997-08-20,18,7,11,12,7,3,2,1,7,3
+doncaster-pilot-1:1997:333,League Cup,Wigan,Stockport,2,3,1,1,1997-08-20,8,5,3,7,8,8,5,3,16,5
+doncaster-pilot-1:1997:334,League Cup,Wolves,Birmingham,0,0,0,0,1997-08-20,14,3,11,7,9,11,4,7,11,7
+doncaster-pilot-1:1997:34,Competition 7,Aberystwyth Town,Cosmos,3,1,1,0,1997-07-30,16,6,10,10,7,7,1,6,12,5
+doncaster-pilot-1:1997:35,Competition 7,Ararat,Pelister Bitola,1,1,1,1,1997-07-30,13,6,7,11,6,4,1,3,6,5
+doncaster-pilot-1:1997:36,Competition 7,Aris Bonnevoie,Portadown,3,0,3,0,1997-07-30,6,3,3,9,2,7,1,6,6,5
+doncaster-pilot-1:1997:37,Competition 7,Dinamo Minsk,Ferencvaros,1,0,0,0,1997-07-30,11,2,9,12,7,4,0,4,10,3
+doncaster-pilot-1:1997:38,Competition 7,Dinamo Tblisi,Athlone Town,2,0,2,0,1997-07-30,13,3,10,14,14,6,2,4,9,5
+doncaster-pilot-1:1997:39,Competition 7,FC Balzers,Steaua,1,1,1,0,1997-07-30,8,4,4,8,2,12,2,10,12,7
+doncaster-pilot-1:1997:40,Competition 7,FC Flora Tallinn,Slovan Bratislava,1,1,0,0,1997-07-30,8,3,5,8,4,18,5,13,6,9
+doncaster-pilot-1:1997:41,Competition 7,FC Ilves Tampere,Apolonia Fier,1,0,0,0,1997-07-30,14,8,6,10,10,2,0,2,6,1
+doncaster-pilot-1:1997:42,Competition 7,HB,Ekranas,1,1,1,0,1997-07-30,4,1,3,7,2,11,2,9,6,7
+doncaster-pilot-1:1997:43,Competition 7,Hajduk Split,Dinamo Kiev,1,3,0,2,1997-07-30,5,1,4,8,1,10,4,6,7,6
+doncaster-pilot-1:1997:45,Competition 7,Kayseri,Rangers,2,2,0,1,1997-07-30,13,5,8,8,4,12,3,9,6,6
+doncaster-pilot-1:1997:46,Competition 7,Legia Warsaw,Sliema Wanderers,1,1,0,0,1997-07-30,20,6,14,8,13,8,3,5,11,4
+doncaster-pilot-1:1997:49,Competition 7,Sportul Chisinau,Red Star,3,4,1,2,1997-07-30,12,4,8,11,11,12,6,6,10,5
+doncaster-pilot-1:1997:50,Competition 9,Ataka-Aura,Omonia Nicosia,1,1,1,1,1997-07-30,6,1,5,8,2,3,1,2,14,3
+doncaster-pilot-1:1997:51,Competition 9,B68,Pyunik,2,1,1,0,1997-07-30,10,4,6,7,5,3,1,2,9,7
+doncaster-pilot-1:1997:52,Competition 9,Bodø-Glimt,Cibalia,3,1,1,0,1997-07-30,11,4,7,8,3,9,3,6,7,4
+doncaster-pilot-1:1997:53,Competition 9,Constructorul,RAF Yelgava,2,1,2,0,1997-07-30,5,3,2,12,3,6,3,3,13,6
+doncaster-pilot-1:1997:54,Competition 9,Dundee Utd,Cobh Ramblers,2,2,2,1,1997-07-30,12,3,9,10,3,5,3,2,12,3
+doncaster-pilot-1:1997:55,Competition 9,FC Boby Brno,Rotor Volgograd,1,1,1,1,1997-07-30,8,3,5,4,8,5,1,4,5,4
+doncaster-pilot-1:1997:56,Competition 9,Fflint Town,Lokomotiv Plovdiv,2,2,0,0,1997-07-30,8,3,5,9,4,10,3,7,10,9
+doncaster-pilot-1:1997:57,Competition 9,Glenavon,Neftchi,2,1,1,1,1997-07-30,9,3,6,6,3,13,2,11,15,6
+doncaster-pilot-1:1997:58,Competition 9,Halmstad,Dac Dunajska Streda,2,0,1,0,1997-07-30,13,3,10,6,6,11,4,7,9,9
+doncaster-pilot-1:1997:59,Competition 9,Jeunesse Esch,IBK Keflavik,1,3,0,2,1997-07-30,4,3,1,8,4,19,4,15,12,11
+doncaster-pilot-1:1997:60,Competition 9,Lantana,Stal Mielec,2,4,1,4,1997-07-30,10,5,5,4,7,17,8,9,14,9
+doncaster-pilot-1:1997:61,Competition 9,Ljuboten Tetovo,Maccabi Netanya,1,1,0,1,1997-07-30,6,2,4,14,4,9,3,6,13,9
+doncaster-pilot-1:1997:62,Competition 9,Lokomotiv Sofia,FC Lahti,2,0,1,0,1997-07-30,17,4,13,14,7,2,2,0,7,2
+doncaster-pilot-1:1997:63,Competition 9,Maribor Branik,Dinamo Tirana,2,0,1,0,1997-07-30,15,4,11,7,5,6,0,6,5,6
+doncaster-pilot-1:1997:65,Competition 9,Sirijus Klaipeda,Zurrieq,1,2,0,1,1997-07-30,13,3,10,7,5,11,4,7,6,6
+doncaster-pilot-1:1997:67,Competition 9,Young Boys Bern,FC Schaan,3,0,1,0,1997-07-30,27,6,21,9,9,1,1,0,8,5
+doncaster-pilot-1:1997:139,Competition 7,Barcelona,IFK Gothenburg,1,0,1,0,1997-08-13,15,2,13,7,11,3,1,2,12,4
+doncaster-pilot-1:1997:141,Competition 7,Cosmos,Sparta Prague,2,5,0,3,1997-08-13,7,3,4,9,2,24,11,13,6,12
+doncaster-pilot-1:1997:146,Competition 7,Grasshopper,Newcastle,1,3,0,1,1997-08-13,6,3,3,9,7,11,5,6,14,7
+doncaster-pilot-1:1997:147,Competition 7,Ikast,Skonto Riga,2,0,1,0,1997-08-13,13,6,7,7,13,3,0,3,12,2
+doncaster-pilot-1:1997:148,Competition 7,Legia Warsaw,Portadown,3,0,1,0,1997-08-13,23,9,14,13,10,2,0,2,7,1
+doncaster-pilot-1:1997:149,Competition 7,Panathinaikos,Lierse,3,1,3,1,1997-08-13,13,5,8,7,4,8,1,7,12,3
+doncaster-pilot-1:1997:150,Competition 7,Pelister Bitola,Slovan Bratislava,2,5,0,2,1997-08-13,7,3,4,8,2,15,6,9,9,5
+doncaster-pilot-1:1997:151,Competition 7,Rangers,Dinamo Tblisi,1,0,0,0,1997-08-13,6,2,4,9,7,2,2,0,7,2
+doncaster-pilot-1:1997:153,Competition 7,Steaua,Ferencvaros,1,0,0,0,1997-08-13,7,3,4,11,2,4,1,3,7,2
+doncaster-pilot-1:1997:165,League Cup,Exeter,Walsall,0,1,0,0,1997-08-13,6,2,4,8,4,4,1,3,9,2
+doncaster-pilot-1:1997:172,League Cup,Notts C,Sunderland,0,1,0,1,1997-08-13,9,2,7,8,7,10,3,7,8,6
+doncaster-pilot-1:1997:175,League Cup,Preston,Norwich,0,0,0,0,1997-08-13,8,2,6,6,4,9,2,7,6,8
+doncaster-pilot-1:1997:177,League Cup,Scunthorpe,Bristol C,0,0,0,0,1997-08-13,10,3,7,13,4,5,1,4,9,2
+doncaster-pilot-1:1997:180,League Cup,Stockport,Wigan,0,0,0,0,1997-08-13,6,1,5,5,5,2,0,2,9,3
+doncaster-pilot-1:1997:184,League Cup,W.B.A.,Plymouth,4,0,1,0,1997-08-13,12,8,4,12,4,6,2,4,9,7
+doncaster-pilot-1:1997:115,Competition 9,AGF,Dinamo Moscow,1,1,0,1,1997-08-12,8,3,5,15,6,7,3,4,5,5
+doncaster-pilot-1:1997:117,Competition 9,Bochum,Shakhtyor Donetsk,3,2,2,1,1997-08-12,20,6,14,7,8,11,5,6,21,3
+doncaster-pilot-1:1997:119,Competition 9,Bursa,Braga,2,0,1,0,1997-08-12,15,4,11,8,6,5,3,2,7,7
+doncaster-pilot-1:1997:121,Competition 9,Dinamo Tirana,Lommel,1,0,0,0,1997-08-12,5,1,4,9,5,13,2,11,3,9
+doncaster-pilot-1:1997:122,Competition 9,Dnepr,Vit. Guimarães,2,0,2,0,1997-08-12,15,5,10,7,14,9,4,5,8,7
+doncaster-pilot-1:1997:126,Competition 9,Olympiakos,Lillestrøm,1,2,0,1,1997-08-12,12,2,10,12,6,4,1,3,12,2
+doncaster-pilot-1:1997:127,Competition 9,Omonia Nicosia,Lokomotiv Sofia,1,3,0,3,1997-08-12,8,4,4,7,4,16,10,6,9,10
+doncaster-pilot-1:1997:128,Competition 9,PAOK,Mouscron,3,2,2,2,1997-08-12,9,3,6,10,5,12,4,8,8,6
+doncaster-pilot-1:1997:130,Competition 9,Rotor Volgograd,Sirijus Klaipeda,3,2,2,2,1997-08-12,12,6,6,11,7,7,4,3,14,3
+doncaster-pilot-1:1997:131,Competition 9,Salzburg,Halmstad,3,2,1,2,1997-08-12,25,11,14,8,12,3,2,1,5,1
+doncaster-pilot-1:1997:133,Competition 9,Vejle,Dundee Utd,3,1,2,1,1997-08-12,16,6,10,12,5,4,2,2,7,4
+doncaster-pilot-1:1997:134,Competition 9,Vojvodina Novi Sad,Helsingborg,1,1,1,0,1997-08-12,8,2,6,5,7,14,2,12,8,10
