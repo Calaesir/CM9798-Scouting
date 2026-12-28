@@ -25,22 +25,22 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 603,Blackpool,Competition 20,4,9,6,1,2,15,6,19
 609,Bristol C,Competition 20,5,9,5,2,2,15,7,17
 616,Carlisle,Competition 20,6,9,5,2,2,14,11,17
-612,Burnley,Competition 20,7,9,4,3,2,24,16,15
-646,Gillingham,Competition 20,8,9,5,0,4,17,15,15
-722,Watford,Competition 20,9,9,4,1,4,15,12,13
-679,Northampton,Competition 20,10,9,3,4,2,14,14,13
-610,Bristol R,Competition 20,11,9,4,1,4,13,12,13
-648,Grimsby,Competition 20,12,9,4,1,4,12,17,13
-734,York,Competition 20,13,9,3,3,3,14,16,12
-684,Oldham,Competition 20,14,9,4,0,5,12,12,12
-607,Brentford,Competition 20,15,9,3,2,4,12,9,11
-676,Millwall,Competition 20,16,9,3,2,4,12,15,11
-731,Wrexham,Competition 20,17,9,3,2,4,10,12,11
-704,Southend,Competition 20,18,9,3,1,5,10,19,10
-624,Chesterfield,Competition 20,19,9,2,4,3,9,12,10
-687,Plymouth,Competition 20,20,9,2,2,5,12,20,8
-727,Wigan,Competition 20,21,9,2,2,5,11,18,8
-590,Bournemouth,Competition 20,22,9,1,2,6,6,19,5
+610,Bristol R,Competition 20,7,10,5,1,4,16,12,16
+612,Burnley,Competition 20,8,9,4,3,2,24,16,15
+646,Gillingham,Competition 20,9,10,5,0,5,17,18,15
+679,Northampton,Competition 20,10,10,3,5,2,14,14,14
+731,Wrexham,Competition 20,11,10,4,2,4,12,13,14
+722,Watford,Competition 20,12,9,4,1,4,15,12,13
+648,Grimsby,Competition 20,13,9,4,1,4,12,17,13
+734,York,Competition 20,14,9,3,3,3,14,16,12
+684,Oldham,Competition 20,15,9,4,0,5,12,12,12
+727,Wigan,Competition 20,16,10,3,2,5,15,20,11
+607,Brentford,Competition 20,17,10,3,2,5,13,11,11
+676,Millwall,Competition 20,18,9,3,2,4,12,15,11
+624,Chesterfield,Competition 20,19,10,2,5,3,9,12,11
+704,Southend,Competition 20,20,9,3,1,5,10,19,10
+687,Plymouth,Competition 20,21,9,2,2,5,12,20,8
+590,Bournemouth,Competition 20,22,10,1,2,7,8,23,5
 667,Luton,Competition 20,23,9,1,1,7,10,17,4
 732,Wycombe,Competition 20,24,9,1,0,8,8,26,3
 675,Middlesbrough,English Division 1,1,9,7,2,0,20,6,23
@@ -68,26 +68,26 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 685,Oxford,English Division 1,23,9,2,0,7,5,16,6
 719,Tranmere,English Division 1,24,9,1,2,6,15,22,5
 714,Swansea,English Division 3,1,9,7,2,0,18,4,23
-664,Leyton Orient,English Division 3,2,9,6,1,2,17,9,19
-626,Colchester,English Division 3,3,9,5,3,1,11,7,18
-595,Barnet,English Division 3,4,9,5,2,2,17,9,17
-655,Hull,English Division 3,5,9,5,1,3,16,11,16
-651,Hartlepool,English Division 3,6,9,4,3,2,19,10,15
-694,Rotherham,English Division 3,7,9,5,0,4,14,6,15
-697,Scunthorpe,English Division 3,8,9,4,3,2,11,7,15
-641,Exeter,English Division 3,9,9,4,3,2,9,8,15
-686,Peterborough,English Division 3,10,9,4,2,3,11,9,14
-665,Lincoln,English Division 3,11,9,4,1,4,14,16,13
-614,Cambridge Utd,English Division 3,12,9,3,3,3,13,12,12
-693,Rochdale,English Division 3,13,9,3,2,4,12,10,11
-623,Chester,English Division 3,14,9,3,1,5,18,20,10
-615,Cardiff,English Division 3,15,9,3,1,5,14,14,10
-717,Torquay,English Division 3,16,9,3,1,5,11,19,10
-700,Shrewsbury,English Division 3,17,9,3,1,5,10,16,10
-634,Darlington,English Division 3,18,9,2,3,4,11,14,9
-608,Brighton,English Division 3,19,9,1,6,2,10,14,9
-668,Macclesfield,English Division 3,20,9,2,3,4,9,14,9
-683,Notts C,English Division 3,21,9,2,2,5,11,16,8
-696,Scarborough,English Division 3,22,9,2,2,5,9,16,8
+664,Leyton Orient,English Division 3,2,10,6,2,2,17,9,20
+595,Barnet,English Division 3,3,10,5,3,2,17,9,18
+697,Scunthorpe,English Division 3,4,10,5,3,2,14,9,18
+626,Colchester,English Division 3,5,9,5,3,1,11,7,18
+651,Hartlepool,English Division 3,6,10,4,4,2,20,11,16
+655,Hull,English Division 3,7,9,5,1,3,16,11,16
+694,Rotherham,English Division 3,8,9,5,0,4,14,6,15
+614,Cambridge Utd,English Division 3,9,10,4,3,3,14,12,15
+641,Exeter,English Division 3,10,9,4,3,2,9,8,15
+693,Rochdale,English Division 3,11,10,4,2,4,14,11,14
+686,Peterborough,English Division 3,12,9,4,2,3,11,9,14
+665,Lincoln,English Division 3,13,9,4,1,4,14,16,13
+683,Notts C,English Division 3,14,10,3,2,5,14,17,11
+623,Chester,English Division 3,15,10,3,1,6,19,22,10
+615,Cardiff,English Division 3,16,9,3,1,5,14,14,10
+634,Darlington,English Division 3,17,10,2,4,4,12,15,10
+717,Torquay,English Division 3,18,9,3,1,5,11,19,10
+700,Shrewsbury,English Division 3,19,10,3,1,6,11,19,10
+608,Brighton,English Division 3,20,10,1,6,3,12,17,9
+668,Macclesfield,English Division 3,21,9,2,3,4,9,14,9
+696,Scarborough,English Division 3,22,10,2,2,6,9,17,8
 671,Mansfield,English Division 3,23,9,2,1,6,8,25,7
 636,Doncaster,English Division 3,24,9,2,1,6,7,14,7
