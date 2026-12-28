@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "capture_id": "20261228T143631_514310Z_ba52bc",
-  "captured_at_utc": "2026-12-28T14:36:31.514310+00:00",
+  "capture_id": "20261228T143930_447718Z_c124d2",
+  "captured_at_utc": "2026-12-28T14:39:30.447718+00:00",
   "fixture": {
     "date": "1997-09-10",
     "home_id": 595,
@@ -510,7 +510,7 @@
           "yellow_cards": 0,
           "condition": 93,
           "player_status_raw": 3,
-          "match_participation": "unverified",
+          "match_participation": "sent off",
           "minute_on": null,
           "minute_off": 47
         },
@@ -778,7 +778,21 @@
     }
   ],
   "injuries": [],
+  "red_cards": [
+    {
+      "club_id": 636,
+      "club": "Doncaster",
+      "shirt": 4,
+      "player_id": 2603,
+      "player": "Richard Walker",
+      "minute": 47,
+      "status_raw": 3,
+      "event": "sent off",
+      "source": "decoded player status 3 and minute_off"
+    }
+  ],
   "injury_indicators_decoded": true,
+  "red_card_indicators_decoded": true,
   "candidate_selection": {
     "method": "unique",
     "active_candidate_count": 1,
@@ -790,11 +804,23 @@
   "is_halftime": null,
   "stop_reason": null,
   "pending_managed_club_injuries": [],
-  "red_cards": null,
-  "clock_incident_source": "injury status and incident minute decoded; clock/phase/red cards remain unknown",
+  "managed_club_red_cards": [
+    {
+      "club_id": 636,
+      "club": "Doncaster",
+      "shirt": 4,
+      "player_id": 2603,
+      "player": "Richard Walker",
+      "minute": 47,
+      "status_raw": 3,
+      "event": "sent off",
+      "source": "decoded player status 3 and minute_off"
+    }
+  ],
+  "clock_incident_source": "injury and dismissal status and incident minute decoded; general match clock/phase remain unknown. Dismissal status 3 validated by operator-labelled Walker example.",
   "status": "live snapshot; latest saved fixture matched",
   "limitations": [
-    "Clock/phase and red cards not decoded. Injury status 4 requires intervention; status 2 records a dealt-with injury; incident minute is not a general match clock. Halftime score raw may be unset before HT.",
+    "General match clock/phase not decoded. Injury status 4 requires intervention; status 2 records a dealt-with injury. Status 3 denotes a dismissal; straight red vs second yellow is not distinguished. A listed dismissal may have occurred earlier, and incident minute is not a general match clock. Halftime score raw may be unset before HT.",
     "Ratings of null indicate no recorded rating. Verify substitutions via game if needed."
   ]
 }
