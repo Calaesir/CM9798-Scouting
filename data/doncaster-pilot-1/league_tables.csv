@@ -8,13 +8,13 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 666,Liverpool,Competition 18,7,8,4,2,2,13,8,14
 678,Newcastle,Competition 18,8,6,4,0,2,17,10,12
 663,Leicester,Competition 18,9,8,3,3,2,9,10,12
-604,Bolton,Competition 18,10,8,3,1,4,10,9,10
-602,Blackburn,Competition 18,11,8,2,4,2,10,10,10
-620,Chelsea,Competition 18,12,8,3,1,4,8,10,10
-640,Everton,Competition 18,13,8,2,4,2,5,8,10
-703,Southampton,Competition 18,14,8,3,1,4,11,17,10
-593,Aston Villa,Competition 18,15,8,2,2,4,9,11,8
-632,Crystal Palace,Competition 18,16,8,2,2,4,9,12,8
+703,Southampton,Competition 18,10,9,3,2,4,12,18,11
+604,Bolton,Competition 18,11,8,3,1,4,10,9,10
+602,Blackburn,Competition 18,12,8,2,4,2,10,10,10
+620,Chelsea,Competition 18,13,8,3,1,4,8,10,10
+640,Everton,Competition 18,14,8,2,4,2,5,8,10
+632,Crystal Palace,Competition 18,15,9,2,3,4,10,13,9
+593,Aston Villa,Competition 18,16,8,2,2,4,9,11,8
 728,Wimbledon,Competition 18,17,8,2,1,5,3,9,7
 596,Barnsley,Competition 18,18,7,1,2,4,4,8,5
 725,West Ham,Competition 18,19,8,1,1,6,6,14,4
