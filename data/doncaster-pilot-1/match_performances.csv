@@ -14107,3 +14107,373 @@ doncaster-pilot-1:1997:757:640:10,doncaster-pilot-1:1997:757,Everton,4047,Gareth
 doncaster-pilot-1:1997:757:640:13,doncaster-pilot-1:1997:757,Everton,2643,Dave Watson,6,11,5,0,10,6,0,4,3,0,0,0,0,0,0,0,98
 doncaster-pilot-1:1997:757:640:14,doncaster-pilot-1:1997:757,Everton,511,Claus Thomsen,7,3,1,0,6,0,0,4,4,0,1,1,0,0,0,0,91
 doncaster-pilot-1:1997:757:640:15,doncaster-pilot-1:1997:757,Everton,4286,Don Hutchison,7,6,2,0,7,5,1,4,2,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:758:1005:0,doncaster-pilot-1:1997:758,Ajax,3711,Edwin Van Der Sar,7,8,4,0,15,9,3,1,1,0,0,0,0,0,0,1,88
+doncaster-pilot-1:1997:758:1005:2,doncaster-pilot-1:1997:758,Ajax,3664,Frank De Boer,7,12,10,0,11,6,1,9,5,1,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:758:1005:3,doncaster-pilot-1:1997:758,Ajax,3652,Danny Blind,7,15,13,0,27,15,3,10,7,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:758:1005:4,doncaster-pilot-1:1997:758,Ajax,61,Mariano Juan,7,17,12,0,14,6,1,15,9,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:758:1005:5,doncaster-pilot-1:1997:758,Ajax,3672,Dean Gorre,6,11,8,1,18,5,0,3,2,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:758:1005:6,doncaster-pilot-1:1997:758,Ajax,3921,Andrzej Rudy,7,15,10,1,17,8,2,10,7,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:758:1005:7,doncaster-pilot-1:1997:758,Ajax,4192,Andrej Demtsjenko,8,14,8,5,15,8,0,23,13,0,4,2,0,1,0,0,71
+doncaster-pilot-1:1997:758:1005:8,doncaster-pilot-1:1997:758,Ajax,2814,Jari Litmanen,6,18,12,0,26,11,0,16,9,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:758:1005:9,doncaster-pilot-1:1997:758,Ajax,3949, Dani,9,20,15,5,24,17,0,7,1,1,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:758:1005:10,doncaster-pilot-1:1997:758,Ajax,3694,Dennis Schulp,7,12,5,0,31,24,0,10,7,0,7,3,1,0,0,0,78
+doncaster-pilot-1:1997:758:1005:13,doncaster-pilot-1:1997:758,Ajax,3678,Peter Hoekstra,7,8,5,2,14,9,0,4,3,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:758:1610:0,doncaster-pilot-1:1997:758,Benfica,170,Michel Preud'homme,9,14,5,0,21,11,5,6,5,1,0,0,0,0,2,0,89
+doncaster-pilot-1:1997:758:1610:1,doncaster-pilot-1:1997:758,Benfica,3940,José Calado,6,17,8,0,18,5,4,19,9,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:758:1610:2,doncaster-pilot-1:1997:758,Benfica,1897,Scott Minto,7,12,8,0,21,10,4,13,7,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:758:1610:3,doncaster-pilot-1:1997:758,Benfica,287, Ronaldo,7,25,16,0,29,15,5,14,9,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:758:1610:4,doncaster-pilot-1:1997:758,Benfica,3989, Paulo Madeira,7,23,12,0,31,15,1,13,8,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:758:1610:5,doncaster-pilot-1:1997:758,Benfica,215,Erwin Sanchez,7,17,9,1,32,14,1,13,8,1,1,1,0,0,0,0,73
+doncaster-pilot-1:1997:758:1610:6,doncaster-pilot-1:1997:758,Benfica,3948,Jorge Couto,6,4,3,0,11,1,1,6,3,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:758:1610:7,doncaster-pilot-1:1997:758,Benfica,467,Karel Poborsky,7,26,11,0,26,18,1,20,6,1,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:758:1610:8,doncaster-pilot-1:1997:758,Benfica,1086,Brian Deane,6,6,4,1,19,5,0,11,4,1,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:758:1610:9,doncaster-pilot-1:1997:758,Benfica,3963, João Pinto,8,9,4,1,21,10,1,7,4,1,4,2,1,0,0,0,80
+doncaster-pilot-1:1997:758:1610:10,doncaster-pilot-1:1997:758,Benfica,4176,Nica Panduru,8,4,4,1,18,9,3,7,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:759:260:0,doncaster-pilot-1:1997:759,Anderlecht,4911,Zvonko Milojevic,9,8,6,0,17,2,6,9,3,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:759:260:1,doncaster-pilot-1:1997:759,Anderlecht,161,Olivier Doll,6,17,13,0,17,7,1,19,9,2,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:759:260:2,doncaster-pilot-1:1997:759,Anderlecht,157,Glen De Boeck,7,11,8,0,17,10,1,15,9,2,0,0,0,0,0,1,84
+doncaster-pilot-1:1997:759:260:3,doncaster-pilot-1:1997:759,Anderlecht,226,Suad Katana,8,17,8,0,34,16,6,12,8,1,0,0,0,0,2,0,72
+doncaster-pilot-1:1997:759:260:4,doncaster-pilot-1:1997:759,Anderlecht,3520,Pietro Vierchowod,7,12,8,0,29,15,3,12,5,2,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:759:260:5,doncaster-pilot-1:1997:759,Anderlecht,151,Walter Baseggio,6,17,7,1,25,9,1,17,5,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:759:260:9,doncaster-pilot-1:1997:759,Anderlecht,3756,James Obiorah,7,10,7,1,11,4,0,7,1,0,3,2,0,1,0,0,81
+doncaster-pilot-1:1997:759:260:10,doncaster-pilot-1:1997:759,Anderlecht,172,Enzo Scifo,6,17,6,1,21,11,0,10,4,0,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:759:1799:1,doncaster-pilot-1:1997:759,Athletic Bilbao,4521, Roberto Ríos,6,12,9,0,22,11,2,10,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:759:1799:2,doncaster-pilot-1:1997:759,Athletic Bilbao,4501,Íñigo Larrainzar,6,12,9,0,21,5,3,15,7,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:759:1799:3,doncaster-pilot-1:1997:759,Athletic Bilbao,4451,Rafael Alkorta,8,15,10,0,24,13,0,14,8,3,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:759:1799:4,doncaster-pilot-1:1997:759,Athletic Bilbao,4534,José Ángel Ziganda,7,9,7,0,13,8,0,11,7,1,0,0,0,0,0,2,84
+doncaster-pilot-1:1997:759:1799:6,doncaster-pilot-1:1997:759,Athletic Bilbao,4485,Jon Andoni Goikoetxea,8,16,11,0,17,9,2,15,9,0,1,1,0,0,0,0,77
+doncaster-pilot-1:1997:759:1799:7,doncaster-pilot-1:1997:759,Athletic Bilbao,4487,Julen Guerrero,8,10,3,1,27,18,0,12,7,0,2,1,0,1,0,0,77
+doncaster-pilot-1:1997:759:1799:9,doncaster-pilot-1:1997:759,Athletic Bilbao,4529,Ismael Urzáiz,7,12,7,2,12,6,0,10,8,0,3,0,0,0,3,0,82
+doncaster-pilot-1:1997:760:593:0,doncaster-pilot-1:1997:760,Aston Villa,81,Mark Bosnich,6,7,4,0,13,4,2,7,4,1,0,0,0,0,0,1,89
+doncaster-pilot-1:1997:760:593:1,doncaster-pilot-1:1997:760,Aston Villa,3977,Fernando Nelson,8,9,7,0,16,10,1,10,5,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:760:593:2,doncaster-pilot-1:1997:760,Aston Villa,4122,Steve Staunton,7,12,8,0,15,6,0,5,1,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:760:593:3,doncaster-pilot-1:1997:760,Aston Villa,1183,Ugo Ehiogu,8,17,14,0,20,10,1,16,9,2,0,0,0,0,2,0,82
+doncaster-pilot-1:1997:760:593:4,doncaster-pilot-1:1997:760,Aston Villa,2306,Riccardo Scimeca,7,17,13,0,14,8,0,9,7,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:760:593:5,doncaster-pilot-1:1997:760,Aston Villa,2494,Ian Taylor,8,24,20,0,23,10,1,16,10,0,1,0,0,0,2,0,71
+doncaster-pilot-1:1997:760:593:6,doncaster-pilot-1:1997:760,Aston Villa,1130,Mark Draper,7,10,7,1,17,9,0,15,5,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:760:593:7,doncaster-pilot-1:1997:760,Aston Villa,2408,Gareth Southgate,8,25,19,0,26,12,0,8,4,0,0,0,0,0,2,0,76
+doncaster-pilot-1:1997:760:593:8,doncaster-pilot-1:1997:760,Aston Villa,991,Stan Collymore,9,21,11,1,35,18,0,12,5,0,6,4,1,1,4,1,79
+doncaster-pilot-1:1997:760:593:9,doncaster-pilot-1:1997:760,Aston Villa,4623,Dwight Yorke,8,14,12,0,17,8,0,12,8,0,4,2,2,0,1,1,80
+doncaster-pilot-1:1997:760:593:10,doncaster-pilot-1:1997:760,Aston Villa,4073,Alan Kirby,8,8,2,2,16,8,0,4,1,0,1,1,0,0,0,0,85
+doncaster-pilot-1:1997:760:1160:0,doncaster-pilot-1:1997:760,Lazio,3390,Luca Marchegiani,6,17,9,0,36,12,3,9,1,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:760:1160:1,doncaster-pilot-1:1997:760,Lazio,3429,Giuseppe Pancaro,7,7,4,0,15,7,3,13,6,1,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:760:1160:2,doncaster-pilot-1:1997:760,Lazio,3414,Alessandro Nesta,7,16,11,1,26,14,1,25,15,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:760:1160:3,doncaster-pilot-1:1997:760,Lazio,3720,Franck Verlaat,7,10,7,0,24,13,0,9,3,2,0,0,0,0,2,0,83
+doncaster-pilot-1:1997:760:1160:4,doncaster-pilot-1:1997:760,Lazio,3357,Guerino Gottardi,4,9,4,0,16,3,1,3,2,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:760:1160:5,doncaster-pilot-1:1997:760,Lazio,4903,Vladimir Jugovic,5,16,7,0,23,8,0,9,3,0,0,0,0,0,2,0,84
+doncaster-pilot-1:1997:760:1160:6,doncaster-pilot-1:1997:760,Lazio,3515,Giorgio Venturin,7,13,7,1,23,11,0,12,9,2,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:760:1160:7,doncaster-pilot-1:1997:760,Lazio,422,Alen Boksic,6,14,10,2,22,5,0,7,4,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:760:1160:8,doncaster-pilot-1:1997:760,Lazio,3280,Pierluigi Casiraghi,6,8,4,0,25,12,0,11,5,1,0,0,0,0,0,1,86
+doncaster-pilot-1:1997:760:1160:9,doncaster-pilot-1:1997:760,Lazio,382,Marcelo Salas,5,3,2,0,15,5,0,11,6,1,0,0,0,0,0,1,82
+doncaster-pilot-1:1997:760:1160:10,doncaster-pilot-1:1997:760,Lazio,3391,Dario Marcolin,6,22,12,0,34,10,0,9,2,0,1,1,0,0,0,1,77
+doncaster-pilot-1:1997:760:1160:13,doncaster-pilot-1:1997:760,Lazio,3374,Giovanni Lopez,5,3,2,0,18,5,1,5,2,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:760:1160:14,doncaster-pilot-1:1997:760,Lazio,3384,Roberto Mancini,5,3,1,0,15,4,2,4,2,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:761:153:5,doncaster-pilot-1:1997:761,Austria Vienna,130,Anton Pfeffer,7,19,9,1,38,18,6,5,4,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:761:153:10,doncaster-pilot-1:1997:761,Austria Vienna,140,Peter Stoger,7,12,9,1,26,11,1,13,8,0,0,0,0,0,0,1,76
+doncaster-pilot-1:1997:761:592:0,doncaster-pilot-1:1997:761,Arsenal,2321,David Seaman,6,4,2,0,18,6,5,7,3,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:761:592:1,doncaster-pilot-1:1997:761,Arsenal,1109,Lee Dixon,7,11,8,0,14,8,2,7,5,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:761:592:2,doncaster-pilot-1:1997:761,Arsenal,2580,Matthew Upson,7,7,5,0,11,3,1,4,4,1,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:761:592:3,doncaster-pilot-1:1997:761,Arsenal,1681,Martin Keown,7,14,7,0,30,12,3,9,4,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:761:592:4,doncaster-pilot-1:1997:761,Arsenal,549,Tony Adams,7,13,12,0,16,3,1,7,5,1,0,0,0,0,1,0,86
+doncaster-pilot-1:1997:761:592:5,doncaster-pilot-1:1997:761,Arsenal,2949,Patrick Vieira,8,16,12,2,27,16,0,8,6,0,0,0,0,0,0,1,75
+doncaster-pilot-1:1997:761:592:6,doncaster-pilot-1:1997:761,Arsenal,3690,Marc Overmars,7,8,4,1,15,4,1,15,6,1,0,0,0,1,0,0,82
+doncaster-pilot-1:1997:761:592:7,doncaster-pilot-1:1997:761,Arsenal,2113,David Platt,7,19,13,1,22,9,1,11,4,1,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:761:592:8,doncaster-pilot-1:1997:761,Arsenal,2788,Ian Wright,8,16,11,2,20,12,0,7,1,0,3,2,1,0,0,0,84
+doncaster-pilot-1:1997:761:592:9,doncaster-pilot-1:1997:761,Arsenal,3651,Dennis Bergkamp,8,25,19,2,28,15,0,19,9,1,3,2,1,0,0,0,77
+doncaster-pilot-1:1997:761:592:10,doncaster-pilot-1:1997:761,Arsenal,2929,Emmanuel Petit,7,8,5,0,17,11,1,6,6,0,1,0,0,0,0,1,86
+doncaster-pilot-1:1997:761:592:11,doncaster-pilot-1:1997:761,Arsenal,3583,Christopher Wreh,8,11,7,3,11,7,1,8,5,0,1,1,0,0,0,1,83
+doncaster-pilot-1:1997:761:592:15,doncaster-pilot-1:1997:761,Arsenal,2885,Gilles Grimandi,7,2,1,0,1,1,0,2,2,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:762:975:1,doncaster-pilot-1:1997:762,Bochum,4958,Nesat Gülünoglu,6,18,11,1,26,8,5,15,4,0,2,1,0,0,0,0,76
+doncaster-pilot-1:1997:762:975:2,doncaster-pilot-1:1997:762,Bochum,3024,Torsten Kracht,6,9,2,0,18,7,5,16,7,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:762:975:3,doncaster-pilot-1:1997:762,Bochum,3925,Tomasz Waldoch,6,20,14,0,23,5,2,17,9,2,2,0,0,0,0,0,78
+doncaster-pilot-1:1997:762:975:7,doncaster-pilot-1:1997:762,Bochum,3074,Dariusz Wosz,7,12,9,3,19,10,0,8,5,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:762:975:9,doncaster-pilot-1:1997:762,Bochum,3903,Henryk Baluszynski,7,16,9,3,18,12,0,7,4,0,4,2,0,1,0,0,77
+doncaster-pilot-1:1997:762:666:0,doncaster-pilot-1:1997:762,Liverpool,1606,David James,8,8,2,0,12,4,2,5,2,1,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:762:666:1,doncaster-pilot-1:1997:762,Liverpool,4079,Jason McAteer,7,11,6,0,27,13,0,13,5,0,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:762:666:2,doncaster-pilot-1:1997:762,Liverpool,3838,Stig Inge Bjornebye,7,14,7,1,16,9,0,8,6,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:762:666:3,doncaster-pilot-1:1997:762,Liverpool,3856,Bjørn Tore Kvarme,8,10,5,0,28,11,3,13,4,3,0,0,0,0,2,1,83
+doncaster-pilot-1:1997:762:666:4,doncaster-pilot-1:1997:762,Liverpool,1824,Dominic Matteo,9,19,11,0,36,19,9,25,16,5,0,0,0,0,0,1,78
+doncaster-pilot-1:1997:762:666:5,doncaster-pilot-1:1997:762,Liverpool,2791,Mark Wright,8,17,15,0,30,12,5,15,7,3,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:762:666:6,doncaster-pilot-1:1997:762,Liverpool,449,Patrik Berger,8,6,4,1,12,4,0,23,12,4,2,1,0,1,0,1,75
+doncaster-pilot-1:1997:762:666:7,doncaster-pilot-1:1997:762,Liverpool,1867,Steve McManaman,8,7,5,2,22,12,0,3,1,0,3,1,0,1,2,0,88
+doncaster-pilot-1:1997:762:666:8,doncaster-pilot-1:1997:762,Liverpool,3043,Karl Heinz Riedle,9,12,9,1,24,14,1,14,6,1,9,4,3,0,4,0,83
+doncaster-pilot-1:1997:762:666:9,doncaster-pilot-1:1997:762,Liverpool,1279,Robbie Fowler,8,11,7,1,16,8,0,16,10,1,1,1,1,0,2,1,86
+doncaster-pilot-1:1997:762:666:10,doncaster-pilot-1:1997:762,Liverpool,1588,Paul Ince,7,5,1,0,9,2,0,10,4,0,1,1,1,0,0,0,86
+doncaster-pilot-1:1997:763:841:1,doncaster-pilot-1:1997:763,Bordeaux,2902,Lilian Laslandes,8,13,10,0,16,8,4,11,9,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:763:841:3,doncaster-pilot-1:1997:763,Bordeaux,3166,Miklos Lendvai,8,17,15,0,23,7,6,9,5,2,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:763:841:5,doncaster-pilot-1:1997:763,Bordeaux,3659,Peter Bosz,7,12,9,1,25,7,2,11,5,2,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:763:841:9,doncaster-pilot-1:1997:763,Bordeaux,2927,Jean-Pierre Papin,6,11,6,1,22,10,0,12,7,0,3,0,0,1,2,1,82
+doncaster-pilot-1:1997:763:1840:1,doncaster-pilot-1:1997:763,Deportivo,4455,Álvarez Armando,7,13,8,2,18,8,0,10,7,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:763:1840:2,doncaster-pilot-1:1997:763,Deportivo,4475, Donato,6,1,1,0,4,0,0,6,5,1,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:763:1840:3,doncaster-pilot-1:1997:763,Deportivo,3959, Hélder,7,17,11,0,27,11,5,10,5,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:763:1840:4,doncaster-pilot-1:1997:763,Deportivo,4518,Luis Miguel Ramis,6,20,12,0,24,7,3,11,8,0,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:763:1840:5,doncaster-pilot-1:1997:763,Deportivo,3638,Nourredine Naybet,6,13,6,0,19,10,0,10,9,0,0,0,0,0,2,0,85
+doncaster-pilot-1:1997:763:1840:6,doncaster-pilot-1:1997:763,Deportivo,3936,José Barroso,6,20,12,0,29,14,0,18,7,0,3,0,0,0,0,0,82
+doncaster-pilot-1:1997:763:1840:7,doncaster-pilot-1:1997:763,Deportivo,266, Flávio Conceição,7,17,10,5,25,10,0,13,8,0,0,0,0,0,2,0,85
+doncaster-pilot-1:1997:763:1840:8,doncaster-pilot-1:1997:763,Deportivo,4473,José Luis Deus,6,13,9,2,26,2,0,11,7,3,0,0,0,1,0,1,84
+doncaster-pilot-1:1997:763:1840:9,doncaster-pilot-1:1997:763,Deportivo,4504,Javier Manjarín,7,6,5,1,13,2,0,11,5,2,4,1,1,0,0,0,84
+doncaster-pilot-1:1997:763:1840:10,doncaster-pilot-1:1997:763,Deportivo,3632,Mustapha Hadji,7,21,11,0,19,10,0,13,8,0,1,1,0,0,0,0,74
+doncaster-pilot-1:1997:763:1840:13,doncaster-pilot-1:1997:763,Deportivo,2844,Jerome Bonnissel,7,10,8,2,21,8,2,13,7,0,1,1,0,0,0,0,77
+doncaster-pilot-1:1997:764:891:1,doncaster-pilot-1:1997:764,Kaiserslautern,3066,Martin Wagner,7,11,8,0,16,7,1,12,6,0,0,0,0,0,2,1,81
+doncaster-pilot-1:1997:764:891:2,doncaster-pilot-1:1997:764,Kaiserslautern,2985,Andreas Brehme,7,18,14,0,19,9,1,9,7,0,0,0,0,0,0,1,84
+doncaster-pilot-1:1997:764:891:3,doncaster-pilot-1:1997:764,Kaiserslautern,453,Miroslav Kadlec,8,18,15,0,17,8,0,15,9,3,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:764:891:4,doncaster-pilot-1:1997:764,Kaiserslautern,3029,Olaf Marschall,7,16,14,1,11,6,0,9,6,0,1,1,0,0,0,0,82
+doncaster-pilot-1:1997:764:891:9,doncaster-pilot-1:1997:764,Kaiserslautern,456,Pavel Kuka,7,12,6,1,13,5,0,9,6,1,3,0,0,0,0,0,84
+doncaster-pilot-1:1997:764:891:10,doncaster-pilot-1:1997:764,Kaiserslautern,4605,Ciriaco Sforza,8,17,13,2,23,13,0,13,7,1,2,0,0,0,2,0,81
+doncaster-pilot-1:1997:765:2010:0,doncaster-pilot-1:1997:765,Dinamo Kiev,4701,Valeri Vorobev,6,6,6,0,2,1,2,5,5,1,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:765:2010:1,doncaster-pilot-1:1997:765,Dinamo Kiev,4686,Yury Maksimov,7,13,8,2,18,8,0,9,4,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:765:2010:2,doncaster-pilot-1:1997:765,Dinamo Kiev,4695,Sergei Shmatovalenko,7,5,2,0,11,4,0,8,6,0,2,1,0,0,0,0,86
+doncaster-pilot-1:1997:765:2010:3,doncaster-pilot-1:1997:765,Dinamo Kiev,4677,Andrei Khomin,7,15,13,0,23,12,2,14,8,0,1,0,0,0,0,0,80
+doncaster-pilot-1:1997:765:2010:4,doncaster-pilot-1:1997:765,Dinamo Kiev,4681,Oleg Kuznetsov,9,16,11,0,18,9,4,16,7,1,1,1,0,0,0,0,82
+doncaster-pilot-1:1997:765:2010:5,doncaster-pilot-1:1997:765,Dinamo Kiev,4685,Oleg Luzhny,8,9,6,0,26,18,2,8,2,1,2,1,0,1,0,0,81
+doncaster-pilot-1:1997:765:2010:6,doncaster-pilot-1:1997:765,Dinamo Kiev,4690,Alexander Prizetko,8,23,13,6,23,9,1,10,6,1,1,1,1,0,0,0,82
+doncaster-pilot-1:1997:765:2010:7,doncaster-pilot-1:1997:765,Dinamo Kiev,4691,Vladislav Prudius,8,17,14,2,20,10,0,14,9,0,1,0,0,1,0,0,78
+doncaster-pilot-1:1997:765:2010:8,doncaster-pilot-1:1997:765,Dinamo Kiev,4694,Vladimir Sharan,8,10,6,0,15,10,0,18,10,0,1,1,1,0,0,0,74
+doncaster-pilot-1:1997:765:2010:9,doncaster-pilot-1:1997:765,Dinamo Kiev,4679,Sergei Kovalets,8,10,6,0,24,14,0,6,2,0,1,1,1,0,0,0,79
+doncaster-pilot-1:1997:765:2010:10,doncaster-pilot-1:1997:765,Dinamo Kiev,4692,Sergei Rebrov,8,12,7,4,31,16,0,10,5,1,1,1,0,1,1,1,77
+doncaster-pilot-1:1997:765:1657:1,doncaster-pilot-1:1997:765,Dinamo Moscow,192,Andrei Ostrovskyi,7,5,3,0,8,3,1,10,8,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:765:1657:3,doncaster-pilot-1:1997:765,Dinamo Moscow,146, Lukin,7,18,12,0,35,19,5,12,5,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:765:1657:5,doncaster-pilot-1:1997:765,Dinamo Moscow,201,Erik Yakhimovich,8,26,18,0,23,15,4,18,15,1,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:765:1657:10,doncaster-pilot-1:1997:765,Dinamo Moscow,4217,Yuri Tishkov,6,6,3,1,20,7,0,9,4,0,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:766:883:0,doncaster-pilot-1:1997:766,Dinamo Tblisi,2971,Nikoloz Schkeidze,5,0,0,0,2,0,1,2,2,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:766:883:1,doncaster-pilot-1:1997:766,Dinamo Tblisi,2957,David Guaramadze,7,7,7,0,9,3,0,9,3,0,3,1,1,0,0,0,77
+doncaster-pilot-1:1997:766:883:2,doncaster-pilot-1:1997:766,Dinamo Tblisi,2963,Chalva Khoudjadse,9,16,14,3,16,10,1,3,1,0,3,1,1,0,6,0,76
+doncaster-pilot-1:1997:766:883:3,doncaster-pilot-1:1997:766,Dinamo Tblisi,2966,Nugrari Lobjanidze,8,9,9,0,13,7,0,9,7,1,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:766:883:4,doncaster-pilot-1:1997:766,Dinamo Tblisi,2972,Murtazi Srelia,8,12,9,1,20,10,1,5,3,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:766:883:5,doncaster-pilot-1:1997:766,Dinamo Tblisi,2969,Zaza Revichvili,8,14,9,1,13,7,0,11,9,1,0,0,0,0,0,1,87
+doncaster-pilot-1:1997:766:883:6,doncaster-pilot-1:1997:766,Dinamo Tblisi,2974,Levan Tskitichvili,7,14,6,1,13,8,0,15,10,0,1,0,0,0,2,0,80
+doncaster-pilot-1:1997:766:883:7,doncaster-pilot-1:1997:766,Dinamo Tblisi,2952,Georgi Anchabadze,8,17,13,3,15,12,0,7,6,0,0,0,0,0,2,1,80
+doncaster-pilot-1:1997:766:883:8,doncaster-pilot-1:1997:766,Dinamo Tblisi,2967,Arziani Malbaz,8,12,11,0,19,8,0,19,12,0,4,2,0,1,0,0,73
+doncaster-pilot-1:1997:766:883:9,doncaster-pilot-1:1997:766,Dinamo Tblisi,2959,Gela Inalishvili,8,18,16,2,26,14,0,6,2,0,2,0,0,0,0,0,73
+doncaster-pilot-1:1997:766:883:10,doncaster-pilot-1:1997:766,Dinamo Tblisi,2965,Gia Kveladze,8,18,15,4,37,27,0,9,5,0,2,0,0,0,0,0,67
+doncaster-pilot-1:1997:766:883:14,doncaster-pilot-1:1997:766,Dinamo Tblisi,2955,Gocha Chikovani,8,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:767:2011:3,doncaster-pilot-1:1997:767,Dnepr,4675,Sergei Bezhenar,8,13,11,0,13,8,1,3,1,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:767:2011:5,doncaster-pilot-1:1997:767,Dnepr,4688,Andrey Polunin,9,25,17,0,26,23,0,18,14,2,3,1,0,1,0,0,72
+doncaster-pilot-1:1997:767:2011:9,doncaster-pilot-1:1997:767,Dnepr,4678,Sergei Konovalov,9,29,21,3,27,17,0,13,11,0,6,3,1,1,2,1,75
+doncaster-pilot-1:1997:768:663:0,doncaster-pilot-1:1997:768,Leicester,4711,Kasey Keller,6,5,5,0,8,7,1,1,1,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:768:663:1,doncaster-pilot-1:1997:768,Leicester,4369,Stephen Wright,7,10,9,0,12,4,0,6,4,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:768:663:2,doncaster-pilot-1:1997:768,Leicester,2577,Robert Ullathorne,8,5,4,0,9,7,0,9,7,0,1,1,1,0,0,0,82
+doncaster-pilot-1:1997:768:663:3,doncaster-pilot-1:1997:768,Leicester,1186,Matt Elliott,7,14,8,0,17,5,2,8,5,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:768:663:4,doncaster-pilot-1:1997:768,Leicester,4560,Pontus Kamark,7,11,9,0,7,2,0,5,3,0,2,1,0,1,0,0,84
+doncaster-pilot-1:1997:768:663:5,doncaster-pilot-1:1997:768,Leicester,4993,Theo Zagorakis,8,13,9,0,20,13,0,10,7,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:768:663:6,doncaster-pilot-1:1997:768,Leicester,2503,Scott Taylor,8,10,8,1,21,11,0,5,3,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:768:663:7,doncaster-pilot-1:1997:768,Leicester,3796,Neil Lennon,8,28,19,1,27,17,1,20,12,0,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:768:663:8,doncaster-pilot-1:1997:768,Leicester,1227,Graham Fenton,7,9,5,2,14,4,0,9,6,2,2,0,0,2,0,0,92
+doncaster-pilot-1:1997:768:663:9,doncaster-pilot-1:1997:768,Leicester,1477,Emile Heskey,9,15,10,2,13,8,0,16,10,1,5,3,3,0,2,0,78
+doncaster-pilot-1:1997:768:663:10,doncaster-pilot-1:1997:768,Leicester,1866,Sam McMahon,7,3,1,0,15,6,0,6,2,1,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:768:663:11,doncaster-pilot-1:1997:768,Leicester,1399,Steve Guppy,8,8,5,1,10,5,1,7,4,1,2,2,0,1,0,0,86
+doncaster-pilot-1:1997:768:663:13,doncaster-pilot-1:1997:768,Leicester,2651,Julian Watts,7,1,1,0,4,2,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:768:663:14,doncaster-pilot-1:1997:768,Leicester,2042,Garry Parker,7,8,4,1,5,0,0,3,2,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:769:1994:0,doncaster-pilot-1:1997:769,Fenerbahce,4661,Recber Rustu,9,14,11,0,17,6,3,11,8,1,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:769:1994:1,doncaster-pilot-1:1997:769,Fenerbahce,487,Jes Hogh,6,6,3,0,15,5,2,2,1,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:769:1994:2,doncaster-pilot-1:1997:769,Fenerbahce,4655,Senturk Kemalettin,6,5,4,0,10,2,0,5,3,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:769:1994:3,doncaster-pilot-1:1997:769,Fenerbahce,4666, Tarik,8,20,12,1,23,12,4,10,5,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:769:1994:4,doncaster-pilot-1:1997:769,Fenerbahce,3758,Uche Okechukwu,6,25,15,0,40,14,5,23,10,1,1,0,0,0,0,0,74
+doncaster-pilot-1:1997:769:1994:5,doncaster-pilot-1:1997:769,Fenerbahce,221,Elvir Bolic,7,25,15,0,28,13,2,28,11,6,2,0,0,0,0,0,71
+doncaster-pilot-1:1997:769:1994:6,doncaster-pilot-1:1997:769,Fenerbahce,4667,Korkut Tayfun,6,8,6,0,25,6,1,7,3,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:769:1994:7,doncaster-pilot-1:1997:769,Fenerbahce,4663, Selahattin,6,11,5,0,35,12,0,16,4,1,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:769:1994:8,doncaster-pilot-1:1997:769,Fenerbahce,4662,Sancakli Saffet,6,6,3,0,12,6,0,8,4,0,2,1,0,1,0,0,83
+doncaster-pilot-1:1997:769:1994:9,doncaster-pilot-1:1997:769,Fenerbahce,4168,Sabin Ilie,8,6,5,1,17,13,0,10,5,2,1,1,1,0,0,0,77
+doncaster-pilot-1:1997:769:1994:10,doncaster-pilot-1:1997:769,Fenerbahce,3759,Augustine Okocha,8,11,8,1,29,14,0,12,8,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:769:904:0,doncaster-pilot-1:1997:769,Borussia MGB,3015,Uwe Kamps,5,4,2,0,11,4,1,5,1,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:769:904:1,doncaster-pilot-1:1997:769,Borussia MGB,3051,Martin Schneider,8,15,11,1,14,9,0,11,8,0,1,1,0,0,2,0,81
+doncaster-pilot-1:1997:769:904:2,doncaster-pilot-1:1997:769,Borussia MGB,3010,Christian Hochstätter,7,12,6,0,16,9,0,16,8,1,1,1,1,0,0,0,76
+doncaster-pilot-1:1997:769:904:3,doncaster-pilot-1:1997:769,Borussia MGB,3019,Michael Klinkert,7,18,12,0,18,8,0,14,11,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:769:904:4,doncaster-pilot-1:1997:769,Borussia MGB,4542,Patrik Andersson,7,16,11,1,15,9,1,5,1,1,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:769:904:5,doncaster-pilot-1:1997:769,Borussia MGB,3863,Morten Pedersen,6,11,8,0,14,6,0,9,5,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:769:904:6,doncaster-pilot-1:1997:769,Borussia MGB,3075,Peter Wynhoff,7,20,13,0,21,11,0,13,9,0,2,0,0,0,0,0,78
+doncaster-pilot-1:1997:769:904:7,doncaster-pilot-1:1997:769,Borussia MGB,4171,Ioan Lupescu,7,15,11,1,16,10,0,17,11,1,1,1,0,0,0,0,76
+doncaster-pilot-1:1997:769:904:8,doncaster-pilot-1:1997:769,Borussia MGB,4574,Jorgen Pettersson,7,10,8,1,17,9,0,12,5,0,3,1,0,0,0,1,77
+doncaster-pilot-1:1997:769:904:9,doncaster-pilot-1:1997:769,Borussia MGB,3911,Andrzej Juskowiak,7,12,8,4,20,8,0,12,6,2,5,1,0,0,4,0,79
+doncaster-pilot-1:1997:769:904:10,doncaster-pilot-1:1997:769,Borussia MGB,3071,Marcel Witeczek,7,12,9,0,23,14,1,11,7,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:770:1072:1,doncaster-pilot-1:1997:770,Ferencvaros,3168,Peter Lipcsei,7,7,5,0,16,12,0,7,4,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:770:1072:2,doncaster-pilot-1:1997:770,Ferencvaros,3155,Attila Dragóner,8,14,10,0,17,3,2,20,14,2,2,0,0,0,0,0,79
+doncaster-pilot-1:1997:770:1072:3,doncaster-pilot-1:1997:770,Ferencvaros,3173,Andras Telek,7,16,9,0,28,12,3,6,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:770:1072:4,doncaster-pilot-1:1997:770,Ferencvaros,3162,Jozsef Keller,7,19,15,0,15,4,0,9,5,0,0,0,0,0,0,1,84
+doncaster-pilot-1:1997:770:1072:6,doncaster-pilot-1:1997:770,Ferencvaros,3172,Tibor Simon,8,17,10,0,27,15,1,9,3,0,3,1,1,0,0,0,75
+doncaster-pilot-1:1997:770:1072:8,doncaster-pilot-1:1997:770,Ferencvaros,3154,Lajos Detari,7,4,3,0,13,7,0,1,1,0,3,1,1,0,0,0,86
+doncaster-pilot-1:1997:770:341:10,doncaster-pilot-1:1997:770,Lokomotiv Sofia,319,Ivo Slavchev,6,10,5,0,19,7,0,10,7,0,0,0,0,0,0,1,76
+doncaster-pilot-1:1997:771:1025:1,doncaster-pilot-1:1997:771,Feyenoord,3713,Ulrich Van Gobbel,8,12,11,0,19,12,0,18,10,2,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:771:1025:2,doncaster-pilot-1:1997:771,Feyenoord,3734,Giovanni van Bronckhorst,8,11,9,0,17,9,1,7,3,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:771:1025:3,doncaster-pilot-1:1997:771,Feyenoord,3733,Clemens Zwijnenberg,8,18,9,0,28,16,0,8,6,1,0,0,0,0,0,1,88
+doncaster-pilot-1:1997:771:1025:4,doncaster-pilot-1:1997:771,Feyenoord,3671,Henk Fraser,8,13,7,0,23,13,2,12,4,1,2,0,0,0,0,2,81
+doncaster-pilot-1:1997:771:1025:5,doncaster-pilot-1:1997:771,Feyenoord,162,Marc Emmers,9,12,4,0,17,10,0,15,8,3,2,2,1,0,0,0,89
+doncaster-pilot-1:1997:771:1025:6,doncaster-pilot-1:1997:771,Feyenoord,4950,Jarda Paciorek,7,1,1,0,11,5,0,1,0,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:771:1025:7,doncaster-pilot-1:1997:771,Feyenoord,55,Julio Cruz,8,18,14,4,19,8,0,11,8,0,4,1,0,3,2,0,86
+doncaster-pilot-1:1997:771:1025:8,doncaster-pilot-1:1997:771,Feyenoord,4202,Igor Korneyev,10,19,11,2,26,16,1,15,6,1,4,3,2,1,3,0,76
+doncaster-pilot-1:1997:771:1025:9,doncaster-pilot-1:1997:771,Feyenoord,3723,Henk Vos,8,11,9,3,15,7,1,8,5,0,1,1,1,0,0,1,86
+doncaster-pilot-1:1997:771:1025:10,doncaster-pilot-1:1997:771,Feyenoord,3735,Jean-Paul Van Gastel,7,6,5,0,15,9,0,14,6,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:771:1025:11,doncaster-pilot-1:1997:771,Feyenoord,3736,Kees van Wonderen,8,3,2,1,1,0,0,3,2,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:771:1025:14,doncaster-pilot-1:1997:771,Feyenoord,4138,David Connolly,7,6,3,1,7,2,0,3,1,0,2,1,0,0,0,0,92
+doncaster-pilot-1:1997:771:1637:3,doncaster-pilot-1:1997:771,Dinamo Bucharest,4160,Gheorghe Ceausila,6,20,12,0,30,15,5,10,4,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:771:1637:9,doncaster-pilot-1:1997:771,Dinamo Bucharest,4169,Marian Ivan,5,6,3,0,17,11,0,11,4,2,2,0,0,0,2,0,84
+doncaster-pilot-1:1997:772:1980:0,doncaster-pilot-1:1997:772,Grasshopper,4616,Pascal Zuberbuhler,5,3,3,0,10,4,2,3,1,0,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:772:1980:2,doncaster-pilot-1:1997:772,Grasshopper,4597,Marcel Koller,8,12,9,1,10,6,0,9,5,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:772:1980:3,doncaster-pilot-1:1997:772,Grasshopper,4592,Alain Geiger,8,16,10,0,22,11,4,10,4,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:772:1980:7,doncaster-pilot-1:1997:772,Grasshopper,2968,Georgi Nemsadze,9,13,8,1,22,16,0,12,9,0,2,1,0,0,0,0,80
+doncaster-pilot-1:1997:772:1980:9,doncaster-pilot-1:1997:772,Grasshopper,4609,Kubilay Turkyilmaz,9,16,12,2,18,10,0,12,8,0,7,4,1,1,0,0,84
+doncaster-pilot-1:1997:773:1928:2,doncaster-pilot-1:1997:773,IFK Gothenburg,4571,Mikael Nilsson,7,15,11,0,23,11,4,12,4,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:773:1928:4,doncaster-pilot-1:1997:773,IFK Gothenburg,4567,Teddy Lucic,8,14,7,0,32,15,5,13,8,2,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:773:1928:6,doncaster-pilot-1:1997:773,IFK Gothenburg,4566,Stefan Lindqvist,6,1,1,0,11,1,0,7,2,0,0,0,0,0,0,1,90
+doncaster-pilot-1:1997:773:1928:7,doncaster-pilot-1:1997:773,IFK Gothenburg,4563,Stefan Landberg,7,24,12,2,29,15,1,18,11,1,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:773:1928:9,doncaster-pilot-1:1997:773,IFK Gothenburg,4550,Johnny Ekström,7,13,7,0,24,16,0,17,9,2,2,0,0,0,0,1,79
+doncaster-pilot-1:1997:773:1827:0,doncaster-pilot-1:1997:773,Atletico Madrid,4508,José Francisco Molina,6,10,6,0,12,4,3,6,2,2,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:773:1827:1,doncaster-pilot-1:1997:773,Atletico Madrid,4483,Delfí Geli,6,12,7,0,19,12,0,13,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:773:1827:2,doncaster-pilot-1:1997:773,Atletico Madrid,4528,Antonio Muñoz Toni,8,12,11,0,14,4,3,11,9,2,0,0,0,1,0,0,87
+doncaster-pilot-1:1997:773:1827:3,doncaster-pilot-1:1997:773,Atletico Madrid,4503,Juan Manuel López,7,20,12,0,28,10,0,13,6,2,0,0,0,0,0,1,81
+doncaster-pilot-1:1997:773:1827:4,doncaster-pilot-1:1997:773,Atletico Madrid,4524,Santiago Denia Santi,7,9,6,0,20,11,1,19,13,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:773:1827:5,doncaster-pilot-1:1997:773,Atletico Madrid,4463,José Luis Pérez Caminero,7,26,13,0,25,16,1,13,9,1,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:773:1827:6,doncaster-pilot-1:1997:773,Atletico Madrid,4913,Milinko Pantic,8,9,8,1,14,4,1,11,7,2,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:773:1827:7,doncaster-pilot-1:1997:773,Atletico Madrid,448,Radek Bejbl,7,6,3,0,24,11,1,23,14,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:773:1827:8,doncaster-pilot-1:1997:773,Atletico Madrid,3521,Christian Vieri,8,15,10,7,27,12,0,13,7,0,5,1,1,0,6,0,79
+doncaster-pilot-1:1997:773:1827:9,doncaster-pilot-1:1997:773,Atletico Madrid,4499,Francisco Narváez Kiko,7,8,8,0,14,8,0,10,5,1,5,2,0,0,1,0,83
+doncaster-pilot-1:1997:773:1827:10,doncaster-pilot-1:1997:773,Atletico Madrid,275, Juninho,7,6,5,1,7,5,0,1,0,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:773:1827:13,doncaster-pilot-1:1997:773,Atletico Madrid,4448,Juan Carlos Aguilera,7,2,2,0,2,1,0,1,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:773:1827:14,doncaster-pilot-1:1997:773,Atletico Madrid,4520,Fresnedoso Roberto,6,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:774:1155:0,doncaster-pilot-1:1997:774,Inter,3425,Gianluca Pagliuca,6,6,4,0,2,2,0,2,1,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:774:1155:1,doncaster-pilot-1:1997:774,Inter,77,Javier Zanetti,8,15,10,1,7,5,0,9,7,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:774:1155:2,doncaster-pilot-1:1997:774,Inter,3399,Mauro Milanese,8,11,8,1,11,5,0,21,13,2,3,0,0,0,0,0,81
+doncaster-pilot-1:1997:774:1155:3,doncaster-pilot-1:1997:774,Inter,3344,Fabio Galante,9,13,10,0,8,5,2,6,5,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:774:1155:4,doncaster-pilot-1:1997:774,Inter,3489,Sebastiano Siviglia,7,12,6,1,20,9,0,15,9,1,6,1,0,0,0,0,81
+doncaster-pilot-1:1997:774:1155:5,doncaster-pilot-1:1997:774,Inter,3424,Massimo Paganin,8,11,9,1,14,6,2,9,6,0,1,0,0,0,0,1,88
+doncaster-pilot-1:1997:774:1155:6,doncaster-pilot-1:1997:774,Inter,72,Diego Simeone,10,26,20,5,20,11,0,14,8,1,3,1,1,0,2,1,80
+doncaster-pilot-1:1997:774:1155:7,doncaster-pilot-1:1997:774,Inter,3729,Aaron Winter,9,12,7,1,13,7,0,5,2,0,1,1,1,1,0,0,90
+doncaster-pilot-1:1997:774:1155:8,doncaster-pilot-1:1997:774,Inter,2868,Youri Djorkaeff,9,18,15,2,21,15,0,14,10,0,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:774:1155:9,doncaster-pilot-1:1997:774,Inter,286, Ronaldo,10,21,18,5,18,13,0,12,8,1,11,6,1,2,0,0,72
+doncaster-pilot-1:1997:774:1155:10,doncaster-pilot-1:1997:774,Inter,4004,Paulo Sousa,10,20,16,3,13,8,0,19,11,3,4,1,1,1,0,0,76
+doncaster-pilot-1:1997:774:1155:15,doncaster-pilot-1:1997:774,Inter,3253,Giuseppe Bergomi,8,3,1,2,3,1,0,1,1,1,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:775:161:7,doncaster-pilot-1:1997:775,Wacker Moedling,129,Andreas Ogris,7,14,10,0,22,12,0,7,5,0,3,0,0,0,4,0,84
+doncaster-pilot-1:1997:775:161:8,doncaster-pilot-1:1997:775,Wacker Moedling,143,Peter Wurz,7,9,5,1,18,7,0,3,3,2,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:776:255:0,doncaster-pilot-1:1997:776,Standard,152,Gilbert Bodart,6,11,6,0,8,5,1,9,5,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:776:255:1,doncaster-pilot-1:1997:776,Standard,3631,Zouir El Khajjaj,7,5,4,0,11,8,0,9,5,1,2,1,0,0,0,0,84
+doncaster-pilot-1:1997:776:255:6,doncaster-pilot-1:1997:776,Standard,4584,Pär Zetterberg,7,5,4,0,19,8,0,13,6,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:777:1941:0,doncaster-pilot-1:1997:777,Malmö,4553,Jonnie Fedel,6,4,3,0,11,6,4,1,0,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:777:1941:1,doncaster-pilot-1:1997:777,Malmö,4561,Christian Karlsson,8,10,7,0,9,6,1,7,6,1,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:777:1941:5,doncaster-pilot-1:1997:777,Malmö,377,Nelson Parraguez,9,21,14,0,16,8,4,11,9,1,0,0,0,0,2,1,85
+doncaster-pilot-1:1997:777:1941:9,doncaster-pilot-1:1997:777,Malmö,4562,Niclas Kindvall,8,13,9,3,19,11,0,13,10,2,6,1,0,1,2,0,78
+doncaster-pilot-1:1997:777:1941:10,doncaster-pilot-1:1997:777,Malmö,4554,Jens Fjellström,8,11,6,2,13,12,0,7,4,0,0,0,0,1,0,0,78
+doncaster-pilot-1:1997:778:225:7,doncaster-pilot-1:1997:778,Lommel,4128,Eddy Bembuanakeve,6,12,4,0,27,8,2,17,7,1,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:778:1190:0,doncaster-pilot-1:1997:778,Sampdoria,3330,Fabrizio Ferron,5,7,5,0,9,3,2,6,1,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:778:1190:1,doncaster-pilot-1:1997:778,Sampdoria,3388,Moreno Mannini,8,15,11,0,19,10,0,8,7,3,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:778:1190:2,doncaster-pilot-1:1997:778,Sampdoria,3440,Emanuele Pesaresi,8,8,4,0,10,4,1,10,8,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:778:1190:3,doncaster-pilot-1:1997:778,Sampdoria,4909,Sinisa Mihaijlovic,8,13,7,0,16,11,1,8,4,0,1,1,0,0,0,0,82
+doncaster-pilot-1:1997:778:1190:4,doncaster-pilot-1:1997:778,Sampdoria,3281,Marcello Castellini,8,15,9,1,16,9,1,10,7,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:778:1190:5,doncaster-pilot-1:1997:778,Sampdoria,2841,Alain Boghossian,8,18,12,1,23,13,0,12,7,0,0,0,0,0,2,0,82
+doncaster-pilot-1:1997:778:1190:6,doncaster-pilot-1:1997:778,Sampdoria,3526,Nicola Zanini,7,7,3,0,5,2,0,6,3,0,0,0,0,0,2,0,92
+doncaster-pilot-1:1997:778:1190:7,doncaster-pilot-1:1997:778,Sampdoria,76,Juan Verón,8,17,12,1,17,10,0,10,6,0,2,1,1,0,2,0,79
+doncaster-pilot-1:1997:778:1190:8,doncaster-pilot-1:1997:778,Sampdoria,3511,Sandro Tovalieri,8,12,10,1,16,10,0,7,4,1,2,0,0,1,0,0,93
+doncaster-pilot-1:1997:778:1190:9,doncaster-pilot-1:1997:778,Sampdoria,3485,Giuseppe Signori,9,16,12,3,27,15,0,7,3,0,3,2,2,0,0,0,80
+doncaster-pilot-1:1997:778:1190:10,doncaster-pilot-1:1997:778,Sampdoria,3474,Alessio Scarchilli,7,12,7,1,18,9,0,8,4,0,0,0,0,0,0,1,81
+doncaster-pilot-1:1997:778:1190:11,doncaster-pilot-1:1997:778,Sampdoria,3404,Vincenzo Montella,6,3,1,0,7,1,0,2,0,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:778:1190:13,doncaster-pilot-1:1997:778,Sampdoria,3245,David Balleri,6,11,7,0,12,3,0,5,5,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:778:1190:15,doncaster-pilot-1:1997:778,Sampdoria,64,Miguel Angel Morales,7,7,4,0,10,5,0,5,2,0,2,1,0,1,0,0,92
+doncaster-pilot-1:1997:779:1977:0,doncaster-pilot-1:1997:779,Sion,4598,Stephan Lehmann,6,10,8,0,9,6,1,4,4,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:779:1977:7,doncaster-pilot-1:1997:779,Sion,4608,Patrick Sylvestre,8,8,5,0,10,5,0,6,4,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:779:1977:9,doncaster-pilot-1:1997:779,Sion,3600,Darko Pancev,8,16,11,1,17,13,0,9,6,0,4,2,1,1,0,0,81
+doncaster-pilot-1:1997:779:1977:10,doncaster-pilot-1:1997:779,Sion,3178,Otto Vincze,7,11,8,0,22,8,0,13,10,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:780:833:2,doncaster-pilot-1:1997:780,Metz,2896,Sylvain Kastendeuch,7,18,13,0,26,14,4,11,7,0,1,0,0,0,2,0,82
+doncaster-pilot-1:1997:780:833:4,doncaster-pilot-1:1997:780,Metz,349,Rigobert Song Bahanag,7,15,12,0,24,10,3,7,5,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:780:833:5,doncaster-pilot-1:1997:780,Metz,4376,Amara Traore,6,16,7,0,29,13,0,14,9,0,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:780:833:6,doncaster-pilot-1:1997:780,Metz,153,Danny Boffin,7,15,9,0,19,10,0,13,8,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:780:833:10,doncaster-pilot-1:1997:780,Metz,2931,Robert Pires,6,16,11,2,17,7,0,11,5,0,2,0,0,0,0,0,74
+doncaster-pilot-1:1997:781:835:2,doncaster-pilot-1:1997:781,Nantes,4374,Samba N'Diaye,9,14,11,3,15,8,0,11,9,1,3,2,1,0,4,0,81
+doncaster-pilot-1:1997:781:835:7,doncaster-pilot-1:1997:781,Nantes,4642,Adel Sellimi,7,13,9,0,19,10,0,17,10,1,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:781:1062:6,doncaster-pilot-1:1997:781,Vitesse,3682,Michel Kreek,6,17,9,1,20,8,1,19,11,0,0,0,0,0,2,0,81
+doncaster-pilot-1:1997:781:1062:7,doncaster-pilot-1:1997:781,Vitesse,3126,Nikos Mahlas,6,2,1,0,17,7,0,4,0,0,1,1,0,0,0,0,84
+doncaster-pilot-1:1997:782:999:10,doncaster-pilot-1:1997:782,PAOK,3136,Zissis Vrizas,6,8,6,1,20,8,0,14,8,1,4,1,0,1,0,0,73
+doncaster-pilot-1:1997:782:557:9,doncaster-pilot-1:1997:782,Vejle,3592,Dejvi Glavevski,8,22,18,4,14,9,0,8,4,0,7,2,0,0,2,0,82
+doncaster-pilot-1:1997:783:816:0,doncaster-pilot-1:1997:783,Auxerre,2850,Lionel Charbonnier,6,3,2,0,9,5,2,0,0,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:783:816:1,doncaster-pilot-1:1997:783,Auxerre,2825,Kuami Agboh,8,3,3,1,5,2,0,15,10,1,1,0,0,0,0,0,91
+doncaster-pilot-1:1997:783:816:2,doncaster-pilot-1:1997:783,Auxerre,2831,Éric Assati,8,17,14,0,20,8,2,9,5,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:783:816:3,doncaster-pilot-1:1997:783,Auxerre,2892,Jean-Sébastien Jaurès,7,15,10,0,19,6,1,8,5,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:783:816:4,doncaster-pilot-1:1997:783,Auxerre,2883,Alain Goma,8,12,7,0,20,8,0,19,15,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:783:816:5,doncaster-pilot-1:1997:783,Auxerre,2944,Franck Silvestre,9,19,18,0,17,8,3,9,7,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:783:816:6,doncaster-pilot-1:1997:783,Auxerre,2943,Antoine Sibierski,8,13,8,0,14,7,0,14,7,1,3,1,0,1,0,1,80
+doncaster-pilot-1:1997:783:816:7,doncaster-pilot-1:1997:783,Auxerre,2897,Yann Lachuer,9,22,18,2,16,8,1,7,5,1,2,1,1,0,0,0,90
+doncaster-pilot-1:1997:783:816:8,doncaster-pilot-1:1997:783,Auxerre,2918,Steve Marlet,9,26,20,5,17,11,0,15,10,1,5,4,0,1,0,1,78
+doncaster-pilot-1:1997:783:816:9,doncaster-pilot-1:1997:783,Auxerre,2886,Stéphane Guivarc'h,9,28,24,3,17,13,0,8,3,0,10,3,2,1,0,0,78
+doncaster-pilot-1:1997:783:816:10,doncaster-pilot-1:1997:783,Auxerre,2900,Sabri Lamouchi,7,17,10,1,24,8,1,10,8,0,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:783:816:11,doncaster-pilot-1:1997:783,Auxerre,2911,Marc Libbra,9,8,5,2,14,10,0,2,0,0,2,1,1,1,0,0,91
+doncaster-pilot-1:1997:783:816:12,doncaster-pilot-1:1997:783,Auxerre,2857,Fabien Cool,5,2,2,0,4,1,1,0,0,0,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:784:925:1,doncaster-pilot-1:1997:784,Schalke 04,457,Radoslav Latal,7,11,9,0,15,4,1,13,4,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:784:925:3,doncaster-pilot-1:1997:784,Schalke 04,502,Peter Nielsen,8,15,8,2,15,7,1,11,4,0,0,0,0,0,1,0,79
+doncaster-pilot-1:1997:784:925:5,doncaster-pilot-1:1997:784,Schalke 04,3667,Johan De Kock,7,15,11,0,26,11,3,13,9,0,0,0,0,0,0,1,83
+doncaster-pilot-1:1997:784:925:6,doncaster-pilot-1:1997:784,Schalke 04,178,Marc Wilmots,9,22,13,2,28,14,0,13,8,0,2,2,2,1,0,0,80
+doncaster-pilot-1:1997:784:925:7,doncaster-pilot-1:1997:784,Schalke 04,462,Jiri Nemec,7,11,7,1,22,8,1,26,11,4,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:784:925:9,doncaster-pilot-1:1997:784,Schalke 04,3669,Rene Eijkelkamp,9,13,6,3,19,8,0,13,7,1,2,2,2,0,3,0,89
+doncaster-pilot-1:1997:784:925:10,doncaster-pilot-1:1997:784,Schalke 04,3062,Olaf Thon,8,13,10,4,15,3,0,12,10,2,1,0,0,1,0,1,82
+doncaster-pilot-1:1997:784:158:5,doncaster-pilot-1:1997:784,Salzburg,3924,Roman Szewczyk,8,20,17,0,28,13,4,9,6,2,1,1,0,0,2,0,83
+doncaster-pilot-1:1997:784:158:8,doncaster-pilot-1:1997:784,Salzburg,3584,Valdas Ivanauskas,6,11,7,2,26,13,0,12,7,2,2,0,0,0,0,0,80
+doncaster-pilot-1:1997:785:1226:3,doncaster-pilot-1:1997:785,Skonto Riga,3572,Einars Gnedoy,6,10,8,0,21,5,3,17,11,4,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:785:1226:7,doncaster-pilot-1:1997:785,Skonto Riga,3574,Yury Shevlyakov,7,15,10,3,29,13,0,15,5,1,0,0,0,0,2,0,74
+doncaster-pilot-1:1997:785:1995:0,doncaster-pilot-1:1997:785,Galatasaray,4671,Kilimci Volkan,5,8,6,0,5,2,2,10,7,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:785:1995:1,doncaster-pilot-1:1997:785,Galatasaray,4664,Kaya Suat,8,10,8,0,14,10,0,7,3,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:785:1995:2,doncaster-pilot-1:1997:785,Galatasaray,4164,Iulian Filipescu,8,7,4,0,5,3,0,10,7,2,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:785:1995:3,doncaster-pilot-1:1997:785,Galatasaray,4653, Fatih,6,5,4,0,10,6,0,7,1,0,3,0,0,1,0,0,92
+doncaster-pilot-1:1997:785:1995:4,doncaster-pilot-1:1997:785,Galatasaray,4648,Erdem Arif,7,9,5,1,17,6,0,8,5,1,4,1,1,0,0,0,80
+doncaster-pilot-1:1997:785:1995:5,doncaster-pilot-1:1997:785,Galatasaray,4178,Gheorghe Popescu,7,14,8,1,25,13,1,26,21,1,3,0,0,0,0,0,69
+doncaster-pilot-1:1997:785:1995:6,doncaster-pilot-1:1997:785,Galatasaray,4659,Coskan Osman,8,15,10,0,16,10,1,5,5,0,0,0,0,0,2,0,83
+doncaster-pilot-1:1997:785:1995:7,doncaster-pilot-1:1997:785,Galatasaray,4166,Gheorghe Hagi,7,14,8,0,24,11,0,13,7,2,2,0,0,0,0,0,78
+doncaster-pilot-1:1997:785:1995:8,doncaster-pilot-1:1997:785,Galatasaray,4668,Kerimoglu Tugay,8,22,19,4,22,13,0,11,7,1,4,0,0,0,0,1,76
+doncaster-pilot-1:1997:785:1995:9,doncaster-pilot-1:1997:785,Galatasaray,4665,Hakan Sukur,7,18,14,0,25,8,2,10,6,0,2,1,1,0,2,0,86
+doncaster-pilot-1:1997:785:1995:10,doncaster-pilot-1:1997:785,Galatasaray,4652,Pembe Ergun,7,14,10,0,19,9,0,14,5,0,0,0,0,0,0,1,78
+doncaster-pilot-1:1997:785:1995:11,doncaster-pilot-1:1997:785,Galatasaray,4651, Emre,7,10,6,0,12,6,0,5,2,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:785:1995:13,doncaster-pilot-1:1997:785,Galatasaray,4670,Inceefe Vedat,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:786:1021:1,doncaster-pilot-1:1997:786,Twente,205,Luis Cristaldo,7,12,9,0,14,6,0,15,8,2,0,0,0,0,1,0,82
+doncaster-pilot-1:1997:786:1021:6,doncaster-pilot-1:1997:786,Twente,2822,Antti Sumiala,8,7,2,4,10,4,0,3,3,0,2,2,2,0,0,0,81
+doncaster-pilot-1:1997:786:1021:7,doncaster-pilot-1:1997:786,Twente,3058,Rico Steinmann,8,12,8,0,15,7,1,18,11,2,1,0,0,1,2,1,72
+doncaster-pilot-1:1997:786:1021:9,doncaster-pilot-1:1997:786,Twente,3657,John Bosman,8,19,14,2,11,9,0,21,17,1,6,2,0,1,0,0,77
+doncaster-pilot-1:1997:786:1201:1,doncaster-pilot-1:1997:786,Udinese,163,Regis Genaux,6,9,5,0,35,12,0,14,6,3,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:786:1201:2,doncaster-pilot-1:1997:786,Udinese,522,Hazem Emam,5,11,5,0,26,4,0,29,12,0,1,1,0,0,0,0,78
+doncaster-pilot-1:1997:786:1201:3,doncaster-pilot-1:1997:786,Udinese,3258,Valerio Bertotto,6,1,1,0,7,3,1,5,0,1,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:786:1201:5,doncaster-pilot-1:1997:786,Udinese,3277,Massimiliano Cappioli,7,10,5,1,14,2,1,7,2,4,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:786:1201:8,doncaster-pilot-1:1997:786,Udinese,3446,Paolo Poggi,7,5,1,0,22,9,0,6,2,0,5,3,1,0,2,0,85
+doncaster-pilot-1:1997:786:1201:10,doncaster-pilot-1:1997:786,Udinese,3350,Michele Gelsi,7,9,8,1,19,9,1,24,13,1,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:787:1706:0,doncaster-pilot-1:1997:787,Celtic,1359,Jon Gould,6,5,5,0,6,1,2,4,4,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:787:1706:1,doncaster-pilot-1:1997:787,Celtic,3234,Enrico Annoni,9,20,12,0,16,9,1,18,14,2,1,0,0,0,0,0,84
+doncaster-pilot-1:1997:787:1706:2,doncaster-pilot-1:1997:787,Celtic,4229,Tom Boyd,8,19,14,1,22,8,3,8,3,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:787:1706:3,doncaster-pilot-1:1997:787,Celtic,2464,Alan Stubbs,8,13,10,0,16,6,1,9,7,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:787:1706:4,doncaster-pilot-1:1997:787,Celtic,508,Marc Rieper,7,16,14,0,20,9,1,13,8,1,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:787:1706:5,doncaster-pilot-1:1997:787,Celtic,4291,Paul Lambert,7,15,12,1,29,11,0,13,6,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:787:1706:6,doncaster-pilot-1:1997:787,Celtic,3061,Andreas Thom,9,12,6,1,17,8,1,13,8,0,2,2,1,0,0,0,84
+doncaster-pilot-1:1997:787:1706:7,doncaster-pilot-1:1997:787,Celtic,1638,Tommy Johnson,8,11,8,2,8,5,0,11,7,0,3,1,1,0,2,0,87
+doncaster-pilot-1:1997:787:1706:8,doncaster-pilot-1:1997:787,Celtic,4252,Simon Donnelly,7,12,11,1,16,6,0,14,8,1,6,1,0,2,0,0,75
+doncaster-pilot-1:1997:787:1706:9,doncaster-pilot-1:1997:787,Celtic,4564,Henrik Larsson,8,12,5,2,23,11,0,10,10,1,2,1,1,0,2,0,75
+doncaster-pilot-1:1997:787:1706:10,doncaster-pilot-1:1997:787,Celtic,3653,Regi Blinker,8,26,21,1,25,13,2,9,7,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:787:1706:13,doncaster-pilot-1:1997:787,Celtic,2916,Stéphane Mahé,8,6,4,0,3,1,0,7,5,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:787:1706:14,doncaster-pilot-1:1997:787,Celtic,4339,Phil O'Donnell,8,1,1,0,3,2,0,0,0,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:788:1900:0,doncaster-pilot-1:1997:788,Valencia,4535,Andoni Zubizarreta,5,0,0,0,2,0,0,2,1,1,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:788:1900:1,doncaster-pilot-1:1997:788,Valencia,2829,Jocelyn Angloma,8,14,12,2,22,17,0,20,7,1,0,0,0,1,0,0,81
+doncaster-pilot-1:1997:788:1900:2,doncaster-pilot-1:1997:788,Valencia,3279,Amedeo Carboni,8,16,10,0,18,15,0,7,5,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:788:1900:3,doncaster-pilot-1:1997:788,Valencia,56,Fernando Gabriel Cáceres,9,17,12,1,16,11,1,4,3,1,1,0,0,1,0,0,90
+doncaster-pilot-1:1997:788:1900:4,doncaster-pilot-1:1997:788,Valencia,4462,Francisco José Camarasa,8,11,11,0,13,6,0,11,7,0,0,0,0,0,1,0,90
+doncaster-pilot-1:1997:788:1900:5,doncaster-pilot-1:1997:788,Valencia,4896,Miroslav Djukic,8,17,14,0,24,13,0,6,3,0,2,1,0,0,2,0,83
+doncaster-pilot-1:1997:788:1900:6,doncaster-pilot-1:1997:788,Valencia,4507,Luis Milla,8,11,7,2,4,2,0,7,4,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:788:1900:7,doncaster-pilot-1:1997:788,Valencia,65,Ariel Arnaldo Ortega,10,21,19,2,19,11,0,16,9,0,15,10,4,0,2,1,77
+doncaster-pilot-1:1997:788:1900:10,doncaster-pilot-1:1997:788,Valencia,4479,Gómez Colomer Fernando,9,16,10,3,12,9,1,16,7,1,4,1,0,0,2,0,74
+doncaster-pilot-1:1997:789:1257:4,doncaster-pilot-1:1997:789,Pelister Bitola,3593,Kire Grozdanov,7,10,6,0,25,14,2,9,4,0,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:790:669:0,doncaster-pilot-1:1997:790,Man City,3835,Tommy Wright,7,5,5,0,5,1,0,7,6,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:790:669:1,doncaster-pilot-1:1997:790,Man City,810,Ian Brightwell,7,4,3,1,7,2,0,20,11,2,1,1,0,1,0,1,78
+doncaster-pilot-1:1997:790:669:2,doncaster-pilot-1:1997:790,Man City,3788,Kevin Horlock,8,10,9,2,9,6,0,17,8,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:790:669:3,doncaster-pilot-1:1997:790,Man City,3783,Danny Griffin,8,7,6,0,16,7,3,21,15,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:790:669:4,doncaster-pilot-1:1997:790,Man City,4871,Kit Symons,7,12,8,0,14,6,2,16,10,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:790:669:5,doncaster-pilot-1:1997:790,Man City,1625,Richard Jobson,7,10,6,0,17,7,2,11,6,0,1,1,0,0,0,0,83
+doncaster-pilot-1:1997:790:669:6,doncaster-pilot-1:1997:790,Man City,1461,Neil Heaney,7,13,6,1,13,9,0,15,10,1,3,0,0,0,0,0,49
+doncaster-pilot-1:1997:790:669:7,doncaster-pilot-1:1997:790,Man City,830,Michael Brown,8,16,10,3,17,8,0,9,4,1,2,2,0,0,0,0,72
+doncaster-pilot-1:1997:790:669:8,doncaster-pilot-1:1997:790,Man City,2275,Craig Russell,8,13,11,3,18,5,0,13,4,0,3,1,1,0,4,0,78
+doncaster-pilot-1:1997:790:669:9,doncaster-pilot-1:1997:790,Man City,3047,Uwe Rosler,7,7,6,1,15,8,0,15,10,0,6,3,0,0,4,0,76
+doncaster-pilot-1:1997:790:669:10,doncaster-pilot-1:1997:790,Man City,3804,Gerard McMahon,7,13,9,2,20,9,0,15,6,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:790:669:11,doncaster-pilot-1:1997:790,Man City,2101,Martin Phillips,6,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:790:710:0,doncaster-pilot-1:1997:790,Stockport,1995,Eric Nixon,9,18,10,0,19,8,6,25,9,3,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:790:710:1,doncaster-pilot-1:1997:790,Stockport,993,Sean Connelly,5,5,3,0,15,1,1,9,3,0,1,1,0,0,0,0,86
+doncaster-pilot-1:1997:790:710:2,doncaster-pilot-1:1997:790,Stockport,2771,Colin Woodthorpe,6,2,0,0,8,2,0,12,6,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:790:710:3,doncaster-pilot-1:1997:790,Stockport,1104,Tony Dinning,7,9,6,0,16,6,3,13,10,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:790:710:4,doncaster-pilot-1:1997:790,Stockport,1254,Mike Flynn,8,10,9,0,19,4,7,31,14,4,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:790:710:5,doncaster-pilot-1:1997:790,Stockport,4226,Tom Bennett,7,10,5,1,10,2,0,13,7,0,1,1,0,0,2,1,86
+doncaster-pilot-1:1997:790:710:6,doncaster-pilot-1:1997:790,Stockport,4141,Jim Gannon,6,6,6,0,13,4,1,12,7,0,0,0,0,0,0,1,80
+doncaster-pilot-1:1997:790:710:7,doncaster-pilot-1:1997:790,Stockport,3883,Estanisaiao Strunway,8,15,7,2,18,9,0,22,13,2,0,0,0,1,0,1,71
+doncaster-pilot-1:1997:790:710:8,doncaster-pilot-1:1997:790,Stockport,1964,Andy Mutch,7,13,7,3,19,6,1,23,12,0,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:790:710:9,doncaster-pilot-1:1997:790,Stockport,1696,Chris Kiwomya,7,6,5,0,15,8,0,13,4,1,2,2,1,0,0,0,75
+doncaster-pilot-1:1997:790:710:10,doncaster-pilot-1:1997:790,Stockport,1000,Paul Cook,7,4,1,0,15,10,0,14,8,3,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:790:710:11,doncaster-pilot-1:1997:790,Stockport,3942,Luis Miguel Cavaco,6,1,0,0,4,1,0,7,4,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:790:710:13,doncaster-pilot-1:1997:790,Stockport,4868,Damon Searle,6,5,1,0,8,2,2,5,0,1,0,0,0,0,0,0,90
