@@ -1,0 +1,10 @@
+{
+  "event_id": "50f63444efaa42a6ba08fff13d677472",
+  "observed_at_utc": "2026-12-29T22:14:38.581383+00:00",
+  "heading": "Hawthorne Injured",
+  "message": "Mark Hawthorne will be out for about a week with a damaged shoulder sustained during training today.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
