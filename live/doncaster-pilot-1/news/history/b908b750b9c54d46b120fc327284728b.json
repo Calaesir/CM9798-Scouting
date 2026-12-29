@@ -1,0 +1,10 @@
+{
+  "event_id": "b908b750b9c54d46b120fc327284728b",
+  "observed_at_utc": "2026-12-29T19:48:16.161380+00:00",
+  "heading": "Approach For Hoddle",
+  "message": "Oldham Athletic have made an offer for Carl Hoddle.",
+  "source": "calibration_confirmed",
+  "operator_confirmed": true,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

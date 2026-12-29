@@ -3,12 +3,22 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "a5f034eac4e0418dbbbd7f5337fd0687",
-      "observed_at_utc": "2026-12-29T19:43:41.099603+00:00",
-      "heading": "Esdaille Returns",
-      "message": "Darren Esdaille has recovered from concussion. His physical condition is currently at 100%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
+      "event_id": "b908b750b9c54d46b120fc327284728b",
+      "observed_at_utc": "2026-12-29T19:48:16.161380+00:00",
+      "heading": "Approach For Hoddle",
+      "message": "Oldham Athletic have made an offer for Carl Hoddle.",
+      "source": "calibration_confirmed",
+      "operator_confirmed": true,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "8817b9c3b20a4a4e8cd481bfa802d022",
+      "observed_at_utc": "2026-12-29T19:48:31.519612+00:00",
+      "heading": "Approach For Hoddle",
+      "message": "Oldham Athletic have made an offer for Carl Hoddle.",
+      "source": "decision",
+      "operator_confirmed": true,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     }
