@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "11aa0b0d3f2b4a84b3178e2c510380d6",
-  "observed_at_utc": "2026-12-29T20:46:22.653843+00:00",
+  "event_id": "30b264fb67f949e99dd29db0f0566289",
+  "observed_at_utc": "2026-12-29T20:51:36.201685+00:00",
   "heading": "Approach For Hoddle",
-  "message": "Wigan Athletic have made an offer for Carl Hoddle.\nCash Offering: £160k",
+  "message": "Oldham Athletic made an offer for Carl Hoddle. >Please accept or refuse the offer.\nCash Offering: £160k",
   "source": "decision",
   "operator_confirmed": true,
-  "game_date": "1997-12-11",
+  "game_date": "1997-12-12",
   "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
   "transfer_offer": {
     "cash_offer_display": "£160k",
     "cash_offer_gbp": 160000,
-    "game_date": "1997-12-11",
+    "game_date": "1997-12-12",
     "cash_offer_source": "heading-linked rendered game screen",
     "matching_render_copies": 1,
     "exchange_terms_status": "not decoded"
