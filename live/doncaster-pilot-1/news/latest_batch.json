@@ -3,10 +3,30 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "0d01ad597bfb4d2098c4e4d4b93e5db4",
-      "observed_at_utc": "2026-12-29T20:44:16.672876+00:00",
+      "event_id": "d40ac86157b6464696115e44c49bf3ae",
+      "observed_at_utc": "2026-12-29T20:45:57.643413+00:00",
       "heading": "Approach For Hoddle",
-      "message": "Carlisle United have made an offer for Carl Hoddle.\nCash Offering: £160k",
+      "message": "Carlisle United's £160,000 offer for Carl Hoddle of Doncaster Rovers has been accepted.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "55425b3b80da4051acfd02439f4f6aec",
+      "observed_at_utc": "2026-12-29T20:45:59.288082+00:00",
+      "heading": "Approach For Hoddle",
+      "message": "Wigan Athletic have made an offer for Carl Hoddle.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "11aa0b0d3f2b4a84b3178e2c510380d6",
+      "observed_at_utc": "2026-12-29T20:46:22.653843+00:00",
+      "heading": "Approach For Hoddle",
+      "message": "Wigan Athletic have made an offer for Carl Hoddle.\nCash Offering: £160k",
       "source": "decision",
       "operator_confirmed": true,
       "game_date": "1997-12-11",
