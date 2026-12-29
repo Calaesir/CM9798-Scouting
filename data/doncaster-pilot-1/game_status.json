@@ -1,12 +1,12 @@
 {
-  "game_date": "1997-11-09",
+  "game_date": "1997-11-15",
   "run": "doncaster-pilot-1",
-  "source_revision": "6b2771d9f5b571591d0aa7cf748ea3188cc38774",
+  "source_revision": "26eb06f43578f866930a6bf80833c74a97a1240d",
   "player_count": 5000,
   "club_count": 2085,
   "division3_rows": 24,
   "league_table_rows": 92,
-  "current_match_report_count": 1634,
+  "current_match_report_count": 1661,
   "doncaster_squad_count": 27,
   "limitations": [
     "Morale and form category thresholds are approximate.",
