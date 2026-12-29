@@ -1,0 +1,10 @@
+{
+  "event_id": "23bb97f8a1444a96ab266ef01a8fa216",
+  "observed_at_utc": "2026-12-29T07:43:08.288825+00:00",
+  "heading": "Neil Warnock Appointed",
+  "message": "The Plymouth Argyle directors have appointed Neil Warnock as the new manager. As a result, Oldham Athletic now require a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
