@@ -1,0 +1,10 @@
+{
+  "event_id": "eee6c176152d42f09925ab4e8f69a3d7",
+  "observed_at_utc": "2026-12-29T23:03:58.069749+00:00",
+  "heading": "Alan Hamlet Signs",
+  "message": "Wolverhampton Wanderers have signed Alan Hamlet for a fee of £600,000 from Doncaster Rovers. Hamlet rejected the moves to Norwich and Stockport.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

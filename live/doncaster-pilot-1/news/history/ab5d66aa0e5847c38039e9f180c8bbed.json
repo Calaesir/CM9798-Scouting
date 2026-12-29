@@ -1,0 +1,10 @@
+{
+  "event_id": "ab5d66aa0e5847c38039e9f180c8bbed",
+  "observed_at_utc": "2026-12-29T23:03:52.197218+00:00",
+  "heading": "Approach For Hamlet",
+  "message": "Norwich City's £600,000 offer for Alan Hamlet of Doncaster Rovers has been accepted.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
