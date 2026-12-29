@@ -8,10 +8,10 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 699,Sheff Wed,Competition 18,7,11,5,3,3,15,14,18
 678,Newcastle,Competition 18,8,9,5,1,3,18,11,16
 602,Blackburn,Competition 18,9,11,4,4,3,15,13,16
-593,Aston Villa,Competition 18,10,11,4,2,5,14,12,14
-604,Bolton,Competition 18,11,11,4,2,5,15,15,14
-620,Chelsea,Competition 18,12,11,4,2,5,13,14,14
-632,Crystal Palace,Competition 18,13,11,3,4,4,12,14,13
+632,Crystal Palace,Competition 18,10,12,4,4,4,13,14,16
+593,Aston Villa,Competition 18,11,12,4,2,6,14,13,14
+604,Bolton,Competition 18,12,11,4,2,5,15,15,14
+620,Chelsea,Competition 18,13,11,4,2,5,13,14,14
 640,Everton,Competition 18,14,11,3,4,4,8,14,13
 663,Leicester,Competition 18,15,11,3,3,5,11,21,12
 703,Southampton,Competition 18,16,11,3,2,6,12,25,11
@@ -45,9 +45,9 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 590,Bournemouth,Competition 20,24,16,2,2,12,11,33,8
 599,Birmingham,English Division 1,1,15,12,1,2,25,8,37
 675,Middlesbrough,English Division 1,2,15,11,3,1,33,9,36
-712,Sunderland,English Division 1,3,15,9,2,4,24,18,29
-654,Huddersfield,English Division 1,4,15,9,2,4,22,19,29
-669,Man City,English Division 1,5,14,8,3,3,32,18,27
+669,Man City,English Division 1,3,15,9,3,3,34,19,30
+712,Sunderland,English Division 1,4,15,9,2,4,24,18,29
+654,Huddersfield,English Division 1,5,16,9,2,5,23,21,29
 606,Bradford,English Division 1,6,16,8,3,5,22,17,27
 724,W.B.A.,English Division 1,7,15,8,2,5,28,17,26
 613,Bury,English Division 1,8,14,8,1,5,12,10,25
