@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "c1ca34b4ab574c48bd521fc264e1a3e1",
-      "observed_at_utc": "2026-12-29T15:47:59.064638+00:00",
-      "heading": "Cunningham Returns",
-      "message": "Daniel Cunningham has recovered from a bruised jaw. His physical condition is currently at 99%.",
+      "event_id": "42358920266049c7b2fd7492754145a3",
+      "observed_at_utc": "2026-12-29T15:48:13.014975+00:00",
+      "heading": "Tommy McLean Appointed",
+      "message": "The Queens Park Rangers directors have appointed Tommy McLean as the new manager. As a result, Dundee United now require a new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
