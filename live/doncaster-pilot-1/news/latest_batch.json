@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "42358920266049c7b2fd7492754145a3",
-      "observed_at_utc": "2026-12-29T15:48:13.014975+00:00",
-      "heading": "Tommy McLean Appointed",
-      "message": "The Queens Park Rangers directors have appointed Tommy McLean as the new manager. As a result, Dundee United now require a new manager.",
+      "event_id": "73b4e86e4c6a4c4f9d75a9111df61a5c",
+      "observed_at_utc": "2026-12-29T15:52:05.346741+00:00",
+      "heading": "Andrey Polunin Signs",
+      "message": "Leicester City have signed current Ukrainian International Andrey Polunin for a fee of £1,400,000 from Dnepr Dnepretrovsk. Polunin rejected the moves to Coventry and Sheff Wed.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,

@@ -1,0 +1,10 @@
+{
+  "event_id": "73b4e86e4c6a4c4f9d75a9111df61a5c",
+  "observed_at_utc": "2026-12-29T15:52:05.346741+00:00",
+  "heading": "Andrey Polunin Signs",
+  "message": "Leicester City have signed current Ukrainian International Andrey Polunin for a fee of £1,400,000 from Dnepr Dnepretrovsk. Polunin rejected the moves to Coventry and Sheff Wed.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
