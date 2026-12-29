@@ -1,0 +1,10 @@
+{
+  "event_id": "ddbd4fb274ac4582a067263f24866ac1",
+  "observed_at_utc": "2026-12-29T21:37:59.532726+00:00",
+  "heading": "Carl Hoddle Signs",
+  "message": "Oldham Athletic have signed Carl Hoddle for a fee of £160,000 from Doncaster Rovers. Hoddle rejected the moves to Carlisle and Wigan.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

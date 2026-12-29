@@ -3,33 +3,24 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "11157e367809407e98c1036fb121e8e8",
-      "observed_at_utc": "2026-12-29T20:51:24.482004+00:00",
+      "event_id": "a6c4dd2da52b4778a1943572c309d26e",
+      "observed_at_utc": "2026-12-29T20:53:47.690990+00:00",
       "heading": "Approach For Hoddle",
-      "message": "Oldham Athletic made an offer for Carl Hoddle. >Please accept or refuse the offer.",
-      "source": "calibration_confirmed",
-      "operator_confirmed": true,
+      "message": "Oldham Athletic's £160,000 offer for Carl Hoddle of Doncaster Rovers has been accepted.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "30b264fb67f949e99dd29db0f0566289",
-      "observed_at_utc": "2026-12-29T20:51:36.201685+00:00",
-      "heading": "Approach For Hoddle",
-      "message": "Oldham Athletic made an offer for Carl Hoddle. >Please accept or refuse the offer.\nCash Offering: £160k",
-      "source": "decision",
-      "operator_confirmed": true,
-      "game_date": "1997-12-12",
-      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
-      "transfer_offer": {
-        "cash_offer_display": "£160k",
-        "cash_offer_gbp": 160000,
-        "game_date": "1997-12-12",
-        "cash_offer_source": "heading-linked rendered game screen",
-        "matching_render_copies": 1,
-        "exchange_terms_status": "not decoded"
-      },
-      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+      "event_id": "ddbd4fb274ac4582a067263f24866ac1",
+      "observed_at_utc": "2026-12-29T21:37:59.532726+00:00",
+      "heading": "Carl Hoddle Signs",
+      "message": "Oldham Athletic have signed Carl Hoddle for a fee of £160,000 from Doncaster Rovers. Hoddle rejected the moves to Carlisle and Wigan.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [
