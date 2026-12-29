@@ -1,0 +1,10 @@
+{
+  "event_id": "094839aa6f4c47be99bb8649b26b6e52",
+  "observed_at_utc": "2026-12-29T19:23:45.533663+00:00",
+  "heading": "Michael Knighton Resigns",
+  "message": "Michael Knighton has resigned as manager of Carlisle United. Carlisle are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
