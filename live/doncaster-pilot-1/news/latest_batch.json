@@ -3,11 +3,11 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "c9ceae49e55243148817c2e8dbf7fd75",
-      "observed_at_utc": "2026-12-29T18:04:50.506715+00:00",
-      "heading": "George Injured",
-      "message": "Daniel George will be out for a few days with a thigh strain sustained during training today.",
-      "source": "listener_observed",
+      "event_id": "9b56e154eba84a349dea89bc4bf15c75",
+      "observed_at_utc": "2026-12-29T18:14:55.878583+00:00",
+      "heading": "Overall Performance",
+      "message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £112,268.",
+      "source": "board_confidence",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
