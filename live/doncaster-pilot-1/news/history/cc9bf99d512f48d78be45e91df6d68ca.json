@@ -1,0 +1,10 @@
+{
+  "event_id": "cc9bf99d512f48d78be45e91df6d68ca",
+  "observed_at_utc": "2026-12-29T23:11:49.916079+00:00",
+  "heading": "Ireland Injured",
+  "message": "Simon Ireland will be out for about a month with a calf strain sustained during today's match.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
