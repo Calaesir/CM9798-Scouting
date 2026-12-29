@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "2372331278404102ab22f6b35307fc40",
-  "observed_at_utc": "2026-12-29T22:38:22.943483+00:00",
+  "event_id": "1d7fd1405aa74de4855076ae73f09c90",
+  "observed_at_utc": "2026-12-29T22:39:48.011621+00:00",
   "heading": "Approach For Hamlet",
-  "message": "Norwich City have made an offer for Alan Hamlet.\nCash Offering: £600k",
+  "message": "Stockport County have made an offer for Alan Hamlet.\nCash Offering: £600k",
   "source": "decision",
   "operator_confirmed": true,
   "game_date": "1997-12-25",
