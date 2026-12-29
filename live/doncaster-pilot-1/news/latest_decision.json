@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "1d7fd1405aa74de4855076ae73f09c90",
-  "observed_at_utc": "2026-12-29T22:39:48.011621+00:00",
+  "event_id": "d16365c123e748149a314e0478b7c0dc",
+  "observed_at_utc": "2026-12-29T22:48:56.634147+00:00",
   "heading": "Approach For Hamlet",
-  "message": "Stockport County have made an offer for Alan Hamlet.\nCash Offering: £600k",
+  "message": "Wolverhampton Wanderers have made a new offer for Alan Hamlet.\nCash Offering: £600k",
   "source": "decision",
   "operator_confirmed": true,
   "game_date": "1997-12-25",
