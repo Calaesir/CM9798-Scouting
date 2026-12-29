@@ -1,0 +1,10 @@
+{
+  "event_id": "21e3579ee8da4675901bd052b9a5e981",
+  "observed_at_utc": "2026-12-29T14:43:56.659765+00:00",
+  "heading": "Lee Injured",
+  "message": "Robert Lee will be out for about eleven months with a broken pelvis sustained during training today. He has been withdrawn from the England squad for the World Cup Qualifying Playoff Final First Leg match against Israel.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

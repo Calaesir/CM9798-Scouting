@@ -1,0 +1,10 @@
+{
+  "event_id": "fc4e1436f9f44b1c963fff81f872df08",
+  "observed_at_utc": "2026-12-29T14:43:45.972116+00:00",
+  "heading": "Overall Performance",
+  "message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £58,416.",
+  "source": "board_confirmed",
+  "operator_confirmed": true,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

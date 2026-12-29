@@ -7,9 +7,9 @@
   "monthly_profit_loss_gbp": -58416,
   "monthly_result": "loss",
   "full_message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £58,416.",
-  "event_id": "fc99f5941d7a4c2a89fe0c4d93495a57",
-  "observed_at_utc": "2026-12-29T11:12:03.959698+00:00",
+  "event_id": "fc4e1436f9f44b1c963fff81f872df08",
+  "observed_at_utc": "2026-12-29T14:43:45.972116+00:00",
   "game_date": null,
-  "operator_confirmed": false,
+  "operator_confirmed": true,
   "note": "Latest observed board report, not a continuously decoded save value. Memory may retain an older report; open the board screen to refresh. Observation timestamp is real-world UTC."
 }
