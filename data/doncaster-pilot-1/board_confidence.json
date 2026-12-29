@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "board_satisfaction": "satisfied",
+  "board_satisfaction": "pleased",
   "financial_position": "poor",
   "board_financial_instructions": "You are urged to sell players or cut the wage bill.",
   "monthly_profit_loss_gbp": -112268,
   "monthly_result": "loss",
-  "full_message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £112,268.",
-  "event_id": "9b56e154eba84a349dea89bc4bf15c75",
-  "observed_at_utc": "2026-12-29T18:14:55.878583+00:00",
+  "full_message": "The Doncaster Rovers directors are pleased with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £112,268.",
+  "event_id": "de6d8b6122f649b3a4bc0892df59c220",
+  "observed_at_utc": "2026-12-29T22:03:02.055092+00:00",
   "game_date": null,
   "operator_confirmed": false,
   "note": "Latest observed board report, not a continuously decoded save value. Memory may retain an older report; open the board screen to refresh. Observation timestamp is real-world UTC."
