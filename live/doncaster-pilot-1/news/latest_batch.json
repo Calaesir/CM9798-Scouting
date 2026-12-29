@@ -3,20 +3,20 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "744d2626f63e4f2babffd115d500e0fd",
-      "observed_at_utc": "2026-12-29T23:11:48.203329+00:00",
-      "heading": "Crossley Returns",
-      "message": "Matthew Crossley has recovered from a twisted knee. His physical condition is currently at 80%.",
+      "event_id": "67184e9a395a47239d9bc7f7bea2ae3c",
+      "observed_at_utc": "2026-12-29T23:13:06.359718+00:00",
+      "heading": "Brian Horton Sacked",
+      "message": "Brian Horton has been sacked as manager of Brighton & Hove Albion. Brighton are now looking for a new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "cc9bf99d512f48d78be45e91df6d68ca",
-      "observed_at_utc": "2026-12-29T23:11:49.916079+00:00",
-      "heading": "Ireland Injured",
-      "message": "Simon Ireland will be out for about a month with a calf strain sustained during today's match.",
+      "event_id": "987adc9c51d0410cbbac3a496e637fbc",
+      "observed_at_utc": "2026-12-29T23:13:18.755037+00:00",
+      "heading": "Kovacevic Rejects",
+      "message": "Goran Kovacevic has rejected the move to Cosenza. He stays on a free transfer.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
