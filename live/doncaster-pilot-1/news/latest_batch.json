@@ -3,10 +3,20 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "e4dc236484474c3baf279b68afbec966",
-      "observed_at_utc": "2026-12-29T16:06:15.710252+00:00",
-      "heading": "Sammy McIlroy Sacked",
-      "message": "Sammy McIlroy has been sacked as manager of Macclesfield Town. Macclesfield are now looking for a new manager.",
+      "event_id": "51c4316818004ea390e54f87eb6aea3f",
+      "observed_at_utc": "2026-12-29T16:07:58.699976+00:00",
+      "heading": "Kevin Cullis Appointed",
+      "message": "The Oxford United directors have appointed Kevin Cullis as the new manager.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "c289b3d0b25842d8a8bb7b9c53891402",
+      "observed_at_utc": "2026-12-29T16:08:01.346014+00:00",
+      "heading": "Jim Quinn Signs",
+      "message": "Sheffield United have signed current Northern Ireland International Jim Quinn for a club record fee of £2,300,000 from Blackpool. Quinn rejected the move to Fulham.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
