@@ -3,14 +3,33 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "50f63444efaa42a6ba08fff13d677472",
-      "observed_at_utc": "2026-12-29T22:14:38.581383+00:00",
-      "heading": "Hawthorne Injured",
-      "message": "Mark Hawthorne will be out for about a week with a damaged shoulder sustained during training today.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
+      "event_id": "db9242bb6f784f5e80cbbd7726c37bb2",
+      "observed_at_utc": "2026-12-29T22:18:04.942271+00:00",
+      "heading": "Approach For Hamlet",
+      "message": "Wolverhampton Wanderers have made an offer for Alan Hamlet.",
+      "source": "calibration_confirmed",
+      "operator_confirmed": true,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "2c503c5c20d94f24a51a0c371e72a7ac",
+      "observed_at_utc": "2026-12-29T22:35:49.670205+00:00",
+      "heading": "Approach For Hamlet",
+      "message": "Wolverhampton Wanderers have made an offer for Alan Hamlet.\nCash Offering: £500k",
+      "source": "decision",
+      "operator_confirmed": true,
+      "game_date": "1997-12-25",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "transfer_offer": {
+        "cash_offer_display": "£500k",
+        "cash_offer_gbp": 500000,
+        "game_date": "1997-12-25",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
