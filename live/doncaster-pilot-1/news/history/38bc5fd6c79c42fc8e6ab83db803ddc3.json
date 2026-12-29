@@ -1,0 +1,10 @@
+{
+  "event_id": "38bc5fd6c79c42fc8e6ab83db803ddc3",
+  "observed_at_utc": "2026-12-29T10:58:24.168251+00:00",
+  "heading": "Stewart Houston Sacked",
+  "message": "Stewart Houston has been sacked as manager of Queens Park Rangers. Q.P.R. are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

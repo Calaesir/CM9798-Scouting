@@ -3,20 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "f8f80853e4af4ff58dd4bdfca64d066b",
-      "observed_at_utc": "2026-12-29T07:41:12.577262+00:00",
-      "heading": "Kenny Jackett Appointed",
-      "message": "The Lincoln City directors have appointed Kenny Jackett as the new manager.",
-      "source": "calibration_confirmed",
-      "operator_confirmed": true,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "23bb97f8a1444a96ab266ef01a8fa216",
-      "observed_at_utc": "2026-12-29T07:43:08.288825+00:00",
-      "heading": "Neil Warnock Appointed",
-      "message": "The Plymouth Argyle directors have appointed Neil Warnock as the new manager. As a result, Oldham Athletic now require a new manager.",
+      "event_id": "38bc5fd6c79c42fc8e6ab83db803ddc3",
+      "observed_at_utc": "2026-12-29T10:58:24.168251+00:00",
+      "heading": "Stewart Houston Sacked",
+      "message": "Stewart Houston has been sacked as manager of Queens Park Rangers. Q.P.R. are now looking for a new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
