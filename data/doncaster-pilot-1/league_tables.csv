@@ -1,14 +1,14 @@
 club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,points
-670,Manchester United,Competition 18,1,20,13,6,1,36,9,45
-592,Arsenal,Competition 18,2,20,12,6,2,35,9,42
+670,Manchester United,Competition 18,1,21,14,6,1,38,10,48
+592,Arsenal,Competition 18,2,21,12,7,2,35,9,43
 718,Tottenham Hotspur,Competition 18,3,21,11,6,4,34,17,39
 602,Blackburn Rovers,Competition 18,4,21,11,4,6,30,18,37
 666,Liverpool,Competition 18,5,21,10,6,5,33,21,36
-678,Newcastle United,Competition 18,6,20,9,6,5,26,18,33
+678,Newcastle United,Competition 18,6,21,9,7,5,26,18,34
 699,Sheffield Wednesday,Competition 18,7,21,8,7,6,28,26,31
 635,Derby County,Competition 18,8,21,8,7,6,22,24,31
 629,Coventry City,Competition 18,9,21,8,5,8,30,24,29
-632,Crystal Palace,Competition 18,10,20,8,5,7,26,22,29
+632,Crystal Palace,Competition 18,10,21,8,5,8,27,24,29
 593,Aston Villa,Competition 18,11,21,7,6,8,27,26,27
 728,Wimbledon,Competition 18,12,21,8,2,11,20,26,26
 620,Chelsea,Competition 18,13,21,6,6,9,22,26,24
