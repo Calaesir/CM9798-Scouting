@@ -3,10 +3,20 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "09437eaf40c94d78a75d758a5bbebace",
-      "observed_at_utc": "2026-12-29T20:47:27.113534+00:00",
-      "heading": "Approach For Hoddle",
-      "message": "Wigan Athletic's £160,000 offer for Carl Hoddle of Doncaster Rovers has been accepted.",
+      "event_id": "5cd6358868bc4f069c2e64ff014dcb93",
+      "observed_at_utc": "2026-12-29T20:50:30.711532+00:00",
+      "heading": "Hamlet Returns",
+      "message": "Alan Hamlet has recovered from a torn calf muscle. His physical condition is currently at 70%.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "30d96a8af22c4e40b33fe76358c2b46a",
+      "observed_at_utc": "2026-12-29T20:50:37.158187+00:00",
+      "heading": "Jamie Barnwell-Edinboro Signs",
+      "message": "Bristol City have signed Jamie Barnwell-Edinboro for a club record fee of £2,300,000 from Cambridge United. Barnwell-Edinboro rejected the moves to Fulham and Ipswich.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
