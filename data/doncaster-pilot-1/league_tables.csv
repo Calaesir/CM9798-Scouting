@@ -49,7 +49,7 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 606,Bradford City,English Division 1,4,25,14,5,6,43,29,47
 712,Sunderland,English Division 1,5,25,13,6,6,40,30,45
 682,Nottingham Forest,English Division 1,6,25,12,7,6,36,25,43
-669,Manchester City,English Division 1,7,24,12,5,7,47,32,41
+669,Manchester City,English Division 1,7,25,12,6,7,49,34,42
 724,West Bromwich Albion,English Division 1,8,25,11,7,7,43,32,40
 698,Sheffield United,English Division 1,9,25,11,7,7,42,32,40
 730,Wolverhampton Wanderers,English Division 1,10,25,11,6,8,34,25,39
@@ -61,8 +61,8 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 618,Charlton Athletic,English Division 1,16,25,7,9,9,31,31,30
 691,Queens Park Rangers,English Division 1,17,25,7,7,11,29,34,28
 657,Ipswich Town,English Division 1,18,25,6,8,11,34,39,26
-692,Reading,English Division 1,19,25,6,7,12,25,42,25
-688,Port Vale,English Division 1,20,24,6,7,11,22,32,25
+688,Port Vale,English Division 1,19,25,6,8,11,24,34,26
+692,Reading,English Division 1,20,25,6,7,12,25,42,25
 689,Portsmouth,English Division 1,21,25,4,11,10,19,33,23
 631,Crewe Alexandra,English Division 1,22,25,4,6,15,23,43,18
 719,Tranmere Rovers,English Division 1,23,25,3,8,14,28,52,17
