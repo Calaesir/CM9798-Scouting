@@ -3,24 +3,23 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "9ed3945ce8d644e99877fe59ab222abc",
-      "observed_at_utc": "2026-12-29T23:02:47.284444+00:00",
-      "heading": "Hawthorne Returns",
-      "message": "Mark Hawthorne has recovered from a damaged shoulder. His physical condition is currently at 82%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "41fd30946bd34c58a0794490f2710e0b",
-      "observed_at_utc": "2026-12-29T23:02:49.286070+00:00",
+      "event_id": "ea9bba8085544047874c154b0a0628c8",
+      "observed_at_utc": "2026-12-29T23:03:12.695616+00:00",
       "heading": "Approach For Hamlet",
-      "message": "Norwich City made an offer for Alan Hamlet. >Please accept or refuse the offer.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
+      "message": "Norwich City made an offer for Alan Hamlet. >Please accept or refuse the offer.\nCash Offering: £600k",
+      "source": "decision",
+      "operator_confirmed": true,
+      "game_date": "1997-12-29",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "transfer_offer": {
+        "cash_offer_display": "£600k",
+        "cash_offer_gbp": 600000,
+        "game_date": "1997-12-29",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
