@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "f9c47385634540c3b8311d46ba373987",
-      "observed_at_utc": "2026-12-29T22:43:26.560519+00:00",
-      "heading": "Approach For Hamlet",
-      "message": "Stockport County's £600,000 offer for Alan Hamlet of Doncaster Rovers has been accepted.",
+      "event_id": "54d34f44cad54a3b82d4461e3c26be93",
+      "observed_at_utc": "2026-12-29T22:47:39.679975+00:00",
+      "heading": "Morten Bisgaard Signs",
+      "message": "Fiorentina have signed current Danish International Morten Bisgaard for a club record fee of £4,800,000 from OB Odense.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
