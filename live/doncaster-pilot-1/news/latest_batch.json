@@ -3,11 +3,11 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "38bc5fd6c79c42fc8e6ab83db803ddc3",
-      "observed_at_utc": "2026-12-29T10:58:24.168251+00:00",
-      "heading": "Stewart Houston Sacked",
-      "message": "Stewart Houston has been sacked as manager of Queens Park Rangers. Q.P.R. are now looking for a new manager.",
-      "source": "listener_observed",
+      "event_id": "fc99f5941d7a4c2a89fe0c4d93495a57",
+      "observed_at_utc": "2026-12-29T11:12:03.959698+00:00",
+      "heading": "Overall Performance",
+      "message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is poor. You are urged to sell players or cut the wage bill. In the last month we made a loss of £58,416.",
+      "source": "board_confidence",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
