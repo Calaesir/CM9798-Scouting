@@ -1,0 +1,10 @@
+{
+  "event_id": "66fab1aba3e94afb946a0d1f574524e2",
+  "observed_at_utc": "2026-12-29T14:44:41.049134+00:00",
+  "heading": "Tony Gale Appointed",
+  "message": "The Oldham Athletic directors have appointed Tony Gale as the new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
