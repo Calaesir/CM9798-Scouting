@@ -3,20 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "7ba668c5ead948ce92ad3311ef2d0f86",
-      "observed_at_utc": "2026-12-29T16:36:56.597802+00:00",
-      "heading": "Denis Smith Appointed",
-      "message": "The Macclesfield Town directors have appointed Denis Smith as the new manager.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "04d0d7efee79400fb5e65d80ecd14909",
-      "observed_at_utc": "2026-12-29T16:37:07.283220+00:00",
-      "heading": "Alvin Martin Sacked",
-      "message": "Alvin Martin has been sacked as manager of Southend United. Southend are now looking for a new manager.",
+      "event_id": "c9ceae49e55243148817c2e8dbf7fd75",
+      "observed_at_utc": "2026-12-29T18:04:50.506715+00:00",
+      "heading": "George Injured",
+      "message": "Daniel George will be out for a few days with a thigh strain sustained during training today.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
