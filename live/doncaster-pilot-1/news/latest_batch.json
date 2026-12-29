@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "52f1909c34f14d46859bb16f70bb17bd",
-      "observed_at_utc": "2026-12-29T15:00:14.085175+00:00",
-      "heading": "Cunningham Injured",
-      "message": "Daniel Cunningham will be out for about a week with a bruised jaw sustained during training today.",
+      "event_id": "c1ca34b4ab574c48bd521fc264e1a3e1",
+      "observed_at_utc": "2026-12-29T15:47:59.064638+00:00",
+      "heading": "Cunningham Returns",
+      "message": "Daniel Cunningham has recovered from a bruised jaw. His physical condition is currently at 99%.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
