@@ -1,0 +1,10 @@
+{
+  "event_id": "066d355af19845e7b47659276b4a552a",
+  "observed_at_utc": "2026-12-29T19:28:33.476233+00:00",
+  "heading": "Esdaille Injured",
+  "message": "Darren Esdaille will be out for a few days with concussion sustained during training today.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

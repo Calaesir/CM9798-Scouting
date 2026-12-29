@@ -1,0 +1,10 @@
+{
+  "event_id": "7aecb3f808b24019bf132c025a68ad6d",
+  "observed_at_utc": "2026-12-29T19:28:31.931226+00:00",
+  "heading": "Antoine Sibierski Signs",
+  "message": "Ajax Amsterdam have signed Antoine Sibierski for a national record fee of £5,250,000 from AJ Auxerre. Sibierski rejected the moves to Dortmund and Paris-SG.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

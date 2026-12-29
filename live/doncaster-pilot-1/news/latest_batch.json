@@ -3,10 +3,40 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "094839aa6f4c47be99bb8649b26b6e52",
-      "observed_at_utc": "2026-12-29T19:23:45.533663+00:00",
-      "heading": "Michael Knighton Resigns",
-      "message": "Michael Knighton has resigned as manager of Carlisle United. Carlisle are now looking for a new manager.",
+      "event_id": "7aecb3f808b24019bf132c025a68ad6d",
+      "observed_at_utc": "2026-12-29T19:28:31.931226+00:00",
+      "heading": "Antoine Sibierski Signs",
+      "message": "Ajax Amsterdam have signed Antoine Sibierski for a national record fee of £5,250,000 from AJ Auxerre. Sibierski rejected the moves to Dortmund and Paris-SG.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "066d355af19845e7b47659276b4a552a",
+      "observed_at_utc": "2026-12-29T19:28:33.476233+00:00",
+      "heading": "Esdaille Injured",
+      "message": "Darren Esdaille will be out for a few days with concussion sustained during training today.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "639db500e2404c37ba9ff839464efe07",
+      "observed_at_utc": "2026-12-29T19:28:41.847293+00:00",
+      "heading": "Steve Whitton Appointed",
+      "message": "The Southend United directors have appointed Steve Whitton as the new player manager.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "07afb727dc5442fd9a5f17df3f049d3a",
+      "observed_at_utc": "2026-12-29T19:28:44.556782+00:00",
+      "heading": "John Aldridge Resigns",
+      "message": "John Aldridge has resigned as manager of Tranmere Rovers. Tranmere are now looking for a new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
