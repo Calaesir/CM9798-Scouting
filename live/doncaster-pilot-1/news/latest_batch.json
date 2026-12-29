@@ -3,28 +3,27 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "b908b750b9c54d46b120fc327284728b",
-      "observed_at_utc": "2026-12-29T19:48:16.161380+00:00",
+      "event_id": "4eddbe295326421d82f0b9cfce3249f1",
+      "observed_at_utc": "2026-12-29T20:09:56.578456+00:00",
       "heading": "Approach For Hoddle",
-      "message": "Oldham Athletic have made an offer for Carl Hoddle.",
-      "source": "calibration_confirmed",
-      "operator_confirmed": true,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "8817b9c3b20a4a4e8cd481bfa802d022",
-      "observed_at_utc": "2026-12-29T19:48:31.519612+00:00",
-      "heading": "Approach For Hoddle",
-      "message": "Oldham Athletic have made an offer for Carl Hoddle.",
+      "message": "Oldham Athletic have made an offer for Carl Hoddle.\nCash Offering: £160k",
       "source": "decision",
       "operator_confirmed": true,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
+      "game_date": "1997-12-11",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "transfer_offer": {
+        "cash_offer_display": "£160k",
+        "cash_offer_gbp": 160000,
+        "game_date": "1997-12-11",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
     "Listener-observed news is provisional; verify on-screen if action is needed.",
-    "Only calibrated memory positions are monitored. No game date inferred."
+    "Passive news uses calibrated positions. A confirmed rendered transfer-offer field may include the displayed game date."
   ]
 }

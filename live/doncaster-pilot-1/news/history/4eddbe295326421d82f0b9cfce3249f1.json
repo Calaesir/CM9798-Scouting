@@ -1,0 +1,19 @@
+{
+  "event_id": "4eddbe295326421d82f0b9cfce3249f1",
+  "observed_at_utc": "2026-12-29T20:09:56.578456+00:00",
+  "heading": "Approach For Hoddle",
+  "message": "Oldham Athletic have made an offer for Carl Hoddle.\nCash Offering: £160k",
+  "source": "decision",
+  "operator_confirmed": true,
+  "game_date": "1997-12-11",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "transfer_offer": {
+    "cash_offer_display": "£160k",
+    "cash_offer_gbp": 160000,
+    "game_date": "1997-12-11",
+    "cash_offer_source": "heading-linked rendered game screen",
+    "matching_render_copies": 1,
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+}
