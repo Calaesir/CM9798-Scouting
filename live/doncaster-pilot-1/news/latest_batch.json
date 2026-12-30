@@ -3,37 +3,24 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "dc5071a72bd94ce4b18eb0efe39a4d6f",
-      "observed_at_utc": "2026-12-30T18:29:52.581434+00:00",
-      "heading": "Approach For Whyte",
-      "message": "Bury's £350,000 offer for David Whyte of Doncaster Rovers has been refused.",
+      "event_id": "c173c48ec8ae449ebbedd60643ed5cf5",
+      "observed_at_utc": "2026-12-30T18:30:44.441966+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Wimbledon's £825,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "f814307b8a484a4fbdb6fabb2fd8783e",
-      "observed_at_utc": "2026-12-30T18:29:54.405909+00:00",
-      "heading": "Approach For Norfolk",
-      "message": "Wimbledon have made an offer for Lee Norfolk.\nCash Offering: £825k",
-      "source": "decision",
+      "event_id": "1dcd714476fe4b779455ca9ea2555530",
+      "observed_at_utc": "2026-12-30T18:30:58.713334+00:00",
+      "heading": "Norfolk Agrees To Wimbledon",
+      "message": "Lee Norfolk has agreed to join Wimbledon. The tribunal sets the fee at £850,000.",
+      "source": "listener_observed",
       "operator_confirmed": false,
-      "game_date": "1998-03-25",
-      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
-      "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
-      "automatic_decision": true,
-      "requires_manager_decision": true,
-      "decision_type": "transfer_offer",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
-      "transfer_offer": {
-        "cash_offer_display": "£825k",
-        "cash_offer_gbp": 825000,
-        "game_date": "1998-03-25",
-        "cash_offer_source": "stable heading-linked rendered game screen",
-        "exchange_terms_status": "not decoded"
-      },
-      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [

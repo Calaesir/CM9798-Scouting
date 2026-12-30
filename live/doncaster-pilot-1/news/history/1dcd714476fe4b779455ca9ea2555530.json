@@ -1,0 +1,10 @@
+{
+  "event_id": "1dcd714476fe4b779455ca9ea2555530",
+  "observed_at_utc": "2026-12-30T18:30:58.713334+00:00",
+  "heading": "Norfolk Agrees To Wimbledon",
+  "message": "Lee Norfolk has agreed to join Wimbledon. The tribunal sets the fee at £850,000.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
