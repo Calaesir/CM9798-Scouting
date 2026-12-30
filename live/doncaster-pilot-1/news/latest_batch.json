@@ -3,35 +3,24 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "8174977e3cfd4a1693cfc1ed3278d95b",
-      "observed_at_utc": "2026-12-30T06:50:35.318899+00:00",
-      "heading": "Warren Asking Price",
-      "message": "Lee Warren: estimated market value £180,000. The board will limit the asking price to £210,000. Editable asking price: £180k. Options: Set Asking Price, Cancel, Automatic Ask Price.",
-      "source": "decision",
-      "operator_confirmed": true,
-      "game_date": "1998-01-24",
-      "date_note": "Game date from the rendered Asking Price heading.",
-      "decision_capture_method": "verified current Asking Price screen",
-      "asking_price": {
-        "player_id": 2634,
-        "player_name": "Lee Warren",
-        "surname": "Warren",
-        "saved_transfer_status_raw": 1,
-        "saved_display_value_gbp": 40000.0,
-        "saved_game_date": "1998-01-22",
-        "estimated_market_value_gbp": 180000,
-        "board_maximum_asking_price_gbp": 210000,
-        "editable_asking_price_gbp": 180000,
-        "editable_asking_price_display": "£180k",
-        "game_date": "1998-01-24",
-        "description_source": "decoded asking price screen description",
-        "editable_price_source": "heading-linked rendered Asking Price",
-        "available_options": [
-          "Set Asking Price",
-          "Cancel",
-          "Automatic Ask Price"
-        ]
-      }
+      "event_id": "50acb5d944414a32bdeea6583bcf7455",
+      "observed_at_utc": "2026-12-30T07:02:38.068667+00:00",
+      "heading": "Crossley Injured",
+      "message": "Matthew Crossley will be out for a few days with bruised ribs sustained during today's match.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "a9a7608329cd4da1af003747abd7487d",
+      "observed_at_utc": "2026-12-30T07:02:47.926246+00:00",
+      "heading": "Mark McGhee Sacked",
+      "message": "Mark McGhee has been sacked as manager of Wolverhampton Wanderers. Wolves are now looking for a new manager.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [

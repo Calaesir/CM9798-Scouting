@@ -1,0 +1,10 @@
+{
+  "event_id": "a9a7608329cd4da1af003747abd7487d",
+  "observed_at_utc": "2026-12-30T07:02:47.926246+00:00",
+  "heading": "Mark McGhee Sacked",
+  "message": "Mark McGhee has been sacked as manager of Wolverhampton Wanderers. Wolves are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
