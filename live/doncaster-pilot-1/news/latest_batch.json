@@ -3,10 +3,30 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "b3679bca0f394ffb89299561e36741ab",
-      "observed_at_utc": "2026-12-30T18:33:56.289337+00:00",
-      "heading": "Approach For Ireland",
-      "message": "Barnet's £475,000 offer for Simon Ireland of Doncaster Rovers has been refused.",
+      "event_id": "2688664189b44cd2a157721d2a388aae",
+      "observed_at_utc": "2026-12-30T22:58:30.420525+00:00",
+      "heading": "Jamie Barnwell-Edinboro Signs",
+      "message": "Tottenham Hotspur have signed Jamie Barnwell-Edinboro for a fee of £4,000,000 from Bristol City. Barnwell-Edinboro rejected the move to Leicester.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "fef51c1cefa149018cc321808fb13339",
+      "observed_at_utc": "2026-12-30T22:58:32.682249+00:00",
+      "heading": "Vítor Paneira Signs",
+      "message": "Tottenham Hotspur have signed current Portuguese International Vítor Paneira for a fee of £1,900,000 from Vitória Guimarães.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "3223d6b1c0404ceda233a00624f871f3",
+      "observed_at_utc": "2026-12-30T22:58:34.580535+00:00",
+      "heading": "Demis Ohandjanian Signs",
+      "message": "Charlton Athletic have signed current Azerbaijan International Demis Ohandjanian for a club record fee of £4,100,000 from Macclesfield Town. Ohandjanian rejected the move to Cambridge Utd.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
