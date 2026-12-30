@@ -1,0 +1,10 @@
+{
+  "event_id": "a8f55b83b0c84ca9af0ca8df94215c17",
+  "observed_at_utc": "2026-12-30T07:11:52.554364+00:00",
+  "heading": "Ray Wilkins Sacked",
+  "message": "Ray Wilkins has been sacked as manager of Fulham. Fulham are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
