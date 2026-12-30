@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "run": "doncaster-pilot-1",
+  "players": {
+    "2634": {
+      "player_id": 2634,
+      "player_name": "Lee Warren",
+      "surname": "Warren",
+      "saved_transfer_status_raw": 1,
+      "saved_display_value_gbp": 40000.0,
+      "saved_game_date": "1998-01-22",
+      "estimated_market_value_gbp": 180000,
+      "board_maximum_asking_price_gbp": 210000,
+      "editable_asking_price_gbp": 180000,
+      "editable_asking_price_display": "£180k",
+      "game_date": "1998-01-24",
+      "description_source": "decoded asking price screen description",
+      "editable_price_source": "heading-linked rendered Asking Price",
+      "available_options": [
+        "Set Asking Price",
+        "Cancel",
+        "Automatic Ask Price"
+      ],
+      "event_id": "8174977e3cfd4a1693cfc1ed3278d95b",
+      "observed_at_utc": "2026-12-30T06:50:35.318899+00:00"
+    }
+  },
+  "note": "Last operator-confirmed Asking Price screen per player. Values are observations, not guaranteed current prices. The saved listing value is separate."
+}
