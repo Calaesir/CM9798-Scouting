@@ -3,30 +3,20 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "df9dffe8b2ee48c18cdb180044d261dd",
-      "observed_at_utc": "2026-12-30T18:28:37.843895+00:00",
-      "heading": "Approach For Norfolk",
-      "message": "Aberdeen's £825,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "f91d74a1129a41f79f974c9bf894a1a6",
-      "observed_at_utc": "2026-12-30T18:28:41.612113+00:00",
-      "heading": "Dominic Barclay Signs",
-      "message": "Newcastle United have signed Dominic Barclay for a fee of £3,800,000 from Bristol City.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "ba247f60c8c845e49a83bac661f2e06b",
-      "observed_at_utc": "2026-12-30T18:28:45.424836+00:00",
+      "event_id": "dc5071a72bd94ce4b18eb0efe39a4d6f",
+      "observed_at_utc": "2026-12-30T18:29:52.581434+00:00",
       "heading": "Approach For Whyte",
-      "message": "Bury have made an offer for David Whyte.\nCash Offering: £350k",
+      "message": "Bury's £350,000 offer for David Whyte of Doncaster Rovers has been refused.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "f814307b8a484a4fbdb6fabb2fd8783e",
+      "observed_at_utc": "2026-12-30T18:29:54.405909+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Wimbledon have made an offer for Lee Norfolk.\nCash Offering: £825k",
       "source": "decision",
       "operator_confirmed": false,
       "game_date": "1998-03-25",
@@ -37,8 +27,8 @@
       "decision_type": "transfer_offer",
       "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
       "transfer_offer": {
-        "cash_offer_display": "£350k",
-        "cash_offer_gbp": 350000,
+        "cash_offer_display": "£825k",
+        "cash_offer_gbp": 825000,
         "game_date": "1998-03-25",
         "cash_offer_source": "stable heading-linked rendered game screen",
         "exchange_terms_status": "not decoded"

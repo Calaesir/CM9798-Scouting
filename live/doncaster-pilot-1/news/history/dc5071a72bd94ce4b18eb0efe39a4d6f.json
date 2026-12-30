@@ -1,0 +1,10 @@
+{
+  "event_id": "dc5071a72bd94ce4b18eb0efe39a4d6f",
+  "observed_at_utc": "2026-12-30T18:29:52.581434+00:00",
+  "heading": "Approach For Whyte",
+  "message": "Bury's £350,000 offer for David Whyte of Doncaster Rovers has been refused.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
