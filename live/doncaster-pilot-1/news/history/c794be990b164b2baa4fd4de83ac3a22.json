@@ -1,0 +1,10 @@
+{
+  "event_id": "c794be990b164b2baa4fd4de83ac3a22",
+  "observed_at_utc": "2026-12-30T06:06:05.247208+00:00",
+  "heading": "Kevin Hodges Appointed",
+  "message": "The Brighton & Hove Albion directors have appointed Kevin Hodges as the new player manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

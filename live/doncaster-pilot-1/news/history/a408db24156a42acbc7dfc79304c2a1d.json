@@ -1,0 +1,10 @@
+{
+  "event_id": "a408db24156a42acbc7dfc79304c2a1d",
+  "observed_at_utc": "2026-12-30T06:05:57.481755+00:00",
+  "heading": "Cunningham Returns",
+  "message": "Daniel Cunningham has recovered from a chest injury. His physical condition is currently at 70%.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
