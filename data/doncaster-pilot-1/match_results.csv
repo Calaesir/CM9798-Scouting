@@ -2860,3 +2860,44 @@ doncaster-pilot-1:1997:2857,Competition 9,Arsenal,Auxerre,1,1,0,1,1998-03-31,11,
 doncaster-pilot-1:1997:2858,Competition 9,Liverpool,Standard,1,1,1,0,1998-03-31,20,10,10,7,10,5,2,3,10,2,1,1,,,,,normal_time,
 doncaster-pilot-1:1997:2861,Competition 8,Boavista,Rosenborg,2,0,2,0,1998-04-02,10,4,6,9,5,5,1,4,9,5,2,0,,,,,normal_time,Boavista
 doncaster-pilot-1:1997:2862,Competition 8,Vicenza,Chelsea,1,0,1,0,1998-04-02,9,4,5,6,8,7,2,5,11,7,1,0,,,,,normal_time,Vicenza
+doncaster-pilot-1:1997:2863,Competition 18,Aston Villa,West Ham,0,1,0,1,1998-04-04,8,1,7,10,3,8,4,4,15,8,0,1,,,,,normal_time,West Ham
+doncaster-pilot-1:1997:2865,Competition 18,Barnsley,Sheff Wed,1,2,1,1,1998-04-04,6,1,5,8,5,9,5,4,7,9,1,2,,,,,normal_time,Sheff Wed
+doncaster-pilot-1:1997:2866,Competition 18,Derby,Bolton,3,0,2,0,1998-04-04,9,4,5,8,4,2,0,2,5,1,3,0,,,,,normal_time,Derby
+doncaster-pilot-1:1997:2867,Competition 18,Everton,Tottenham,0,1,0,1,1998-04-04,3,0,3,12,2,8,3,5,8,5,0,1,,,,,normal_time,Tottenham
+doncaster-pilot-1:1997:2868,Competition 18,Newcastle,Leicester,1,0,1,0,1998-04-04,10,2,8,7,7,2,1,1,9,0,1,0,,,,,normal_time,Newcastle
+doncaster-pilot-1:1997:2869,Competition 18,Southampton,Wimbledon,2,0,1,0,1998-04-04,8,3,5,4,3,9,1,8,13,6,2,0,,,,,normal_time,Southampton
+doncaster-pilot-1:1997:2870,English Division 1,Bradford,Wolves,2,1,0,1,1998-04-04,8,3,5,8,5,5,1,4,7,4,2,1,,,,,normal_time,Bradford
+doncaster-pilot-1:1997:2871,English Division 1,Bury,Ipswich,3,0,2,0,1998-04-04,14,10,4,5,5,7,2,5,9,6,3,0,,,,,normal_time,Bury
+doncaster-pilot-1:1997:2872,English Division 1,Crewe,Man City,0,3,0,1,1998-04-04,5,0,5,11,1,12,6,6,12,1,0,3,,,,,normal_time,Man City
+doncaster-pilot-1:1997:2873,English Division 1,Huddersfield,Middlesbrough,2,0,2,0,1998-04-04,11,5,6,12,6,3,2,1,10,1,2,0,,,,,normal_time,Huddersfield
+doncaster-pilot-1:1997:2874,English Division 1,Norwich,Sheff Utd,0,1,0,0,1998-04-04,8,3,5,7,10,9,3,6,11,7,0,1,,,,,normal_time,Sheff Utd
+doncaster-pilot-1:1997:2875,English Division 1,Oxford,Birmingham,0,0,0,0,1998-04-04,3,0,3,8,6,10,3,7,9,7,0,0,,,,,normal_time,
+doncaster-pilot-1:1997:2876,English Division 1,Portsmouth,Stockport,2,0,2,0,1998-04-04,22,7,15,8,15,3,1,2,11,3,2,0,,,,,normal_time,Portsmouth
+doncaster-pilot-1:1997:2877,English Division 1,Reading,Q.P.R.,1,2,0,2,1998-04-04,5,3,2,9,10,7,4,3,10,7,1,2,,,,,normal_time,Q.P.R.
+doncaster-pilot-1:1997:2878,English Division 1,Stoke,Tranmere,1,1,1,1,1998-04-04,4,1,3,12,3,12,7,5,7,11,1,1,,,,,normal_time,
+doncaster-pilot-1:1997:2879,English Division 1,Swindon,Port Vale,1,0,0,0,1998-04-04,11,3,8,11,8,5,1,4,8,5,1,0,,,,,normal_time,Swindon
+doncaster-pilot-1:1997:2880,English Division 1,W.B.A.,N.Forest,1,0,0,0,1998-04-04,7,2,5,8,5,10,2,8,9,4,1,0,,,,,normal_time,W.B.A.
+doncaster-pilot-1:1997:2881,Competition 20,Blackpool,Plymouth,3,0,2,0,1998-04-04,10,4,6,7,4,4,0,4,13,2,3,0,,,,,normal_time,Blackpool
+doncaster-pilot-1:1997:2882,Competition 20,Bournemouth,Gillingham,1,0,0,0,1998-04-04,10,3,7,11,8,14,6,8,11,8,1,0,,,,,normal_time,Bournemouth
+doncaster-pilot-1:1997:2883,Competition 20,Bristol R,Carlisle,0,0,0,0,1998-04-04,10,5,5,13,6,3,1,2,10,2,0,0,,,,,normal_time,
+doncaster-pilot-1:1997:2884,Competition 20,Burnley,Walsall,2,2,1,1,1998-04-04,9,4,5,10,9,4,2,2,9,4,2,2,,,,,normal_time,
+doncaster-pilot-1:1997:2885,Competition 20,Chesterfield,Bristol C,0,1,0,0,1998-04-04,5,2,3,13,6,5,3,2,7,2,0,1,,,,,normal_time,Bristol C
+doncaster-pilot-1:1997:2886,Competition 20,Fulham,Watford,0,2,0,1,1998-04-04,6,2,4,12,4,11,5,6,7,7,0,2,,,,,normal_time,Watford
+doncaster-pilot-1:1997:2887,Competition 20,Grimsby,Brentford,2,2,2,1,1998-04-04,9,7,2,14,6,6,3,3,15,4,2,2,,,,,normal_time,
+doncaster-pilot-1:1997:2888,Competition 20,Luton,Oldham,1,1,0,0,1998-04-04,7,2,5,7,4,6,3,3,11,5,1,1,,,,,normal_time,
+doncaster-pilot-1:1997:2889,Competition 20,Northampton,Wycombe,1,2,1,1,1998-04-04,3,1,2,5,1,7,3,4,7,5,1,2,,,,,normal_time,Wycombe
+doncaster-pilot-1:1997:2890,Competition 20,Southend,Millwall,0,2,0,2,1998-04-04,7,3,4,13,5,6,2,4,11,3,0,2,,,,,normal_time,Millwall
+doncaster-pilot-1:1997:2891,Competition 20,Wigan,Preston,1,0,1,0,1998-04-04,10,4,6,13,4,3,0,3,8,4,1,0,,,,,normal_time,Wigan
+doncaster-pilot-1:1997:2892,Competition 20,York,Wrexham,1,1,1,1,1998-04-04,6,3,3,8,3,6,2,4,7,3,1,1,,,,,normal_time,
+doncaster-pilot-1:1997:2893,English Division 3,Barnet,Shrewsbury,3,0,2,0,1998-04-04,21,12,9,9,12,5,2,3,12,6,3,0,,,,,normal_time,Barnet
+doncaster-pilot-1:1997:2894,English Division 3,Brighton,Swansea,3,4,3,1,1998-04-04,13,5,8,11,9,9,5,4,10,5,3,4,,,,,normal_time,Swansea
+doncaster-pilot-1:1997:2895,English Division 3,Cardiff,Cambridge Utd,0,1,0,0,1998-04-04,10,5,5,3,7,11,6,5,8,6,0,1,,,,,normal_time,Cambridge Utd
+doncaster-pilot-1:1997:2864,English Division 3,Doncaster,Leyton Orient,2,1,0,1,1998-04-04,10,2,8,11,6,9,2,7,11,7,2,1,,,,,normal_time,Doncaster
+doncaster-pilot-1:1997:2896,English Division 3,Exeter,Darlington,3,0,1,0,1998-04-04,8,7,1,6,5,5,1,4,7,4,3,0,,,,,normal_time,Exeter
+doncaster-pilot-1:1997:2897,English Division 3,Hartlepool,Macclesfield,3,0,2,0,1998-04-04,9,5,4,6,8,2,1,1,6,2,3,0,,,,,normal_time,Hartlepool
+doncaster-pilot-1:1997:2898,English Division 3,Hull,Scarborough,2,0,0,0,1998-04-04,8,3,5,7,5,6,1,5,3,8,2,0,,,,,normal_time,Hull
+doncaster-pilot-1:1997:2899,English Division 3,Lincoln,Chester,0,1,0,0,1998-04-04,8,4,4,11,7,8,3,5,15,5,0,1,,,,,normal_time,Chester
+doncaster-pilot-1:1997:2900,English Division 3,Mansfield,Colchester,1,0,1,0,1998-04-04,11,4,7,8,3,8,4,4,8,4,1,0,,,,,normal_time,Mansfield
+doncaster-pilot-1:1997:2901,English Division 3,Rotherham,Rochdale,1,2,1,1,1998-04-04,7,1,6,9,5,9,2,7,8,4,1,2,,,,,normal_time,Rochdale
+doncaster-pilot-1:1997:2902,English Division 3,Scunthorpe,Peterborough,1,1,0,1,1998-04-04,11,7,4,8,4,10,3,7,4,8,1,1,,,,,normal_time,
+doncaster-pilot-1:1997:2903,English Division 3,Torquay,Notts C,2,2,1,1,1998-04-04,7,3,4,7,5,10,4,6,12,6,2,2,,,,,normal_time,
