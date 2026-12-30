@@ -3,10 +3,30 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "959076d0bc3f43dab6781267bf32281d",
-      "observed_at_utc": "2026-12-30T07:34:40.223137+00:00",
-      "heading": "Graham Turner Sacked",
-      "message": "Graham Turner has been sacked as manager of Scarborough. Scarborough are now looking for a new manager.",
+      "event_id": "192f17d97c3e4e70b5201a37469bd3d6",
+      "observed_at_utc": "2026-12-30T07:34:50.301724+00:00",
+      "heading": "Walker Injured",
+      "message": "Richard Walker will be out for about a week with a chest injury sustained during training today.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "868e4e06d2c94eb9a02896353023cb24",
+      "observed_at_utc": "2026-12-30T07:34:53.621333+00:00",
+      "heading": "Esdaille Returns",
+      "message": "Darren Esdaille has recovered from a back strain. His physical condition is currently at 70%.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "19e3bec6c29b456ebf806eb5f015732a",
+      "observed_at_utc": "2026-12-30T07:34:54.884902+00:00",
+      "heading": "John Fashanu Appointed",
+      "message": "The Fulham directors have appointed John Fashanu as the new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
