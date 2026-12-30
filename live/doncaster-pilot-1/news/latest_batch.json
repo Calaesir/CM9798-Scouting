@@ -3,30 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "93df532fa80d4a9ca549ae0873af00f2",
-      "observed_at_utc": "2026-12-30T06:05:55.361782+00:00",
-      "heading": "Lea Jones Signs",
-      "message": "Lea Jones has signed for Doncaster Rovers on a free transfer.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "a408db24156a42acbc7dfc79304c2a1d",
-      "observed_at_utc": "2026-12-30T06:05:57.481755+00:00",
-      "heading": "Cunningham Returns",
-      "message": "Daniel Cunningham has recovered from a chest injury. His physical condition is currently at 70%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "c794be990b164b2baa4fd4de83ac3a22",
-      "observed_at_utc": "2026-12-30T06:06:05.247208+00:00",
-      "heading": "Kevin Hodges Appointed",
-      "message": "The Brighton & Hove Albion directors have appointed Kevin Hodges as the new player manager.",
+      "event_id": "6ff6351eac914c29a1a99388e5277203",
+      "observed_at_utc": "2026-12-30T06:11:18.850338+00:00",
+      "heading": "Brian Flynn Appointed",
+      "message": "The Darlington directors have appointed Brian Flynn as the new manager. As a result, Wrexham now require a new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,

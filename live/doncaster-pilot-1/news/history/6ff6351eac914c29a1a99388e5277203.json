@@ -1,0 +1,10 @@
+{
+  "event_id": "6ff6351eac914c29a1a99388e5277203",
+  "observed_at_utc": "2026-12-30T06:11:18.850338+00:00",
+  "heading": "Brian Flynn Appointed",
+  "message": "The Darlington directors have appointed Brian Flynn as the new manager. As a result, Wrexham now require a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
