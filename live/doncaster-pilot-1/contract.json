@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "capture_id": "20261230T055617_688354Z_84b10f",
+  "captured_at_utc": "2026-12-30T05:56:17.688645+00:00",
+  "save_slot": 1,
+  "saved_game_date": "1998-01-11",
+  "player_id": 2440,
+  "player_name": "Matthew Stevenson",
+  "initial_offer_weekly_wage_gbp": 200.0,
+  "initial_offer_expires": "2004-06",
+  "requested_weekly_wage_estimate_gbp": 200.0,
+  "requested_expiry_estimate": "2004-06",
+  "demand_source": "Initial editable offer; operator confirms fresh negotiation, before changes.",
+  "board_maximum_wage_gbp": null,
+  "bonuses_and_clauses": {
+    "win_bonus": false,
+    "goal_bonus": false,
+    "promotion_bonus": true,
+    "domestic_trophy_bonus": false,
+    "european_trophy_bonus": false,
+    "big_club_release": true,
+    "relegation_release": false,
+    "non_promotion_release": false
+  },
+  "bonus_clause_raw_flags": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "verified_flag_names": [
+    "promotion_bonus",
+    "big_club_release"
+  ],
+  "limitations": [
+    "Initial offer normally equals player demand; if capped by board, it can be lower. Board maximum is intentionally not decoded.",
+    "The other bonus/clause names use the saved-player layout provisionally.",
+    "The active screen is not independently detected; only capture on the newly opened Basic Details page.",
+    "Player names come from the latest local save of the selected slot. Operator must check that the name and displayed terms match."
+  ],
+  "extractor_version": 3,
+  "extraction_method": "static_module_pointer"
+}
