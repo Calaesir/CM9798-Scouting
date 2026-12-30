@@ -1,0 +1,10 @@
+{
+  "event_id": "959076d0bc3f43dab6781267bf32281d",
+  "observed_at_utc": "2026-12-30T07:34:40.223137+00:00",
+  "heading": "Graham Turner Sacked",
+  "message": "Graham Turner has been sacked as manager of Scarborough. Scarborough are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
