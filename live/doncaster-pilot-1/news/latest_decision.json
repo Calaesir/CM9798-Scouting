@@ -1,33 +1,21 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "8174977e3cfd4a1693cfc1ed3278d95b",
-  "observed_at_utc": "2026-12-30T06:50:35.318899+00:00",
-  "heading": "Warren Asking Price",
-  "message": "Lee Warren: estimated market value £180,000. The board will limit the asking price to £210,000. Editable asking price: £180k. Options: Set Asking Price, Cancel, Automatic Ask Price.",
+  "event_id": "e3669f300a2e4b7ca43715e7326dc5fd",
+  "observed_at_utc": "2026-12-30T08:11:32.906980+00:00",
+  "heading": "Approach For Gore",
+  "message": "Rotherham United have made an offer for Ian Gore.\nCash Offering: £170k",
   "source": "decision",
   "operator_confirmed": true,
-  "game_date": "1998-01-24",
-  "date_note": "Game date from the rendered Asking Price heading.",
-  "decision_capture_method": "verified current Asking Price screen",
-  "asking_price": {
-    "player_id": 2634,
-    "player_name": "Lee Warren",
-    "surname": "Warren",
-    "saved_transfer_status_raw": 1,
-    "saved_display_value_gbp": 40000.0,
-    "saved_game_date": "1998-01-22",
-    "estimated_market_value_gbp": 180000,
-    "board_maximum_asking_price_gbp": 210000,
-    "editable_asking_price_gbp": 180000,
-    "editable_asking_price_display": "£180k",
-    "game_date": "1998-01-24",
-    "description_source": "decoded asking price screen description",
-    "editable_price_source": "heading-linked rendered Asking Price",
-    "available_options": [
-      "Set Asking Price",
-      "Cancel",
-      "Automatic Ask Price"
-    ]
-  }
+  "game_date": "1998-02-19",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "transfer_offer": {
+    "cash_offer_display": "£170k",
+    "cash_offer_gbp": 170000,
+    "game_date": "1998-02-19",
+    "cash_offer_source": "heading-linked rendered game screen",
+    "matching_render_copies": 1,
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
 }

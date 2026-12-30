@@ -3,54 +3,23 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "443f876e307b40deb72581b6794de567",
-      "observed_at_utc": "2026-12-30T08:06:10.637836+00:00",
-      "heading": "Norfolk Suspended",
-      "message": "Lee Norfolk will be suspended from domestic competition for two matches after reaching 22 disciplinary points. The ban takes effect on the 28th of February.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "6f833f512b6e4a7fa89d8cdb8bac2b55",
-      "observed_at_utc": "2026-12-30T08:06:17.171669+00:00",
-      "heading": "Cunningham Injured",
-      "message": "Daniel Cunningham will be out for a couple of weeks with a gashed head sustained during training today.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "d1ece8ccc01f4111912078f5e004c30c",
-      "observed_at_utc": "2026-12-30T08:06:18.811279+00:00",
-      "heading": "Walker Returns",
-      "message": "Richard Walker has recovered from a chest injury. His physical condition is currently at 88%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "648394b6d3d94e15ab0cca09a83883fc",
-      "observed_at_utc": "2026-12-30T08:06:22.061316+00:00",
-      "heading": "Marcio Santos Signs",
-      "message": "Liverpool have signed current Brazilian International Marcio Santos for a fee of £1,600,000 from Sao Paulo.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "9f497cdcd6c44989b04bc546484d054d",
-      "observed_at_utc": "2026-12-30T08:06:24.824450+00:00",
+      "event_id": "e3669f300a2e4b7ca43715e7326dc5fd",
+      "observed_at_utc": "2026-12-30T08:11:32.906980+00:00",
       "heading": "Approach For Gore",
-      "message": "Rotherham United have made an offer for Ian Gore.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
+      "message": "Rotherham United have made an offer for Ian Gore.\nCash Offering: £170k",
+      "source": "decision",
+      "operator_confirmed": true,
+      "game_date": "1998-02-19",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "transfer_offer": {
+        "cash_offer_display": "£170k",
+        "cash_offer_gbp": 170000,
+        "game_date": "1998-02-19",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
