@@ -1,23 +1,23 @@
 club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,points
 670,Man Utd,Competition 18,1,30,21,8,1,56,13,71
-592,Arsenal,Competition 18,2,30,18,10,2,47,13,64
-678,Newcastle,Competition 18,3,31,16,10,5,43,21,58
-602,Blackburn,Competition 18,4,30,17,5,8,48,24,56
+592,Arsenal,Competition 18,2,31,19,10,2,48,13,67
+678,Newcastle,Competition 18,3,32,17,10,5,46,21,61
+602,Blackburn,Competition 18,4,31,17,6,8,48,24,57
 635,Derby,Competition 18,5,32,16,8,8,40,33,56
 666,Liverpool,Competition 18,6,31,15,8,8,52,32,53
 718,Tottenham,Competition 18,7,32,15,8,9,48,36,53
 699,Sheff Wed,Competition 18,8,32,12,11,9,44,37,47
-632,Crystal Palace,Competition 18,9,31,11,8,12,39,39,41
+632,Crystal Palace,Competition 18,9,32,11,8,13,40,41,41
 620,Chelsea,Competition 18,10,31,10,10,11,34,34,40
-725,West Ham,Competition 18,11,32,11,5,16,35,47,38
-728,Wimbledon,Competition 18,12,32,10,7,15,35,45,37
-629,Coventry,Competition 18,13,30,10,5,15,36,40,35
+629,Coventry,Competition 18,11,32,11,5,16,38,42,38
+725,West Ham,Competition 18,12,32,11,5,16,35,47,38
+728,Wimbledon,Competition 18,13,32,10,7,15,35,45,37
 593,Aston Villa,Competition 18,14,32,8,11,13,36,41,35
 640,Everton,Competition 18,15,32,9,8,15,28,45,35
 703,Southampton,Competition 18,16,32,9,7,16,39,55,34
 663,Leicester,Competition 18,17,31,6,10,15,26,50,28
-604,Bolton,Competition 18,18,31,7,6,18,27,54,27
-661,Leeds,Competition 18,19,30,5,10,15,19,48,25
+604,Bolton,Competition 18,18,32,7,7,18,27,54,28
+661,Leeds,Competition 18,19,31,5,10,16,19,51,25
 596,Barnsley,Competition 18,20,32,4,9,19,16,41,21
 609,Bristol C,Competition 20,1,40,24,6,10,65,36,78
 690,Preston,Competition 20,2,40,22,9,9,63,37,75
@@ -45,18 +45,18 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 590,Bournemouth,Competition 20,24,40,8,10,22,32,56,34
 675,Middlesbrough,English Division 1,1,40,27,9,4,78,33,90
 654,Huddersfield,English Division 1,2,40,26,4,10,69,37,82
-682,N.Forest,English Division 1,3,40,22,8,10,66,40,74
-712,Sunderland,English Division 1,4,39,22,8,9,63,41,74
+712,Sunderland,English Division 1,3,40,23,8,9,65,42,77
+682,N.Forest,English Division 1,4,40,22,8,10,66,40,74
 599,Birmingham,English Division 1,5,40,22,8,10,55,37,74
-669,Man City,English Division 1,6,40,21,7,12,80,54,70
-613,Bury,English Division 1,7,40,19,7,14,45,37,64
-724,W.B.A.,English Division 1,8,40,17,12,11,59,46,63
-606,Bradford,English Division 1,9,40,18,8,14,56,53,62
+669,Man City,English Division 1,6,41,21,7,13,81,56,70
+606,Bradford,English Division 1,7,41,19,8,14,57,53,65
+613,Bury,English Division 1,8,40,19,7,14,45,37,64
+724,W.B.A.,English Division 1,9,40,17,12,11,59,46,63
 698,Sheff Utd,English Division 1,10,40,17,10,13,60,51,61
 710,Stockport,English Division 1,11,40,16,7,17,54,56,55
 730,Wolves,English Division 1,12,40,16,7,17,49,48,55
 711,Stoke,English Division 1,13,40,14,13,13,40,40,55
-681,Norwich,English Division 1,14,40,16,7,17,40,41,55
+681,Norwich,English Division 1,14,41,16,7,18,40,42,55
 657,Ipswich,English Division 1,15,40,15,9,16,59,60,54
 715,Swindon,English Division 1,16,40,12,11,17,40,42,47
 618,Charlton,English Division 1,17,39,11,11,17,47,54,44
