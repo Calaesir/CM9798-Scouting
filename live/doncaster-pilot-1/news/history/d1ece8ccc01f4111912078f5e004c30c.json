@@ -1,0 +1,10 @@
+{
+  "event_id": "d1ece8ccc01f4111912078f5e004c30c",
+  "observed_at_utc": "2026-12-30T08:06:18.811279+00:00",
+  "heading": "Walker Returns",
+  "message": "Richard Walker has recovered from a chest injury. His physical condition is currently at 88%.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

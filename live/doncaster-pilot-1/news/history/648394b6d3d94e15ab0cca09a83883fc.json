@@ -1,0 +1,10 @@
+{
+  "event_id": "648394b6d3d94e15ab0cca09a83883fc",
+  "observed_at_utc": "2026-12-30T08:06:22.061316+00:00",
+  "heading": "Marcio Santos Signs",
+  "message": "Liverpool have signed current Brazilian International Marcio Santos for a fee of £1,600,000 from Sao Paulo.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

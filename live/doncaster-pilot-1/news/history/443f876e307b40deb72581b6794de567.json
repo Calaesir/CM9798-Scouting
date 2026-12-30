@@ -1,0 +1,10 @@
+{
+  "event_id": "443f876e307b40deb72581b6794de567",
+  "observed_at_utc": "2026-12-30T08:06:10.637836+00:00",
+  "heading": "Norfolk Suspended",
+  "message": "Lee Norfolk will be suspended from domestic competition for two matches after reaching 22 disciplinary points. The ban takes effect on the 28th of February.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
