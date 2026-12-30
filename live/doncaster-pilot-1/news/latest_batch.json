@@ -3,15 +3,38 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "6810bede82d04bbba03251b83f37a0f9",
-      "observed_at_utc": "2026-12-30T18:25:01.198685+00:00",
-      "heading": "Contract Clause",
-      "message": "Lee Norfolk has a clause in his contract which allows him to join a bigger club. If he decides to leave, the tribunal will set the fee. >Refuse the offer?",
-      "source": "decision",
-      "operator_confirmed": true,
+      "event_id": "72b99abe6cea4fdea5e0c5aaa430cc42",
+      "observed_at_utc": "2026-12-30T18:26:15.944686+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Sheffield United's £725,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
       "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date.",
-      "decision_capture_method": "operator confirmed separate memory heading and message strings; listener calibration unchanged"
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "26275ca1a15d41b695044a50ed48edce",
+      "observed_at_utc": "2026-12-30T18:26:18.112116+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Huddersfield Town have made an offer for Lee Norfolk.\nCash Offering: £750k",
+      "source": "decision",
+      "operator_confirmed": false,
+      "game_date": "1998-03-24",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
+      "automatic_decision": true,
+      "requires_manager_decision": true,
+      "decision_type": "transfer_offer",
+      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
+      "transfer_offer": {
+        "cash_offer_display": "£750k",
+        "cash_offer_gbp": 750000,
+        "game_date": "1998-03-24",
+        "cash_offer_source": "stable heading-linked rendered game screen; exact-heading fallback scan",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [

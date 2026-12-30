@@ -1,0 +1,10 @@
+{
+  "event_id": "72b99abe6cea4fdea5e0c5aaa430cc42",
+  "observed_at_utc": "2026-12-30T18:26:15.944686+00:00",
+  "heading": "Approach For Norfolk",
+  "message": "Sheffield United's £725,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
