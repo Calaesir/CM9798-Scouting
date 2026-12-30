@@ -3,31 +3,11 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "65ac5bcb1c1140f2a5d0510f63bd812b",
-      "observed_at_utc": "2026-12-30T23:14:24.868491+00:00",
-      "heading": "Stevenson Suspended",
-      "message": "Matthew Stevenson will be suspended from domestic competition for one match after his sending off. The ban takes effect on the 11th of April.",
+      "event_id": "7c52f0bcca034b6faebf8ecb0501d57d",
+      "observed_at_utc": "2026-12-30T23:14:40.012345+00:00",
+      "heading": "Jones Injured",
+      "message": "Lea Jones will be out for about a week with a thigh strain sustained during training today.",
       "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "c209dba962e6406caae56aab5416e3b8",
-      "observed_at_utc": "2026-12-30T23:14:28.082580+00:00",
-      "heading": "Boateng Returns",
-      "message": "Kinamemba Boateng has recovered from broken ribs. His physical condition is currently at 70%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "6198a8f2749b4e36b413c36d644e4f8a",
-      "observed_at_utc": "2026-12-30T23:14:29.367523+00:00",
-      "heading": "Overall Performance",
-      "message": "The Doncaster Rovers directors are very pleased with your overall performance as manager. Keep up the good work! Our current financial position is excellent. In the last month we made a profit of £770,152.",
-      "source": "board_confidence",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."

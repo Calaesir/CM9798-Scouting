@@ -1,0 +1,10 @@
+{
+  "event_id": "7c52f0bcca034b6faebf8ecb0501d57d",
+  "observed_at_utc": "2026-12-30T23:14:40.012345+00:00",
+  "heading": "Jones Injured",
+  "message": "Lea Jones will be out for about a week with a thigh strain sustained during training today.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
