@@ -1,12 +1,21 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "d86e4a334ce445efb58aabf6bb890eee",
-  "observed_at_utc": "2026-12-30T06:05:18.157676+00:00",
-  "heading": "Jones Agrees To Doncaster",
-  "message": "Lea Jones has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+  "event_id": "485b0b89aa7f4545b8623277177611b8",
+  "observed_at_utc": "2026-12-30T06:14:39.674273+00:00",
+  "heading": "Approach For Warren",
+  "message": "Plymouth Argyle have made an offer for Lee Warren.\nCash Offering: £33k",
   "source": "decision",
   "operator_confirmed": true,
-  "game_date": null,
-  "date_note": "Capture time is real-world UTC, not the game date."
+  "game_date": "1998-01-22",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "transfer_offer": {
+    "cash_offer_display": "£33k",
+    "cash_offer_gbp": 33000,
+    "game_date": "1998-01-22",
+    "cash_offer_source": "heading-linked rendered game screen",
+    "matching_render_copies": 1,
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
 }
