@@ -1,93 +1,93 @@
 club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,points
-670,Manchester United,Competition 18,1,24,16,7,1,44,12,55
-592,Arsenal,Competition 18,2,24,14,8,2,37,9,50
-718,Tottenham Hotspur,Competition 18,3,24,13,7,4,43,21,46
-666,Liverpool,Competition 18,4,24,12,7,5,41,25,43
+670,Manchester United,Competition 18,1,25,17,7,1,46,12,58
+592,Arsenal,Competition 18,2,25,15,8,2,38,9,53
+718,Tottenham Hotspur,Competition 18,3,25,14,7,4,44,21,49
+666,Liverpool,Competition 18,4,25,13,7,5,44,25,46
 602,Blackburn Rovers,Competition 18,5,24,13,4,7,35,20,43
-678,Newcastle United,Competition 18,6,24,11,8,5,29,18,41
-635,Derby County,Competition 18,7,24,11,7,6,29,26,40
+635,Derby County,Competition 18,6,25,12,7,6,30,26,43
+678,Newcastle United,Competition 18,7,24,11,8,5,29,18,41
 699,Sheffield Wednesday,Competition 18,8,24,9,8,7,33,30,35
-629,Coventry City,Competition 18,9,24,9,5,10,33,29,32
+629,Coventry City,Competition 18,9,25,9,5,11,33,30,32
 593,Aston Villa,Competition 18,10,24,8,7,9,29,30,31
-728,Wimbledon,Competition 18,11,24,9,4,11,29,31,31
+728,Wimbledon,Competition 18,11,25,9,4,12,29,33,31
 632,Crystal Palace,Competition 18,12,24,8,6,10,29,30,30
-640,Everton,Competition 18,13,24,7,7,10,20,28,28
+640,Everton,Competition 18,13,25,7,8,10,21,29,29
 620,Chelsea,Competition 18,14,24,7,6,11,24,29,27
-663,Leicester City,Competition 18,15,24,6,7,11,23,42,25
-703,Southampton,Competition 18,16,24,6,5,13,30,49,23
+663,Leicester City,Competition 18,15,25,6,7,12,23,43,25
+703,Southampton,Competition 18,16,25,6,5,14,30,50,23
 725,West Ham United,Competition 18,17,24,6,4,14,20,37,22
-604,Bolton Wanderers,Competition 18,18,24,5,5,14,23,41,20
+604,Bolton Wanderers,Competition 18,18,25,5,5,15,23,44,20
 661,Leeds United,Competition 18,19,24,4,8,12,14,40,20
-596,Barnsley,Competition 18,20,24,3,6,15,10,28,15
-603,Blackpool,Competition 20,1,31,19,5,7,48,30,62
-610,Bristol Rovers,Competition 20,2,31,17,7,7,58,32,58
-690,Preston North End,Competition 20,3,31,17,7,7,51,32,58
-609,Bristol City,Competition 20,4,31,17,5,9,51,31,56
-721,Walsall,Competition 20,5,31,14,8,9,60,47,50
-684,Oldham Athletic,Competition 20,6,31,15,5,11,50,34,50
-722,Watford,Competition 20,7,31,14,8,9,45,32,50
-612,Burnley,Competition 20,8,31,14,7,10,51,43,49
-646,Gillingham,Competition 20,9,31,13,7,11,37,38,46
-734,York City,Competition 20,10,31,11,11,9,46,42,44
-727,Wigan Athletic,Competition 20,11,31,12,6,13,45,49,42
-679,Northampton Town,Competition 20,12,31,11,7,13,47,52,40
-648,Grimsby Town,Competition 20,13,31,12,4,15,40,48,40
-687,Plymouth Argyle,Competition 20,14,31,11,7,13,39,46,40
-731,Wrexham,Competition 20,15,31,11,7,13,35,39,40
-704,Southend United,Competition 20,16,31,10,9,12,39,46,39
-676,Millwall,Competition 20,17,31,10,9,12,34,47,39
-607,Brentford,Competition 20,18,31,12,3,16,30,37,39
-644,Fulham,Competition 20,19,31,11,5,15,36,39,38
-616,Carlisle United,Competition 20,20,31,9,7,15,34,45,34
-667,Luton Town,Competition 20,21,31,8,9,14,34,40,33
-732,Wycombe Wanderers,Competition 20,22,31,7,10,14,33,53,31
-624,Chesterfield,Competition 20,23,31,7,10,14,28,42,31
-590,AFC Bournemouth,Competition 20,24,31,5,7,19,21,48,22
-675,Middlesbrough,English Division 1,1,31,22,8,1,63,23,74
-654,Huddersfield Town,English Division 1,2,31,19,3,9,49,34,60
-599,Birmingham City,English Division 1,3,31,18,5,8,45,32,59
-682,Nottingham Forest,English Division 1,4,31,17,7,7,48,30,58
-712,Sunderland,English Division 1,5,31,17,7,7,48,34,58
-606,Bradford City,English Division 1,6,31,16,6,9,49,38,54
-724,West Bromwich Albion,English Division 1,7,31,14,8,9,51,40,50
-669,Manchester City,English Division 1,8,31,14,7,10,57,42,49
-698,Sheffield United,English Division 1,9,31,13,8,10,47,38,47
-710,Stockport County,English Division 1,10,31,14,5,12,47,44,47
-613,Bury,English Division 1,11,31,14,5,12,32,27,47
-730,Wolverhampton Wanderers,English Division 1,12,31,13,6,12,38,37,45
-711,Stoke City,English Division 1,13,31,11,11,9,31,30,44
-692,Reading,English Division 1,14,31,11,7,13,36,47,40
-681,Norwich City,English Division 1,15,31,11,6,14,30,33,39
-715,Swindon Town,English Division 1,16,31,10,8,13,35,30,38
-618,Charlton Athletic,English Division 1,17,31,9,10,12,39,39,37
-657,Ipswich Town,English Division 1,18,31,9,9,13,42,44,36
-691,Queens Park Rangers,English Division 1,19,31,9,8,14,36,43,35
-689,Portsmouth,English Division 1,20,31,5,13,13,25,43,28
-688,Port Vale,English Division 1,21,31,6,9,16,27,42,27
-631,Crewe Alexandra,English Division 1,22,31,5,8,18,27,49,23
-719,Tranmere Rovers,English Division 1,23,31,3,9,19,30,64,18
-685,Oxford United,English Division 1,24,31,4,3,24,22,71,15
-655,Hull City,English Division 3,1,31,21,6,4,57,22,69
-626,Colchester United,English Division 3,2,31,18,6,7,52,39,60
-614,Cambridge United,English Division 3,3,31,16,9,6,55,25,57
-714,Swansea City,English Division 3,4,31,16,9,6,54,27,57
-615,Cardiff City,English Division 3,5,31,16,6,9,59,36,54
-595,Barnet,English Division 3,6,31,15,7,9,51,35,52
-636,Doncaster Rovers,English Division 3,7,31,14,8,9,44,34,50
-651,Hartlepool United,English Division 3,8,31,12,12,7,45,31,48
-686,Peterborough United,English Division 3,9,31,13,9,9,40,34,48
-697,Scunthorpe United,English Division 3,10,31,12,10,9,42,39,46
-641,Exeter City,English Division 3,11,31,12,9,10,50,38,45
-664,Leyton Orient,English Division 3,12,31,12,9,10,50,44,45
-693,Rochdale,English Division 3,13,31,12,8,11,47,43,44
-623,Chester City,English Division 3,14,31,11,10,10,48,41,43
-694,Rotherham United,English Division 3,15,31,12,6,13,38,37,42
-683,Notts County,English Division 3,16,31,9,8,14,42,55,35
-668,Macclesfield Town,English Division 3,17,31,10,5,16,39,53,35
-634,Darlington,English Division 3,18,31,9,7,15,43,55,34
-717,Torquay United,English Division 3,19,31,8,8,15,35,53,32
-671,Mansfield Town,English Division 3,20,31,7,8,16,31,59,29
-608,Brighton & Hove Albion,English Division 3,21,31,5,13,13,36,61,28
-665,Lincoln City,English Division 3,22,31,7,7,17,34,61,28
-700,Shrewsbury Town,English Division 3,23,31,6,5,20,27,58,23
-696,Scarborough,English Division 3,24,31,4,5,22,19,58,17
+596,Barnsley,Competition 18,20,25,3,7,15,11,29,16
+603,Blackpool,Competition 20,1,32,19,6,7,48,30,63
+610,Bristol Rovers,Competition 20,2,32,18,7,7,61,32,61
+609,Bristol City,Competition 20,3,32,18,5,9,52,31,59
+690,Preston North End,Competition 20,4,32,17,7,8,51,34,58
+721,Walsall,Competition 20,5,32,15,8,9,62,48,53
+612,Burnley,Competition 20,6,32,15,7,10,53,44,52
+684,Oldham Athletic,Competition 20,7,32,15,6,11,50,34,51
+722,Watford,Competition 20,8,32,14,8,10,45,36,50
+646,Gillingham,Competition 20,9,32,13,8,11,37,38,47
+727,Wigan Athletic,Competition 20,10,32,13,6,13,46,49,45
+734,York City,Competition 20,11,32,11,11,10,46,43,44
+648,Grimsby Town,Competition 20,12,32,13,4,15,42,48,43
+687,Plymouth Argyle,Competition 20,13,32,12,7,13,41,46,43
+731,Wrexham,Competition 20,14,32,12,7,13,38,39,43
+676,Millwall,Competition 20,15,32,11,9,12,36,48,42
+679,Northampton Town,Competition 20,16,32,11,7,14,48,54,40
+607,Brentford,Competition 20,17,32,12,4,16,30,37,40
+704,Southend United,Competition 20,18,32,10,9,13,39,49,39
+644,Fulham,Competition 20,19,32,11,5,16,36,40,38
+667,Luton Town,Competition 20,20,32,9,9,14,38,40,36
+616,Carlisle United,Competition 20,21,32,9,7,16,35,47,34
+732,Wycombe Wanderers,Competition 20,22,32,7,10,15,33,56,31
+624,Chesterfield,Competition 20,23,32,7,10,15,28,44,31
+590,AFC Bournemouth,Competition 20,24,32,5,7,20,22,50,22
+675,Middlesbrough,English Division 1,1,32,22,8,2,63,24,74
+599,Birmingham City,English Division 1,2,32,19,5,8,46,32,62
+712,Sunderland,English Division 1,3,32,18,7,7,52,35,61
+654,Huddersfield Town,English Division 1,4,32,19,4,9,50,35,61
+682,Nottingham Forest,English Division 1,5,32,17,8,7,49,31,59
+606,Bradford City,English Division 1,6,32,16,6,10,49,39,54
+724,West Bromwich Albion,English Division 1,7,32,15,8,9,53,40,53
+669,Manchester City,English Division 1,8,32,15,7,10,58,42,52
+698,Sheffield United,English Division 1,9,32,13,9,10,49,40,48
+710,Stockport County,English Division 1,10,32,14,6,12,49,46,48
+613,Bury,English Division 1,11,32,14,6,12,33,28,48
+711,Stoke City,English Division 1,12,32,12,11,9,32,30,47
+730,Wolverhampton Wanderers,English Division 1,13,32,13,6,13,38,38,45
+681,Norwich City,English Division 1,14,32,12,6,14,31,33,42
+692,Reading,English Division 1,15,32,11,7,14,37,51,40
+691,Queens Park Rangers,English Division 1,16,32,10,8,14,38,43,38
+715,Swindon Town,English Division 1,17,32,10,8,14,35,31,38
+618,Charlton Athletic,English Division 1,18,32,9,10,13,39,40,37
+657,Ipswich Town,English Division 1,19,32,9,9,14,42,46,36
+688,Port Vale,English Division 1,20,32,7,9,16,28,42,30
+689,Portsmouth,English Division 1,21,32,5,13,14,25,44,28
+631,Crewe Alexandra,English Division 1,22,32,5,8,19,27,51,23
+719,Tranmere Rovers,English Division 1,23,32,3,10,19,31,65,19
+685,Oxford United,English Division 1,24,32,5,3,24,23,71,18
+655,Hull City,English Division 3,1,32,22,6,4,58,22,72
+614,Cambridge United,English Division 3,2,32,17,9,6,57,25,60
+626,Colchester United,English Division 3,3,32,18,6,8,54,43,60
+714,Swansea City,English Division 3,4,32,16,9,7,54,29,57
+615,Cardiff City,English Division 3,5,32,16,7,9,60,37,55
+636,Doncaster Rovers,English Division 3,6,32,15,8,9,45,34,53
+595,Barnet,English Division 3,7,32,15,7,10,51,36,52
+651,Hartlepool United,English Division 3,8,32,13,12,7,49,33,51
+686,Peterborough United,English Division 3,9,32,13,10,9,41,35,49
+641,Exeter City,English Division 3,10,32,13,9,10,52,39,48
+693,Rochdale,English Division 3,11,32,13,8,11,51,43,47
+623,Chester City,English Division 3,12,32,12,10,10,54,42,46
+697,Scunthorpe United,English Division 3,13,32,12,10,10,42,40,46
+664,Leyton Orient,English Division 3,14,32,12,9,11,52,47,45
+694,Rotherham United,English Division 3,15,32,13,6,13,41,39,45
+668,Macclesfield Town,English Division 3,16,32,11,5,16,42,55,38
+683,Notts County,English Division 3,17,32,9,8,15,43,57,35
+717,Torquay United,English Division 3,18,32,9,8,15,36,53,35
+634,Darlington,English Division 3,19,32,9,7,16,45,58,34
+671,Mansfield Town,English Division 3,20,32,7,9,16,33,61,30
+608,Brighton & Hove Albion,English Division 3,21,32,5,14,13,38,63,29
+665,Lincoln City,English Division 3,22,32,7,7,18,34,62,28
+700,Shrewsbury Town,English Division 3,23,32,6,5,21,28,64,23
+696,Scarborough,English Division 3,24,32,4,5,23,19,62,17
