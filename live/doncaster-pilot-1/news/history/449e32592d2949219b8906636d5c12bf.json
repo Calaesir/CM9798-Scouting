@@ -1,0 +1,10 @@
+{
+  "event_id": "449e32592d2949219b8906636d5c12bf",
+  "observed_at_utc": "2026-12-30T10:11:11.581107+00:00",
+  "heading": "Cunningham Returns",
+  "message": "Daniel Cunningham has recovered from a gashed head. His physical condition is currently at 100%.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

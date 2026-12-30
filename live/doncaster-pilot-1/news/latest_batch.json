@@ -3,29 +3,34 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "0381d2578a9d4f66934fd3e2fd6a0ce1",
-      "observed_at_utc": "2026-12-30T10:10:51.352601+00:00",
-      "heading": "Approach For Gore",
-      "message": "Brentford's £190,000 offer for Ian Gore of Doncaster Rovers has been accepted.",
+      "event_id": "687e03b20f6e4512912942618cb9ff69",
+      "observed_at_utc": "2026-12-30T10:11:00.492934+00:00",
+      "heading": "Ian Gore Signs",
+      "message": "Rotherham United have signed Ian Gore for a fee of £190,000 from Doncaster Rovers. Gore rejected the move to Brentford.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "62dd11a51d124e51b21096b40a14ba5a",
-      "observed_at_utc": "2026-12-30T10:10:54.136739+00:00",
-      "heading": "Gore Agrees To Rotherham",
-      "message": "Ian Gore has agreed to join Rotherham United. Rotherham United must pay £190,000 to complete the deal. >Go ahead and complete the deal?",
-      "source": "decision",
+      "event_id": "449e32592d2949219b8906636d5c12bf",
+      "observed_at_utc": "2026-12-30T10:11:11.581107+00:00",
+      "heading": "Cunningham Returns",
+      "message": "Daniel Cunningham has recovered from a gashed head. His physical condition is currently at 100%.",
+      "source": "listener_observed",
       "operator_confirmed": false,
-      "game_date": "1998-02-23",
-      "date_note": "Game date from the matching rendered heading.",
-      "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
-      "automatic_decision": true,
-      "requires_manager_decision": true,
-      "decision_type": "transfer_agreement",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "d3b88a4969e94d49994fd0f99e85d943",
+      "observed_at_utc": "2026-12-30T10:11:16.670791+00:00",
+      "heading": "Overall Performance",
+      "message": "The Doncaster Rovers directors are pleased with your overall performance as manager. Keep up the good work! Our current financial position is excellent. In the last month we made a profit of £102,022.",
+      "source": "board_confidence",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [
