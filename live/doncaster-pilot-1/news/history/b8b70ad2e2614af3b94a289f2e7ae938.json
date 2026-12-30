@@ -1,0 +1,23 @@
+{
+  "event_id": "b8b70ad2e2614af3b94a289f2e7ae938",
+  "observed_at_utc": "2026-12-30T18:27:39.212866+00:00",
+  "heading": "Approach For Norfolk",
+  "message": "Aberdeen have made an offer for Lee Norfolk.\nCash Offering: £825k",
+  "source": "decision",
+  "operator_confirmed": false,
+  "game_date": "1998-03-24",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
+  "automatic_decision": true,
+  "requires_manager_decision": true,
+  "decision_type": "transfer_offer",
+  "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
+  "transfer_offer": {
+    "cash_offer_display": "£825k",
+    "cash_offer_gbp": 825000,
+    "game_date": "1998-03-24",
+    "cash_offer_source": "stable heading-linked rendered game screen",
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+}
