@@ -16,6 +16,7 @@
     "League table extraction expanded to other competition IDs using the Division 3 layout; other tables are provisional.",
     "Suspension dates and initial ban lengths verified; remaining-match countdown provisional. Upcoming bans do not prevent selection before the effective date.",
     "Estimated transfer budget uses current balance, not a verified board authorization. Latest observed board confidence, if available, is in board_confidence.json; it is not a continuously decoded save value.",
+    "For transfer-listed players, valuation is the saved displayed listing value, not a verified current market estimate. Asking Price screen observations are separate and dated; blank means not observed.",
     "Own shortlist and active negotiation stages 1/2 (pending) and 3 (contract) exported; competing firm offers and future transfers not decoded. Interest count capped at 3+; shortlist count is a provisional proxy for visible interest."
   ]
 }
