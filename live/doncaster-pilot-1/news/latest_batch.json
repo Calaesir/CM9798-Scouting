@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "9fc141b28cb54556a52a9c683d2dc247",
-      "observed_at_utc": "2026-12-30T09:51:42.811719+00:00",
-      "heading": "Hyslop Injured",
-      "message": "Christian Hyslop will be out for about a month with fractured ribs sustained during training today.",
+      "event_id": "1114e305d6f24c5298a29d784aea6235",
+      "observed_at_utc": "2026-12-30T09:58:13.792660+00:00",
+      "heading": "Ray Wilkins Appointed",
+      "message": "The Scarborough directors have appointed Ray Wilkins as the new player manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
