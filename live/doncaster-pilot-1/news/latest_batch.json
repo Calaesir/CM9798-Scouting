@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "f2c0ed560cba4ebc8ac2caa76facf3df",
-      "observed_at_utc": "2026-12-30T23:06:16.083492+00:00",
-      "heading": "Robert Simpson Signs",
-      "message": "Doncaster Rovers have signed Robert Simpson for a club record fee of £300,000 from Portsmouth.",
+      "event_id": "a73aa85ea3404cda91edfab9a07ba5c1",
+      "observed_at_utc": "2026-12-30T23:13:27.320211+00:00",
+      "heading": "George Returns",
+      "message": "Daniel George has returned from his suspension from domestic competition.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
