@@ -1,12 +1,12 @@
 {
-  "game_date": "1998-04-11",
+  "game_date": "1998-04-12",
   "run": "doncaster-pilot-1",
-  "source_revision": "ed59232b56a30db6c6474eea4bc955d459def29e",
+  "source_revision": "52d197f221f1878cd7bf5c9e8f3046d11cae6532",
   "player_count": 5000,
   "club_count": 2085,
   "division3_rows": 24,
   "league_table_rows": 92,
-  "current_match_report_count": 2910,
+  "current_match_report_count": 2953,
   "doncaster_squad_count": 28,
   "limitations": [
     "Morale and form category thresholds are approximate.",
