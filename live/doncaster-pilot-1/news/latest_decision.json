@@ -1,21 +1,13 @@
 {
   "schema_version": 1,
   "run": "doncaster-pilot-1",
-  "event_id": "70d72c04cee942c3b7c4650a59ea836e",
-  "observed_at_utc": "2026-12-30T18:22:20.684446+00:00",
-  "heading": "Approach For Norfolk",
-  "message": "Sheffield United have made an offer for Lee Norfolk.\nCash Offering: £725k",
+  "event_id": "6810bede82d04bbba03251b83f37a0f9",
+  "observed_at_utc": "2026-12-30T18:25:01.198685+00:00",
+  "heading": "Contract Clause",
+  "message": "Lee Norfolk has a clause in his contract which allows him to join a bigger club. If he decides to leave, the tribunal will set the fee. >Refuse the offer?",
   "source": "decision",
   "operator_confirmed": true,
-  "game_date": "1998-03-24",
-  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
-  "transfer_offer": {
-    "cash_offer_display": "£725k",
-    "cash_offer_gbp": 725000,
-    "game_date": "1998-03-24",
-    "cash_offer_source": "heading-linked rendered game screen",
-    "matching_render_copies": 1,
-    "exchange_terms_status": "not decoded"
-  },
-  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date.",
+  "decision_capture_method": "operator confirmed separate memory heading and message strings; listener calibration unchanged"
 }
