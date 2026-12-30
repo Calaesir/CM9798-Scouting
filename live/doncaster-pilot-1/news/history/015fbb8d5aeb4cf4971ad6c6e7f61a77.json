@@ -1,0 +1,10 @@
+{
+  "event_id": "015fbb8d5aeb4cf4971ad6c6e7f61a77",
+  "observed_at_utc": "2026-12-30T06:05:06.718062+00:00",
+  "heading": "Matthew Stevenson Signs",
+  "message": "Matthew Stevenson has signed for Doncaster Rovers on a free transfer.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "d86e4a334ce445efb58aabf6bb890eee",
+  "observed_at_utc": "2026-12-30T06:05:18.157676+00:00",
+  "heading": "Jones Agrees To Doncaster",
+  "message": "Lea Jones has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+  "source": "decision",
+  "operator_confirmed": true,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

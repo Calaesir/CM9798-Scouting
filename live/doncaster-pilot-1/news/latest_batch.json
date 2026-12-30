@@ -3,10 +3,30 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "fab5a85669cd4fbca41727986cb7b369",
-      "observed_at_utc": "2026-12-30T06:04:01.321071+00:00",
-      "heading": "Stevenson Agrees To Doncaster",
-      "message": "Matthew Stevenson has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+      "event_id": "015fbb8d5aeb4cf4971ad6c6e7f61a77",
+      "observed_at_utc": "2026-12-30T06:05:06.718062+00:00",
+      "heading": "Matthew Stevenson Signs",
+      "message": "Matthew Stevenson has signed for Doncaster Rovers on a free transfer.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "c6dc5aca35d14d54968c959edfe2debf",
+      "observed_at_utc": "2026-12-30T06:05:08.741022+00:00",
+      "heading": "Jones Agrees To Doncaster",
+      "message": "Lea Jones has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "d86e4a334ce445efb58aabf6bb890eee",
+      "observed_at_utc": "2026-12-30T06:05:18.157676+00:00",
+      "heading": "Jones Agrees To Doncaster",
+      "message": "Lea Jones has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
       "source": "decision",
       "operator_confirmed": true,
       "game_date": null,
