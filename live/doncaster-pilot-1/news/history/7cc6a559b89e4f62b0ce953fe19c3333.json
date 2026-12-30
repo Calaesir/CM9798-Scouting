@@ -1,0 +1,10 @@
+{
+  "event_id": "7cc6a559b89e4f62b0ce953fe19c3333",
+  "observed_at_utc": "2026-12-30T07:33:11.785744+00:00",
+  "heading": "Walker Returns",
+  "message": "Richard Walker has returned from his suspension from domestic competition.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
