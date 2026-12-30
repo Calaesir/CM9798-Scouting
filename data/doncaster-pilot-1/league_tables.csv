@@ -5,12 +5,12 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 666,Liverpool,Competition 18,4,23,11,7,5,38,24,40
 602,Blackburn Rovers,Competition 18,5,23,12,4,7,34,20,40
 678,Newcastle United,Competition 18,6,23,11,7,5,29,18,40
-699,Sheffield Wednesday,Competition 18,7,23,9,8,6,32,27,35
-635,Derby County,Competition 18,8,22,9,7,6,23,24,34
+635,Derby County,Competition 18,7,23,10,7,6,25,25,37
+699,Sheffield Wednesday,Competition 18,8,23,9,8,6,32,27,35
 629,Coventry City,Competition 18,9,23,9,5,9,33,28,32
 593,Aston Villa,Competition 18,10,23,8,7,8,28,26,31
 728,Wimbledon,Competition 18,11,23,9,3,11,27,29,30
-632,Crystal Palace,Competition 18,12,22,8,5,9,28,28,29
+632,Crystal Palace,Competition 18,12,23,8,5,10,29,30,29
 640,Everton,Competition 18,13,23,6,7,10,18,27,25
 663,Leicester City,Competition 18,14,23,6,7,10,22,39,25
 620,Chelsea,Competition 18,15,23,6,6,11,23,29,24
@@ -23,21 +23,21 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 690,Preston North End,Competition 20,2,29,17,6,6,51,31,57
 610,Bristol Rovers,Competition 20,3,29,16,6,7,56,31,54
 609,Bristol City,Competition 20,4,29,16,5,8,49,29,53
-684,Oldham Athletic,Competition 20,5,28,15,4,9,47,29,49
+684,Oldham Athletic,Competition 20,5,29,15,4,10,48,31,49
 722,Watford,Competition 20,6,29,14,6,9,43,30,48
 721,Walsall,Competition 20,7,29,13,8,8,59,46,47
-612,Burnley,Competition 20,8,28,13,6,9,48,39,45
+612,Burnley,Competition 20,8,29,13,6,10,48,42,45
 734,York City,Competition 20,9,29,11,10,8,46,41,43
 646,Gillingham,Competition 20,10,29,12,6,11,35,37,42
 679,Northampton Town,Competition 20,11,29,11,7,11,47,48,40
-644,Fulham,Competition 20,12,29,11,5,13,36,36,38
-687,Plymouth Argyle,Competition 20,13,29,11,5,13,36,43,38
-607,Brentford,Competition 20,14,29,12,2,15,30,36,38
-731,Wrexham,Competition 20,15,29,10,6,13,32,37,36
-676,Millwall,Competition 20,16,29,9,9,11,32,43,36
-704,Southend United,Competition 20,17,28,9,8,11,37,43,35
-648,Grimsby Town,Competition 20,18,29,10,4,15,34,47,34
-727,Wigan Athletic,Competition 20,19,28,9,6,13,38,48,33
+704,Southend United,Competition 20,12,29,10,8,11,39,44,38
+644,Fulham,Competition 20,13,29,11,5,13,36,36,38
+687,Plymouth Argyle,Competition 20,14,29,11,5,13,36,43,38
+607,Brentford,Competition 20,15,29,12,2,15,30,36,38
+727,Wigan Athletic,Competition 20,16,29,10,6,13,41,48,36
+731,Wrexham,Competition 20,17,29,10,6,13,32,37,36
+676,Millwall,Competition 20,18,29,9,9,11,32,43,36
+648,Grimsby Town,Competition 20,19,29,10,4,15,34,47,34
 667,Luton Town,Competition 20,20,29,8,7,14,33,39,31
 616,Carlisle United,Competition 20,21,29,8,6,15,33,45,30
 624,Chesterfield,Competition 20,22,29,7,9,13,26,39,30
@@ -72,9 +72,9 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 626,Colchester United,English Division 3,3,29,17,5,7,49,38,56
 714,Swansea City,English Division 3,4,29,15,8,6,51,25,53
 615,Cardiff City,English Division 3,5,29,14,6,9,55,36,48
-636,Doncaster Rovers,English Division 3,6,29,13,8,8,43,33,47
-641,Exeter City,English Division 3,7,29,12,9,8,49,35,45
-595,Barnet,English Division 3,8,28,13,6,9,44,33,45
+595,Barnet,English Division 3,6,29,14,6,9,49,34,48
+636,Doncaster Rovers,English Division 3,7,29,13,8,8,43,33,47
+641,Exeter City,English Division 3,8,29,12,9,8,49,35,45
 686,Peterborough United,English Division 3,9,29,12,9,8,36,32,45
 664,Leyton Orient,English Division 3,10,29,12,8,9,50,43,44
 651,Hartlepool United,English Division 3,11,29,11,11,7,43,31,44
@@ -87,7 +87,7 @@ club_id,club,competition,position,played,won,drawn,lost,goals_for,goals_against,
 717,Torquay United,English Division 3,18,29,8,8,13,35,49,32
 634,Darlington,English Division 3,19,29,8,7,14,39,50,31
 671,Mansfield Town,English Division 3,20,29,7,7,15,30,56,28
-608,Brighton & Hove Albion,English Division 3,21,28,4,13,11,32,50,25
+608,Brighton & Hove Albion,English Division 3,21,29,4,13,12,33,55,25
 665,Lincoln City,English Division 3,22,29,6,6,17,32,61,24
 700,Shrewsbury Town,English Division 3,23,29,6,5,18,26,54,23
 696,Scarborough,English Division 3,24,29,3,4,22,16,57,13
