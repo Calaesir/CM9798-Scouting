@@ -1,0 +1,10 @@
+{
+  "event_id": "af125f10f0214efb961e34e7e0806ab2",
+  "observed_at_utc": "2026-12-30T18:31:38.324975+00:00",
+  "heading": "David Whyte Signs",
+  "message": "Bury have signed David Whyte for a fee of £350,000 from Doncaster Rovers.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
