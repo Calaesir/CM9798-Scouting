@@ -3,31 +3,51 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "24fb4179dba7412a925fb1e74158dcc0",
-      "observed_at_utc": "2026-12-30T07:06:33.578691+00:00",
-      "heading": "Kovacevic Rejects",
-      "message": "Goran Kovacevic has rejected the move to Cosenza. He stays on a free transfer.",
+      "event_id": "b85469fd25a648728fd58557faaa4d77",
+      "observed_at_utc": "2026-12-30T07:06:44.127204+00:00",
+      "heading": "Bobby Downes Appointed",
+      "message": "The Gillingham directors have appointed Bobby Downes as the new manager.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "14f2b5b76af8464e9f0e6b3c6ea4f805",
-      "observed_at_utc": "2026-12-30T07:06:35.192407+00:00",
-      "heading": "Crossley Returns",
-      "message": "Matthew Crossley has recovered from bruised ribs. His physical condition is currently at 79%.",
+      "event_id": "c86fda3013044abaa5e1ec2829e6f584",
+      "observed_at_utc": "2026-12-30T07:06:54.402615+00:00",
+      "heading": "Sol Campbell Signs",
+      "message": "Juventus have signed current English International Sol Campbell for a club record fee of £9,750,000 from Tottenham Hotspur.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "df068f4dedf84f52953568e5544321e4",
-      "observed_at_utc": "2026-12-30T07:06:38.020823+00:00",
-      "heading": "Esdaille Injured",
-      "message": "Darren Esdaille will be out for a couple of weeks with a back strain sustained during training today.",
+      "event_id": "1a22f7ae904e477fbb866509a67bea1a",
+      "observed_at_utc": "2026-12-30T07:06:56.911032+00:00",
+      "heading": "Julen Guerrero Signs",
+      "message": "FC Barcelona have signed Spanish International Julen Guerrero for a club record fee of £11,750,000 from Athletic Club de Bilbao.",
       "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "a5ed721e0ae4412abc74e6d8f6f93d31",
+      "observed_at_utc": "2026-12-30T07:06:57.790498+00:00",
+      "heading": "Jamie Cureton Signs",
+      "message": "Wolverhampton Wanderers have signed Jamie Cureton for a club record fee of £2,500,000 from Bristol Rovers. Cureton rejected the move to Fulham.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "89eb438456974315abe5a72d40fd5c98",
+      "observed_at_utc": "2026-12-30T07:07:01.592143+00:00",
+      "heading": "Overall Performance",
+      "message": "The Doncaster Rovers directors are satisfied with your overall performance as manager. Our current financial position is good. However in the last month we made a loss of £57,327.",
+      "source": "board_confidence",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
