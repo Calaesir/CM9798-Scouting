@@ -1,0 +1,10 @@
+{
+  "event_id": "1acc16947fb74247bda9be0734baeb14",
+  "observed_at_utc": "2026-12-30T07:16:37.009196+00:00",
+  "heading": "Turnbull Returns",
+  "message": "Jonathan Turnbull has recovered from fractured ribs. His physical condition is currently at 70%.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

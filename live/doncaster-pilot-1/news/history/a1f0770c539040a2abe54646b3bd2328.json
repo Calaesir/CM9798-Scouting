@@ -1,0 +1,10 @@
+{
+  "event_id": "a1f0770c539040a2abe54646b3bd2328",
+  "observed_at_utc": "2026-12-30T07:16:39.283665+00:00",
+  "heading": "Dave Bassett Appointed",
+  "message": "The Wolverhampton Wanderers directors have appointed Dave Bassett as the new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
