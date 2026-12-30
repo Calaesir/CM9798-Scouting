@@ -1,0 +1,19 @@
+{
+  "event_id": "70d72c04cee942c3b7c4650a59ea836e",
+  "observed_at_utc": "2026-12-30T18:22:20.684446+00:00",
+  "heading": "Approach For Norfolk",
+  "message": "Sheffield United have made an offer for Lee Norfolk.\nCash Offering: £725k",
+  "source": "decision",
+  "operator_confirmed": true,
+  "game_date": "1998-03-24",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "transfer_offer": {
+    "cash_offer_display": "£725k",
+    "cash_offer_gbp": 725000,
+    "game_date": "1998-03-24",
+    "cash_offer_source": "heading-linked rendered game screen",
+    "matching_render_copies": 1,
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+}

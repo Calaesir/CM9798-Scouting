@@ -3,34 +3,33 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "687e03b20f6e4512912942618cb9ff69",
-      "observed_at_utc": "2026-12-30T10:11:00.492934+00:00",
-      "heading": "Ian Gore Signs",
-      "message": "Rotherham United have signed Ian Gore for a fee of £190,000 from Doncaster Rovers. Gore rejected the move to Brentford.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
+      "event_id": "cca4a2f530fc40cda388ad7f39414a2d",
+      "observed_at_utc": "2026-12-30T18:22:19.797723+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Sheffield United have made an offer for Lee Norfolk.",
+      "source": "calibration_confirmed",
+      "operator_confirmed": true,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "449e32592d2949219b8906636d5c12bf",
-      "observed_at_utc": "2026-12-30T10:11:11.581107+00:00",
-      "heading": "Cunningham Returns",
-      "message": "Daniel Cunningham has recovered from a gashed head. His physical condition is currently at 100%.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "d3b88a4969e94d49994fd0f99e85d943",
-      "observed_at_utc": "2026-12-30T10:11:16.670791+00:00",
-      "heading": "Overall Performance",
-      "message": "The Doncaster Rovers directors are pleased with your overall performance as manager. Keep up the good work! Our current financial position is excellent. In the last month we made a profit of £102,022.",
-      "source": "board_confidence",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
+      "event_id": "70d72c04cee942c3b7c4650a59ea836e",
+      "observed_at_utc": "2026-12-30T18:22:20.684446+00:00",
+      "heading": "Approach For Norfolk",
+      "message": "Sheffield United have made an offer for Lee Norfolk.\nCash Offering: £725k",
+      "source": "decision",
+      "operator_confirmed": true,
+      "game_date": "1998-03-24",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "transfer_offer": {
+        "cash_offer_display": "£725k",
+        "cash_offer_gbp": 725000,
+        "game_date": "1998-03-24",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
