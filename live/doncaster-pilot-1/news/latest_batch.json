@@ -3,10 +3,40 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "2f787dcc54d6429e92c158ca12ab83f8",
-      "observed_at_utc": "2026-12-30T07:22:11.290535+00:00",
-      "heading": "Boateng Agrees To Doncaster",
-      "message": "Kinamemba Boateng has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+      "event_id": "73b73d0d86ff4e2e9ea656b01c1adc1a",
+      "observed_at_utc": "2026-12-30T07:27:48.095583+00:00",
+      "heading": "Kinamemba Boateng Signs",
+      "message": "Current Ghanian International Kinamemba Boateng has signed for Doncaster Rovers on a free transfer.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "36bcc2f2655e4683beb5f8657e0e4ae7",
+      "observed_at_utc": "2026-12-30T07:27:52.102409+00:00",
+      "heading": "Canoville Agrees To Doncaster",
+      "message": "Dean Canoville has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "c9512f66d5c84edd938225092f7b37a7",
+      "observed_at_utc": "2026-12-30T07:27:54.002407+00:00",
+      "heading": "Dean Canoville Signs",
+      "message": "Dean Canoville has signed for Doncaster Rovers on a free transfer.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "50ae2c0ee9374685b5b81cf7f183fe45",
+      "observed_at_utc": "2026-12-30T07:27:55.029647+00:00",
+      "heading": "Haber ineligible",
+      "message": "Dean Canoville has signed for Doncaster Rovers on a free transfer.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,

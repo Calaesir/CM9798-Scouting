@@ -1,0 +1,10 @@
+{
+  "event_id": "73b73d0d86ff4e2e9ea656b01c1adc1a",
+  "observed_at_utc": "2026-12-30T07:27:48.095583+00:00",
+  "heading": "Kinamemba Boateng Signs",
+  "message": "Current Ghanian International Kinamemba Boateng has signed for Doncaster Rovers on a free transfer.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

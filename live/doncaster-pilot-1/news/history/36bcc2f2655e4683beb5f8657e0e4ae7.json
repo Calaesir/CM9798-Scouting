@@ -1,0 +1,10 @@
+{
+  "event_id": "36bcc2f2655e4683beb5f8657e0e4ae7",
+  "observed_at_utc": "2026-12-30T07:27:52.102409+00:00",
+  "heading": "Canoville Agrees To Doncaster",
+  "message": "Dean Canoville has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

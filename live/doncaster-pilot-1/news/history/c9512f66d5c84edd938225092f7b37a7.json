@@ -1,0 +1,10 @@
+{
+  "event_id": "c9512f66d5c84edd938225092f7b37a7",
+  "observed_at_utc": "2026-12-30T07:27:54.002407+00:00",
+  "heading": "Dean Canoville Signs",
+  "message": "Dean Canoville has signed for Doncaster Rovers on a free transfer.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
