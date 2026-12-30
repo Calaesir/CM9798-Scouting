@@ -3,17 +3,37 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "e3669f300a2e4b7ca43715e7326dc5fd",
-      "observed_at_utc": "2026-12-30T08:11:32.906980+00:00",
+      "event_id": "16ddf9c5ca5d4856a064a4cc3db816da",
+      "observed_at_utc": "2026-12-30T08:13:38.992446+00:00",
       "heading": "Approach For Gore",
-      "message": "Rotherham United have made an offer for Ian Gore.\nCash Offering: £170k",
+      "message": "Rotherham United's £170,000 offer for Ian Gore of Doncaster Rovers is under consideration. They will contact you soon for your decision.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "5b5083aa3b7e46b38a5d60afef942cf5",
+      "observed_at_utc": "2026-12-30T08:13:41.126777+00:00",
+      "heading": "Approach For Gore",
+      "message": "Brentford have made an offer for Ian Gore.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "7b90b47e8dbb405495ff3d797bdbfb0c",
+      "observed_at_utc": "2026-12-30T08:14:06.134227+00:00",
+      "heading": "Approach For Gore",
+      "message": "Brentford have made an offer for Ian Gore.\nCash Offering: £190k",
       "source": "decision",
       "operator_confirmed": true,
       "game_date": "1998-02-19",
       "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
       "transfer_offer": {
-        "cash_offer_display": "£170k",
-        "cash_offer_gbp": 170000,
+        "cash_offer_display": "£190k",
+        "cash_offer_gbp": 190000,
         "game_date": "1998-02-19",
         "cash_offer_source": "heading-linked rendered game screen",
         "matching_render_copies": 1,

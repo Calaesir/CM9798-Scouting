@@ -1,0 +1,19 @@
+{
+  "event_id": "7b90b47e8dbb405495ff3d797bdbfb0c",
+  "observed_at_utc": "2026-12-30T08:14:06.134227+00:00",
+  "heading": "Approach For Gore",
+  "message": "Brentford have made an offer for Ian Gore.\nCash Offering: £190k",
+  "source": "decision",
+  "operator_confirmed": true,
+  "game_date": "1998-02-19",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "transfer_offer": {
+    "cash_offer_display": "£190k",
+    "cash_offer_gbp": 190000,
+    "game_date": "1998-02-19",
+    "cash_offer_source": "heading-linked rendered game screen",
+    "matching_render_copies": 1,
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+}
