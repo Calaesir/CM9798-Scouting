@@ -47613,3 +47613,848 @@ doncaster-pilot-1:1997:2306:595:8,doncaster-pilot-1:1997:2306,Barnet,937,Ken Cha
 doncaster-pilot-1:1997:2306:595:9,doncaster-pilot-1:1997:2306,Barnet,1093,Sean Devine,7,6,6,1,7,4,0,16,9,0,3,1,1,1,0,0,72
 doncaster-pilot-1:1997:2306:595:10,doncaster-pilot-1:1997:2306,Barnet,1795,Billy Manuel,7,6,3,1,17,8,0,9,6,1,0,0,0,0,0,1,76
 doncaster-pilot-1:1997:2306:595:13,doncaster-pilot-1:1997:2306,Barnet,1123,John Doolan,8,4,4,0,8,3,1,2,2,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:2307:595:0,doncaster-pilot-1:1997:2307,Barnet,3785,Lee Harrison,6,12,5,0,11,7,1,5,2,0,0,0,0,0,2,0,87
+doncaster-pilot-1:1997:2307:595:1,doncaster-pilot-1:1997:2307,Barnet,2447,Sam Stockley,7,10,7,0,14,4,1,19,9,0,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:2307:595:2,doncaster-pilot-1:1997:2307,Barnet,1261,John Ford,7,20,11,1,18,12,0,18,6,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2307:595:3,doncaster-pilot-1:1997:2307,Barnet,4082,David McDonald,7,11,8,0,19,6,0,17,10,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2307:595:4,doncaster-pilot-1:1997:2307,Barnet,671,Mike Basham,7,12,8,0,17,7,2,16,6,3,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2307:595:5,doncaster-pilot-1:1997:2307,Barnet,2796,Mark Yates,8,20,11,0,29,17,1,21,14,2,1,1,1,0,0,0,73
+doncaster-pilot-1:1997:2307:595:6,doncaster-pilot-1:1997:2307,Barnet,2750,Paul Wilson,7,6,3,0,8,3,0,5,2,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2307:595:7,doncaster-pilot-1:1997:2307,Barnet,2552,Michael Tomlinson,7,11,5,0,19,8,0,17,10,0,1,1,1,0,0,1,72
+doncaster-pilot-1:1997:2307:595:8,doncaster-pilot-1:1997:2307,Barnet,937,Ken Charlery,7,6,3,2,8,5,0,13,4,1,3,0,0,0,0,0,77
+doncaster-pilot-1:1997:2307:595:9,doncaster-pilot-1:1997:2307,Barnet,1093,Sean Devine,7,4,0,1,8,3,0,17,8,0,6,4,0,2,2,0,75
+doncaster-pilot-1:1997:2307:595:10,doncaster-pilot-1:1997:2307,Barnet,1795,Billy Manuel,7,7,4,0,5,3,0,10,5,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2307:595:11,doncaster-pilot-1:1997:2307,Barnet,2292,Dean Samuels,7,1,0,0,1,1,0,2,0,0,1,0,0,0,0,0,100
+doncaster-pilot-1:1997:2307:632:0,doncaster-pilot-1:1997:2307,Crystal Palace,1888,Kevin Miller,7,3,3,0,4,2,2,7,3,1,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2307:632:1,doncaster-pilot-1:1997:2307,Crystal Palace,3922,Ryszard Staniek,7,9,6,1,15,10,0,7,5,3,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2307:632:2,doncaster-pilot-1:1997:2307,Crystal Palace,1354,Dean Gordon,6,2,1,0,12,8,0,13,9,0,1,0,0,0,0,0,80
+doncaster-pilot-1:1997:2307:632:3,doncaster-pilot-1:1997:2307,Crystal Palace,4196,Dmitri Gradilenko,7,6,3,0,14,6,1,20,11,6,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2307:632:4,doncaster-pilot-1:1997:2307,Crystal Palace,2628,Paul Warhurst,7,15,4,1,21,14,0,24,14,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2307:632:5,doncaster-pilot-1:1997:2307,Crystal Palace,2227,Andy Roberts,7,17,13,0,20,7,3,22,14,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2307:632:6,doncaster-pilot-1:1997:2307,Crystal Palace,3372,Attilio Lombardo,7,10,5,0,11,8,1,19,13,0,0,0,0,0,0,1,81
+doncaster-pilot-1:1997:2307:632:7,doncaster-pilot-1:1997:2307,Crystal Palace,4893,Sasa Curcic,7,13,9,0,15,10,0,19,11,0,1,1,1,0,0,0,77
+doncaster-pilot-1:1997:2307:632:8,doncaster-pilot-1:1997:2307,Crystal Palace,1157,Bruce Dyer,6,14,8,1,23,10,0,16,11,1,2,0,0,0,0,0,78
+doncaster-pilot-1:1997:2307:632:9,doncaster-pilot-1:1997:2307,Crystal Palace,2678,Noel Whelan,6,8,1,0,21,10,0,17,11,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2307:632:10,doncaster-pilot-1:1997:2307,Crystal Palace,1193,Neil Emblen,7,3,3,0,11,4,2,23,11,0,4,1,0,1,0,0,80
+doncaster-pilot-1:1997:2309:596:0,doncaster-pilot-1:1997:2309,Barnsley,2644,David Watson,9,8,3,0,17,10,2,7,5,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2309:596:1,doncaster-pilot-1:1997:2309,Barnsley,1161,Nicky Eaden,7,15,11,0,20,12,2,12,7,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2309:596:2,doncaster-pilot-1:1997:2309,Barnsley,4568,Peter Markstedt,6,8,5,0,19,6,1,4,1,2,0,0,0,0,2,0,80
+doncaster-pilot-1:1997:2309:596:3,doncaster-pilot-1:1997:2309,Barnsley,1935,Adrian Moses,7,26,16,1,35,19,4,13,7,1,1,0,0,0,2,0,73
+doncaster-pilot-1:1997:2309:596:4,doncaster-pilot-1:1997:2309,Barnsley,4413,Ales Krizan,6,23,11,0,32,16,3,12,2,1,0,0,0,0,2,0,70
+doncaster-pilot-1:1997:2309:596:5,doncaster-pilot-1:1997:2309,Barnsley,4442,Eric Tinkler,7,19,11,1,19,6,0,13,7,0,1,1,1,0,0,0,75
+doncaster-pilot-1:1997:2309:596:6,doncaster-pilot-1:1997:2309,Barnsley,857,Martin Bullock,7,7,3,1,10,5,0,6,6,0,1,1,0,0,2,0,85
+doncaster-pilot-1:1997:2309:596:7,doncaster-pilot-1:1997:2309,Barnsley,2185,Neil Redfearn,7,20,13,0,25,9,0,10,6,1,0,0,0,0,2,0,75
+doncaster-pilot-1:1997:2309:596:8,doncaster-pilot-1:1997:2309,Barnsley,2620,Ashley Ward,7,8,4,0,25,15,0,17,8,1,1,0,0,0,0,1,74
+doncaster-pilot-1:1997:2309:596:9,doncaster-pilot-1:1997:2309,Barnsley,3842,Jan Aage Fjortoft,6,7,4,0,16,7,0,11,5,1,2,1,0,0,1,0,78
+doncaster-pilot-1:1997:2309:596:10,doncaster-pilot-1:1997:2309,Barnsley,856,Deane Bullock,6,4,3,0,12,4,1,4,2,0,0,0,0,0,0,1,86
+doncaster-pilot-1:1997:2309:682:0,doncaster-pilot-1:1997:2309,Nottingham Forest,4601,Marco Pascolo,7,11,4,0,13,5,1,12,8,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2309:682:1,doncaster-pilot-1:1997:2309,Nottingham Forest,1642,Barry Jones,6,10,7,0,12,4,0,7,4,1,2,0,0,0,0,0,84
+doncaster-pilot-1:1997:2309:682:2,doncaster-pilot-1:1997:2309,Nottingham Forest,3849,Jon-Olav Hjelde,6,10,7,0,19,8,1,7,5,0,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2309:682:3,doncaster-pilot-1:1997:2309,Nottingham Forest,1005,Colin Cooper,7,13,10,0,27,14,2,9,6,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2309:682:4,doncaster-pilot-1:1997:2309,Nottingham Forest,2254,Alan Rogers,7,21,13,0,20,9,1,12,6,2,0,0,0,0,0,1,80
+doncaster-pilot-1:1997:2309:682:5,doncaster-pilot-1:1997:2309,Nottingham Forest,4807,Lee Jarman,7,11,7,0,28,12,1,16,10,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2309:682:6,doncaster-pilot-1:1997:2309,Nottingham Forest,2511,Geoff Thomas,7,6,4,1,16,8,0,14,8,1,4,2,1,0,0,0,78
+doncaster-pilot-1:1997:2309:682:7,doncaster-pilot-1:1997:2309,Nottingham Forest,4266,Scot Gemmill,7,17,8,1,22,10,1,14,8,1,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:2309:682:8,doncaster-pilot-1:1997:2309,Nottingham Forest,3715,Pierre Van Hooijdonk,7,16,6,0,29,21,0,7,6,0,3,1,0,0,2,0,76
+doncaster-pilot-1:1997:2309:682:9,doncaster-pilot-1:1997:2309,Nottingham Forest,3486,Andrea Silenzi,9,12,9,2,21,14,0,7,3,0,4,4,0,1,2,0,77
+doncaster-pilot-1:1997:2309:682:10,doncaster-pilot-1:1997:2309,Nottingham Forest,667,Chris Bart Williams,7,14,8,1,27,12,0,7,5,1,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:2310:599:0,doncaster-pilot-1:1997:2310,Birmingham City,1558,Daniel Hudson,8,7,6,0,10,6,4,9,4,3,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2310:599:1,doncaster-pilot-1:1997:2310,Birmingham City,2158,Darren Purse,6,8,5,0,14,3,0,9,4,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2310:599:2,doncaster-pilot-1:1997:2310,Birmingham City,1363,Martin Grainger,7,10,8,0,11,3,1,20,10,0,1,0,0,0,3,0,77
+doncaster-pilot-1:1997:2310:599:3,doncaster-pilot-1:1997:2310,Birmingham City,845,Steve Bruce,7,16,11,0,17,7,2,13,8,1,1,1,0,0,0,0,81
+doncaster-pilot-1:1997:2310:599:4,doncaster-pilot-1:1997:2310,Birmingham City,394,Wilmer Cabrera,7,6,4,0,22,11,4,18,11,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2310:599:5,doncaster-pilot-1:1997:2310,Birmingham City,2008,Martin O'Connor,7,12,6,0,22,8,1,22,14,0,0,0,0,0,6,0,70
+doncaster-pilot-1:1997:2310:599:6,doncaster-pilot-1:1997:2310,Birmingham City,2244,Steven Robinson,6,3,1,0,8,3,0,4,1,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2310:599:7,doncaster-pilot-1:1997:2310,Birmingham City,941,Simon Charlton,7,12,8,0,14,5,0,17,9,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2310:599:8,doncaster-pilot-1:1997:2310,Birmingham City,1265,Howard Forinton,6,8,4,2,20,7,0,14,6,0,3,1,0,0,2,0,78
+doncaster-pilot-1:1997:2310:599:9,doncaster-pilot-1:1997:2310,Birmingham City,4946,Peter Ndlovu,6,4,1,0,13,4,0,19,9,0,1,0,0,0,1,1,79
+doncaster-pilot-1:1997:2310:599:10,doncaster-pilot-1:1997:2310,Birmingham City,3550,Serge-Alain Maguy,8,8,6,2,9,6,0,16,8,1,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2310:599:14,doncaster-pilot-1:1997:2310,Birmingham City,1560,Bryan Hughes,6,8,4,0,7,3,0,12,7,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2310:606:0,doncaster-pilot-1:1997:2310,Bradford City,2610,Gary Walsh,7,5,5,0,5,3,1,9,4,2,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2310:606:1,doncaster-pilot-1:1997:2310,Bradford City,2710,Chris Wilder,6,15,10,0,9,4,1,18,8,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2310:606:2,doncaster-pilot-1:1997:2310,Bradford City,1451,Adi Hayes,7,4,3,0,9,7,2,18,10,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2310:606:3,doncaster-pilot-1:1997:2310,Bradford City,2004,Andrew O'Brien,8,10,6,0,20,11,1,22,14,3,0,0,0,0,2,0,71
+doncaster-pilot-1:1997:2310:606:4,doncaster-pilot-1:1997:2310,Bradford City,360,Ian McLean,7,13,7,0,12,5,0,21,12,3,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2310:606:5,doncaster-pilot-1:1997:2310,Bradford City,2170,Craig Ramage,7,19,12,2,24,10,0,30,13,0,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2310:606:6,doncaster-pilot-1:1997:2310,Bradford City,2087,Nigel Pepper,6,6,4,0,9,2,0,11,4,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2310:606:7,doncaster-pilot-1:1997:2310,Bradford City,1959,Shaun Murray,7,13,11,0,19,11,0,23,9,1,1,1,0,0,0,0,69
+doncaster-pilot-1:1997:2310:606:8,doncaster-pilot-1:1997:2310,Bradford City,751,Robert Blake,6,6,5,1,17,6,0,15,6,0,2,0,0,0,2,0,80
+doncaster-pilot-1:1997:2310:606:9,doncaster-pilot-1:1997:2310,Bradford City,260,Edondo Edinho,7,7,4,2,20,7,0,16,10,1,1,1,0,0,2,0,74
+doncaster-pilot-1:1997:2310:606:10,doncaster-pilot-1:1997:2310,Bradford City,2407,Nicky Southall,7,4,3,0,6,3,0,3,2,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2311:626:0,doncaster-pilot-1:1997:2311,Colchester United,355,Garrett Caldwell,8,9,3,0,14,3,6,10,6,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2311:626:1,doncaster-pilot-1:1997:2311,Colchester United,924,Peter Cawley,6,11,9,0,14,5,1,11,7,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2311:626:2,doncaster-pilot-1:1997:2311,Colchester United,2423,Scott Stamps,6,10,5,0,13,5,2,10,6,1,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:2311:626:3,doncaster-pilot-1:1997:2311,Colchester United,1483,Dave Higgins,7,18,14,0,20,10,4,12,4,2,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2311:626:4,doncaster-pilot-1:1997:2311,Colchester United,4144,David Greene,6,15,9,0,22,7,5,11,7,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2311:626:5,doncaster-pilot-1:1997:2311,Colchester United,1259,Steve Forbes,6,9,5,1,14,6,1,17,4,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2311:626:6,doncaster-pilot-1:1997:2311,Colchester United,2717,Richard Wilkins,6,4,2,0,15,6,1,14,9,2,3,1,0,0,0,0,76
+doncaster-pilot-1:1997:2311:626:7,doncaster-pilot-1:1997:2311,Colchester United,2370,Aaron Skelton,6,10,5,0,21,6,3,13,7,0,1,1,0,0,2,0,75
+doncaster-pilot-1:1997:2311:626:8,doncaster-pilot-1:1997:2311,Colchester United,1755,Anthony Lock,6,9,5,1,11,3,1,8,6,0,3,1,0,1,2,0,73
+doncaster-pilot-1:1997:2311:626:9,doncaster-pilot-1:1997:2311,Colchester United,2288,Mark Sale,6,9,4,1,12,7,0,11,6,1,4,1,1,0,0,0,75
+doncaster-pilot-1:1997:2311:626:10,doncaster-pilot-1:1997:2311,Colchester United,1444,Ian Hathaway,6,8,4,0,13,5,0,15,6,2,2,1,0,0,2,0,77
+doncaster-pilot-1:1997:2311:626:13,doncaster-pilot-1:1997:2311,Colchester United,730,Simon Betts,6,1,1,0,2,2,0,5,3,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:2311:626:14,doncaster-pilot-1:1997:2311,Colchester United,850,Paul Buckle,6,7,5,0,1,1,0,3,3,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:2311:626:15,doncaster-pilot-1:1997:2311,Colchester United,4361,Paul Telfer,7,5,3,1,2,2,0,2,2,0,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:2311:620:0,doncaster-pilot-1:1997:2311,Chelsea,3666,Ed De Goey,7,5,3,0,11,4,3,7,3,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2311:620:1,doncaster-pilot-1:1997:2311,Chelsea,2899,Bernard Lambourde,7,10,6,1,24,11,1,18,10,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2311:620:2,doncaster-pilot-1:1997:2311,Chelsea,1721,Graeme Le Saux,7,10,7,0,12,8,0,11,3,2,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2311:620:3,doncaster-pilot-1:1997:2311,Chelsea,1137,Michael Duberry,9,8,3,1,14,7,1,22,14,3,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2311:620:4,doncaster-pilot-1:1997:2311,Chelsea,2905,Franck Leboeuf,8,11,9,0,22,8,3,20,14,1,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:2311:620:5,doncaster-pilot-1:1997:2311,Chelsea,1708,Frank Lampard,7,19,12,0,24,11,0,19,11,0,2,0,0,0,0,0,75
+doncaster-pilot-1:1997:2311:620:6,doncaster-pilot-1:1997:2311,Chelsea,1927,Jody Morris,9,8,6,1,17,12,0,9,4,0,2,1,1,1,0,0,83
+doncaster-pilot-1:1997:2311:620:7,doncaster-pilot-1:1997:2311,Chelsea,3316,Roberto Di Matteo,10,17,14,3,24,12,0,23,17,1,3,2,1,1,2,0,77
+doncaster-pilot-1:1997:2311:620:8,doncaster-pilot-1:1997:2311,Chelsea,3843,Tore Andre Flo,8,7,4,1,24,11,0,12,3,2,5,3,1,1,0,0,83
+doncaster-pilot-1:1997:2311:620:9,doncaster-pilot-1:1997:2311,Chelsea,3530,Gianfranco Zola,10,8,6,3,15,6,1,14,8,1,7,5,2,1,2,0,76
+doncaster-pilot-1:1997:2311:620:10,doncaster-pilot-1:1997:2311,Chelsea,3744,Celestine Babayaro,8,4,3,0,6,3,0,2,1,0,1,1,0,1,0,1,91
+doncaster-pilot-1:1997:2312:629:0,doncaster-pilot-1:1997:2312,Coventry City,2018,Steve Ogrizovic,7,5,2,0,13,5,3,11,5,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2312:629:1,doncaster-pilot-1:1997:2312,Coventry City,4572,Roland Nilsson,7,7,5,0,18,9,4,10,5,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2312:629:2,doncaster-pilot-1:1997:2312,Coventry City,1406,Marcus Hall,7,13,7,0,16,9,0,12,10,0,1,1,0,0,0,0,73
+doncaster-pilot-1:1997:2312:629:3,doncaster-pilot-1:1997:2312,Coventry City,4021,Gary Breen,7,15,10,0,23,11,2,12,6,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2312:629:4,doncaster-pilot-1:1997:2312,Coventry City,868,David Burrows,6,9,8,0,17,3,1,12,6,2,0,0,0,0,0,1,91
+doncaster-pilot-1:1997:2312:629:5,doncaster-pilot-1:1997:2312,Coventry City,3868,Trond Egil Soltvedt,8,14,10,0,11,7,0,11,10,1,1,0,0,0,2,0,86
+doncaster-pilot-1:1997:2312:629:6,doncaster-pilot-1:1997:2312,Coventry City,4018,Willie Boland,7,15,9,2,18,11,0,8,6,1,0,0,0,0,0,1,74
+doncaster-pilot-1:1997:2312:629:7,doncaster-pilot-1:1997:2312,Coventry City,4307,Gary McAllister,8,20,14,1,20,10,1,16,9,3,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2312:629:8,doncaster-pilot-1:1997:2312,Coventry City,4174,Viorel Moldovan,9,13,9,2,23,13,0,6,5,1,4,3,1,1,8,0,76
+doncaster-pilot-1:1997:2312:629:9,doncaster-pilot-1:1997:2312,Coventry City,1557,Darren Huckerby,8,11,6,1,27,14,0,9,6,0,4,2,1,1,3,1,73
+doncaster-pilot-1:1997:2312:629:10,doncaster-pilot-1:1997:2312,Coventry City,490,Martin Johansen,7,10,5,2,13,6,0,3,3,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2312:629:13,doncaster-pilot-1:1997:2312,Coventry City,2335,Richard Shaw,7,8,5,0,9,5,0,6,5,1,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2312:629:14,doncaster-pilot-1:1997:2312,Coventry City,2737,Paul Williams,6,4,1,0,4,1,0,5,2,0,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2312:690:0,doncaster-pilot-1:1997:2312,Preston North End,2815,Tepi Moilanen,8,8,3,0,14,2,4,5,2,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2312:690:1,doncaster-pilot-1:1997:2312,Preston North End,2410,Paul Sparrow,7,19,14,0,27,15,3,14,8,1,1,0,0,0,2,0,74
+doncaster-pilot-1:1997:2312:690:2,doncaster-pilot-1:1997:2312,Preston North End,2419,Jamie Squires,6,16,11,0,29,9,4,12,8,1,0,0,0,0,2,0,70
+doncaster-pilot-1:1997:2312:690:3,doncaster-pilot-1:1997:2312,Preston North End,916,Lee Cartwright,7,20,13,0,23,11,1,11,7,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2312:690:4,doncaster-pilot-1:1997:2312,Preston North End,3811,Colin Murdock,7,21,11,0,27,9,1,20,15,1,0,0,0,0,2,0,76
+doncaster-pilot-1:1997:2312:690:5,doncaster-pilot-1:1997:2312,Preston North End,590,Michael Appleton,7,8,5,0,27,17,1,10,3,1,0,0,0,0,0,1,83
+doncaster-pilot-1:1997:2312:690:6,doncaster-pilot-1:1997:2312,Preston North End,1949,Denny Mundee,6,5,2,0,17,5,0,4,0,1,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:2312:690:7,doncaster-pilot-1:1997:2312,Preston North End,320,Stanimir Stoilov,6,10,5,0,27,10,1,9,6,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2312:690:8,doncaster-pilot-1:1997:2312,Preston North End,1783,Jonathan Macken,7,12,6,3,19,4,0,13,5,2,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:2312:690:9,doncaster-pilot-1:1997:2312,Preston North End,3777,Darren Fitzgerald,7,13,8,2,32,17,1,14,7,0,2,1,0,1,2,0,73
+doncaster-pilot-1:1997:2312:690:10,doncaster-pilot-1:1997:2312,Preston North End,1064,Julian Darby,6,5,1,0,12,3,0,6,2,0,3,1,1,0,0,0,85
+doncaster-pilot-1:1997:2312:690:13,doncaster-pilot-1:1997:2312,Preston North End,1604,Michael Jackson,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2312:690:14,doncaster-pilot-1:1997:2312,Preston North End,4776,Simon Davey,7,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2313:635:0,doncaster-pilot-1:1997:2313,Derby County,2803,Mart Poom,7,12,4,0,17,5,4,11,5,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2313:635:1,doncaster-pilot-1:1997:2313,Derby County,1698,Richard Knight,7,4,3,0,22,9,1,15,9,2,1,0,0,0,0,0,85
+doncaster-pilot-1:1997:2313:635:2,doncaster-pilot-1:1997:2313,Derby County,2593,Adrian Viveash,7,10,7,0,16,6,1,12,6,0,1,0,0,0,0,1,80
+doncaster-pilot-1:1997:2313:635:3,doncaster-pilot-1:1997:2313,Derby County,495,Jacob Laursen,8,23,11,0,23,8,3,28,10,5,1,1,0,0,0,0,76
+doncaster-pilot-1:1997:2313:635:4,doncaster-pilot-1:1997:2313,Derby County,444,Igor Stimac,8,14,6,0,25,12,1,17,10,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2313:635:5,doncaster-pilot-1:1997:2313,Derby County,3322,Stefano Eranio,9,21,14,1,32,17,1,21,15,0,2,2,2,0,2,0,70
+doncaster-pilot-1:1997:2313:635:6,doncaster-pilot-1:1997:2313,Derby County,2452,Steve Stone,8,6,5,1,9,5,0,4,2,0,1,1,1,0,0,0,85
+doncaster-pilot-1:1997:2313:635:7,doncaster-pilot-1:1997:2313,Derby County,2134,Darryl Powell,7,14,8,0,23,11,1,19,10,2,1,0,0,1,0,0,80
+doncaster-pilot-1:1997:2313:635:8,doncaster-pilot-1:1997:2313,Derby County,414,Paulo Wanchope,9,8,5,0,24,9,0,8,7,0,6,5,2,2,0,0,78
+doncaster-pilot-1:1997:2313:635:9,doncaster-pilot-1:1997:2313,Derby County,3243,Francesco Baiano,8,10,3,3,5,1,0,3,1,0,2,2,0,2,2,0,83
+doncaster-pilot-1:1997:2313:635:10,doncaster-pilot-1:1997:2313,Derby County,4269,Stephen Glass,7,4,1,1,7,3,0,9,6,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2313:675:0,doncaster-pilot-1:1997:2313,Middlesbrough,2228,Ben Roberts,8,3,2,0,7,1,3,1,0,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2313:675:1,doncaster-pilot-1:1997:2313,Middlesbrough,4051,Curtis Fleming,6,5,3,0,11,3,1,7,5,0,0,0,0,0,0,1,83
+doncaster-pilot-1:1997:2313:675:2,doncaster-pilot-1:1997:2313,Middlesbrough,440,Dario Simic,7,7,4,0,12,7,2,34,17,2,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2313:675:3,doncaster-pilot-1:1997:2313,Middlesbrough,3331,Gianluca Festa,8,11,8,0,21,9,6,21,10,2,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:2313:675:4,doncaster-pilot-1:1997:2313,Middlesbrough,2590,Steve Vickers,6,9,7,0,20,7,5,14,4,0,0,0,0,0,0,1,81
+doncaster-pilot-1:1997:2313:675:5,doncaster-pilot-1:1997:2313,Middlesbrough,1963,Robbie Mustoe,6,18,8,0,24,13,0,15,7,0,1,0,0,0,0,0,77
+doncaster-pilot-1:1997:2313:675:6,doncaster-pilot-1:1997:2313,Middlesbrough,372,Fabian Estay,7,11,7,2,16,7,1,9,6,0,1,1,0,0,0,0,76
+doncaster-pilot-1:1997:2313:675:7,doncaster-pilot-1:1997:2313,Middlesbrough,1877,Paul Merson,6,17,10,0,25,8,1,20,14,0,1,0,0,0,0,0,71
+doncaster-pilot-1:1997:2313:675:8,doncaster-pilot-1:1997:2313,Middlesbrough,4153,Ronnie O'Brien,7,13,8,0,21,11,0,14,6,2,5,3,1,0,0,0,76
+doncaster-pilot-1:1997:2313:675:9,doncaster-pilot-1:1997:2313,Middlesbrough,3266,Marco Branca,8,13,10,3,24,18,0,26,16,1,2,2,1,1,0,0,78
+doncaster-pilot-1:1997:2313:675:10,doncaster-pilot-1:1997:2313,Middlesbrough,4089,Alan Moore,6,4,2,1,10,3,0,7,4,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2313:675:14,doncaster-pilot-1:1997:2313,Middlesbrough,2422,Phil Stamp,5,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2314:640:0,doncaster-pilot-1:1997:2314,Everton,3859,Thomas Myhre,6,7,4,0,15,7,3,7,6,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2314:640:1,doncaster-pilot-1:1997:2314,Everton,2624,Mitch Ward,7,12,6,0,36,23,2,5,3,0,0,0,0,0,2,0,75
+doncaster-pilot-1:1997:2314:640:2,doncaster-pilot-1:1997:2314,Everton,631,Michael Ball,5,4,1,0,6,2,0,1,1,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:2314:640:3,doncaster-pilot-1:1997:2314,Everton,2354,Craig Short,6,18,13,0,31,12,1,14,8,1,0,0,0,0,2,1,79
+doncaster-pilot-1:1997:2314:640:4,doncaster-pilot-1:1997:2314,Everton,419,Slaven Bilic,7,20,12,0,29,13,0,13,8,2,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2314:640:5,doncaster-pilot-1:1997:2314,Everton,2742,Danny Williamson,6,11,6,0,23,8,0,7,3,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2314:640:6,doncaster-pilot-1:1997:2314,Everton,4839,John Oster,6,12,8,2,15,6,1,3,3,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2314:640:7,doncaster-pilot-1:1997:2314,Everton,4286,Don Hutchison,10,10,6,0,28,12,1,11,7,4,2,1,1,0,0,0,79
+doncaster-pilot-1:1997:2314:640:8,doncaster-pilot-1:1997:2314,Everton,883,Danny Cadamarteri,6,6,4,1,9,3,0,4,1,0,0,0,0,0,0,1,90
+doncaster-pilot-1:1997:2314:640:9,doncaster-pilot-1:1997:2314,Everton,2915,Michaël Madar,7,4,1,0,19,11,0,7,4,2,3,2,0,0,0,0,81
+doncaster-pilot-1:1997:2314:640:10,doncaster-pilot-1:1997:2314,Everton,2048,Joe Parkinson,8,20,10,2,23,12,0,11,6,2,0,0,0,0,2,0,84
+doncaster-pilot-1:1997:2314:640:11,doncaster-pilot-1:1997:2314,Everton,794,Michael Branch,7,8,3,0,22,12,0,9,5,1,3,3,0,1,0,0,80
+doncaster-pilot-1:1997:2314:640:13,doncaster-pilot-1:1997:2314,Everton,2540,Carl Tiler,6,11,7,1,10,4,0,6,5,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2314:640:15,doncaster-pilot-1:1997:2314,Everton,1838,Gavin McCann,6,4,4,0,8,2,0,4,2,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2314:718:0,doncaster-pilot-1:1997:2314,Tottenham Hotspur,2598,Ian Walker,8,5,5,0,8,5,2,5,2,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2314:718:1,doncaster-pilot-1:1997:2314,Tottenham Hotspur,1158,Kieron Dyer,7,18,12,0,18,7,2,10,4,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2314:718:2,doncaster-pilot-1:1997:2314,Tottenham Hotspur,4610,Ramon Vega,7,22,15,0,15,10,0,9,5,0,0,0,0,0,1,0,81
+doncaster-pilot-1:1997:2314:718:3,doncaster-pilot-1:1997:2314,Tottenham Hotspur,1779,Gary Mabbutt,8,12,6,0,26,15,4,10,6,1,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:2314:718:4,doncaster-pilot-1:1997:2314,Tottenham Hotspur,894,Sol Campbell,8,19,12,0,29,21,4,7,3,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2314:718:5,doncaster-pilot-1:1997:2314,Tottenham Hotspur,1185,Andrew Elliott,7,13,9,0,30,13,1,8,1,0,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:2314:718:6,doncaster-pilot-1:1997:2314,Tottenham Hotspur,1282,Ruel Fox,8,12,10,1,15,10,0,3,3,0,1,1,1,0,2,0,87
+doncaster-pilot-1:1997:2314:718:7,doncaster-pilot-1:1997:2314,Tottenham Hotspur,2881,David Ginola,7,21,12,0,26,15,0,7,5,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2314:718:8,doncaster-pilot-1:1997:2314,Tottenham Hotspur,596,Chris Armstrong,7,19,9,0,25,12,0,13,6,0,3,2,1,1,0,0,82
+doncaster-pilot-1:1997:2314:718:9,doncaster-pilot-1:1997:2314,Tottenham Hotspur,1230,Les Ferdinand,7,9,4,0,20,13,1,15,8,1,2,0,0,0,0,1,78
+doncaster-pilot-1:1997:2314:718:10,doncaster-pilot-1:1997:2314,Tottenham Hotspur,3257,Nicola Berti,7,14,11,2,20,8,0,8,3,0,2,1,0,0,0,0,81
+doncaster-pilot-1:1997:2315:661:0,doncaster-pilot-1:1997:2315,Leeds United,1816,Nigel Martyn,6,4,3,0,5,3,1,5,4,2,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:2315:661:1,doncaster-pilot-1:1997:2315,Leeds United,4066,Gary Kelly,8,9,9,0,10,3,1,11,7,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2315:661:2,doncaster-pilot-1:1997:2315,Leeds United,3846,Alf Inge Haaland,7,11,9,0,10,6,0,10,6,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2315:661:3,doncaster-pilot-1:1997:2315,Leeds United,3847,Gunnar Halle,7,9,4,1,14,7,0,18,11,0,1,1,1,0,0,0,82
+doncaster-pilot-1:1997:2315:661:4,doncaster-pilot-1:1997:2315,Leeds United,2674,David Wetherall,8,12,9,0,17,10,2,14,12,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2315:661:5,doncaster-pilot-1:1997:2315,Leeds United,4057,Ian Harte,8,15,5,1,19,9,0,18,12,0,2,1,1,0,2,0,67
+doncaster-pilot-1:1997:2315:661:6,doncaster-pilot-1:1997:2315,Leeds United,1613,Daniel Jaques,7,8,6,1,18,7,0,7,3,1,0,0,0,0,0,1,75
+doncaster-pilot-1:1997:2315:661:7,doncaster-pilot-1:1997:2315,Leeds United,4285,David Hopkin,7,12,10,0,23,8,0,30,15,0,1,1,0,0,0,0,74
+doncaster-pilot-1:1997:2315:661:8,doncaster-pilot-1:1997:2315,Leeds United,4297,Derek Lilley,6,6,4,0,13,4,0,9,5,0,1,0,0,0,2,0,79
+doncaster-pilot-1:1997:2315:661:9,doncaster-pilot-1:1997:2315,Leeds United,4101,Keith O'Neill,8,10,7,1,16,9,0,20,14,3,2,1,1,0,0,0,78
+doncaster-pilot-1:1997:2315:661:10,doncaster-pilot-1:1997:2315,Leeds United,778,Lee Bowyer,7,4,3,0,7,2,0,13,9,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2315:610:0,doncaster-pilot-1:1997:2315,Bristol Rovers,1920,Ryan Morgan,5,4,3,0,12,2,2,19,9,1,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2315:610:1,doncaster-pilot-1:1997:2315,Bristol Rovers,4847,Jason Perry,6,16,11,0,11,4,0,18,9,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2315:610:2,doncaster-pilot-1:1997:2315,Bristol Rovers,1813,Lee Martin,7,10,6,0,16,11,1,18,7,1,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2315:610:3,doncaster-pilot-1:1997:2315,Bristol Rovers,2541,Andy Tillson,7,14,8,0,25,9,2,28,14,3,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2315:610:4,doncaster-pilot-1:1997:2315,Bristol Rovers,2425,Roger Stanislaus,7,11,9,0,22,9,0,27,15,3,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2315:610:5,doncaster-pilot-1:1997:2315,Bristol Rovers,2373,Justin Skinner,6,11,8,0,14,7,0,19,7,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2315:610:6,doncaster-pilot-1:1997:2315,Bristol Rovers,4852,Tom Ramasut,6,3,2,0,8,3,0,3,1,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2315:610:7,doncaster-pilot-1:1997:2315,Bristol Rovers,1524,Ian Holloway,6,12,8,0,17,10,1,20,7,0,0,0,0,0,0,1,73
+doncaster-pilot-1:1997:2315:610:8,doncaster-pilot-1:1997:2315,Bristol Rovers,2086,Gary Penrice,6,7,3,2,12,1,0,10,4,1,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:2315:610:9,doncaster-pilot-1:1997:2315,Bristol Rovers,1049,Jamie Cureton,6,3,2,0,7,3,0,11,4,0,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:2315:610:10,doncaster-pilot-1:1997:2315,Bristol Rovers,4822,Joshua Low,5,2,0,0,9,2,0,5,3,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2315:610:11,doncaster-pilot-1:1997:2315,Bristol Rovers,1889,Paul Miller,6,4,2,1,3,2,0,4,1,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2315:610:13,doncaster-pilot-1:1997:2315,Bristol Rovers,683,Peter Beadle,7,9,4,0,7,5,1,13,3,0,0,0,0,0,0,1,81
+doncaster-pilot-1:1997:2316:670:0,doncaster-pilot-1:1997:2316,Manchester United,509,Peter Schmeichel,7,9,6,0,10,5,2,6,5,2,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2316:670:1,doncaster-pilot-1:1997:2316,Manchester United,1979,Gary Neville,7,19,13,1,10,7,1,6,3,0,1,0,0,0,0,0,83
+doncaster-pilot-1:1997:2316:670:2,doncaster-pilot-1:1997:2316,Manchester United,1980,Phil Neville,7,12,10,0,10,8,0,6,5,0,0,0,0,0,2,0,86
+doncaster-pilot-1:1997:2316:670:3,doncaster-pilot-1:1997:2316,Manchester United,3854,Ronny Johnsen,7,11,6,0,17,12,1,9,5,0,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2316:670:4,doncaster-pilot-1:1997:2316,Manchester United,2037,Gary Pallister,7,12,10,0,25,9,3,8,4,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2316:670:5,doncaster-pilot-1:1997:2316,Manchester United,4063,Roy Keane,8,21,11,1,22,13,1,16,8,2,1,0,0,0,4,0,73
+doncaster-pilot-1:1997:2316:670:6,doncaster-pilot-1:1997:2316,Manchester United,697,David Beckham,8,8,5,3,10,7,0,11,9,1,1,1,0,0,0,0,81
+doncaster-pilot-1:1997:2316:670:7,doncaster-pilot-1:1997:2316,Manchester United,878,Nicky Butt,9,22,15,2,36,19,0,15,8,0,2,2,1,1,2,0,73
+doncaster-pilot-1:1997:2316:670:8,doncaster-pilot-1:1997:2316,Manchester United,2345,Teddy Sheringham,8,16,13,5,17,8,0,14,9,3,3,1,0,1,0,1,75
+doncaster-pilot-1:1997:2316:670:9,doncaster-pilot-1:1997:2316,Manchester United,2305,Paul Scholes,7,18,14,3,29,13,0,9,1,2,3,1,0,0,0,0,72
+doncaster-pilot-1:1997:2316:670:10,doncaster-pilot-1:1997:2316,Manchester United,4790,Ryan Giggs,8,12,7,1,16,8,1,5,3,0,2,2,1,0,0,0,78
+doncaster-pilot-1:1997:2316:699:0,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2144,Kevin Pressman,9,10,7,0,18,8,4,9,5,0,0,0,0,0,2,0,80
+doncaster-pilot-1:1997:2316:699:1,doncaster-pilot-1:1997:2316,Sheffield Wednesday,4337,Steve Nicol,6,11,5,0,23,12,1,9,6,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2316:699:2,doncaster-pilot-1:1997:2316,Sheffield Wednesday,3812,Ian Nolan,6,16,11,0,25,12,0,14,7,2,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2316:699:3,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2201,Dean Richards,8,7,6,0,20,10,5,10,6,2,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2316:699:4,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2273,Richard Rufus,7,21,13,0,32,10,5,22,11,5,1,0,0,0,0,0,74
+doncaster-pilot-1:1997:2316:699:5,doncaster-pilot-1:1997:2316,Sheffield Wednesday,1580,Graham Hyde,6,16,8,1,25,11,0,7,4,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2316:699:6,doncaster-pilot-1:1997:2316,Sheffield Wednesday,3311,Paolo Di Canio,6,7,4,1,18,9,0,6,2,1,1,0,0,0,0,0,88
+doncaster-pilot-1:1997:2316:699:7,doncaster-pilot-1:1997:2316,Sheffield Wednesday,1495,Andy Hinchcliffe,6,12,7,0,18,6,2,7,2,1,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:2316:699:8,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2965,Gia Kveladze,5,3,3,0,10,1,0,3,1,0,3,0,0,0,3,0,90
+doncaster-pilot-1:1997:2316:699:9,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2980,Oliver Bierhoff,6,8,5,0,15,7,0,6,3,1,1,1,0,0,2,0,86
+doncaster-pilot-1:1997:2316:699:10,doncaster-pilot-1:1997:2316,Sheffield Wednesday,4845,Mark Pembridge,6,4,4,0,28,10,2,9,4,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2316:699:11,doncaster-pilot-1:1997:2316,Sheffield Wednesday,1567,Ritchie Humphreys,6,9,6,0,17,7,1,6,6,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2316:699:13,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2597,Des Walker,6,8,6,0,11,5,2,8,3,1,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2316:699:15,doncaster-pilot-1:1997:2316,Sheffield Wednesday,2697,Guy Whittingham,6,6,1,0,17,7,2,4,2,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2317:685:0,doncaster-pilot-1:1997:2317,Oxford United,2653,Simon Weatherstone,8,2,1,0,12,6,4,10,5,1,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2317:685:1,doncaster-pilot-1:1997:2317,Oxford United,2237,Les Robinson,6,10,7,0,18,8,0,8,5,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2317:685:2,doncaster-pilot-1:1997:2317,Oxford United,3728,Brian Wilsterman,6,15,8,0,24,10,2,10,5,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2317:685:3,doncaster-pilot-1:1997:2317,Oxford United,1263,Mike Ford,6,26,16,0,28,13,3,10,7,0,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:2317:685:4,doncaster-pilot-1:1997:2317,Oxford United,2679,Phil Whelan,7,15,11,0,41,14,4,19,9,6,0,0,0,0,0,1,68
+doncaster-pilot-1:1997:2317:685:5,doncaster-pilot-1:1997:2317,Oxford United,2135,Paul Powell,5,6,4,0,14,3,2,5,1,1,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2317:685:6,doncaster-pilot-1:1997:2317,Oxford United,1954,Matthew Murphy,6,8,7,1,18,7,1,17,8,1,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:2317:685:7,doncaster-pilot-1:1997:2317,Oxford United,1802,Simon Marsh,6,18,10,1,33,11,3,17,5,2,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:2317:685:8,doncaster-pilot-1:1997:2317,Oxford United,560,Martin Aldridge,6,8,6,0,13,4,2,10,7,0,0,0,0,0,0,1,86
+doncaster-pilot-1:1997:2317:685:9,doncaster-pilot-1:1997:2317,Oxford United,1288,Kevin Francis,6,7,3,1,18,6,0,6,2,1,2,2,0,0,2,0,76
+doncaster-pilot-1:1997:2317:685:10,doncaster-pilot-1:1997:2317,Oxford United,1371,Martin Gray,6,6,3,1,13,2,0,6,3,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2317:685:11,doncaster-pilot-1:1997:2317,Oxford United,633,Nicky Banger,6,10,7,0,15,6,1,6,3,0,2,0,0,0,0,0,83
+doncaster-pilot-1:1997:2317:685:13,doncaster-pilot-1:1997:2317,Oxford United,2382,David Smith,8,10,8,2,13,9,0,8,4,3,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2317:592:0,doncaster-pilot-1:1997:2317,Arsenal,2321,David Seaman,7,3,2,0,9,6,2,1,1,1,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2317:592:1,doncaster-pilot-1:1997:2317,Arsenal,1109,Lee Dixon,8,8,7,0,13,7,0,12,10,1,1,1,0,1,0,0,81
+doncaster-pilot-1:1997:2317:592:2,doncaster-pilot-1:1997:2317,Arsenal,2580,Matthew Upson,7,14,13,1,14,7,0,7,4,1,1,0,0,0,2,0,85
+doncaster-pilot-1:1997:2317:592:3,doncaster-pilot-1:1997:2317,Arsenal,549,Tony Adams,9,17,14,0,21,11,4,8,6,2,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2317:592:4,doncaster-pilot-1:1997:2317,Arsenal,2885,Gilles Grimandi,7,13,9,1,22,10,2,13,7,0,0,0,0,0,0,1,73
+doncaster-pilot-1:1997:2317:592:5,doncaster-pilot-1:1997:2317,Arsenal,2113,David Platt,8,18,16,1,24,15,0,13,5,2,2,1,0,0,3,0,75
+doncaster-pilot-1:1997:2317:592:6,doncaster-pilot-1:1997:2317,Arsenal,2051,Ray Parlour,6,4,3,0,17,3,0,7,2,0,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:2317:592:7,doncaster-pilot-1:1997:2317,Arsenal,3651,Dennis Bergkamp,8,21,15,2,22,10,0,12,8,0,3,2,1,0,0,0,75
+doncaster-pilot-1:1997:2317:592:8,doncaster-pilot-1:1997:2317,Arsenal,3690,Marc Overmars,8,9,8,3,10,6,0,9,4,1,6,2,1,0,2,0,87
+doncaster-pilot-1:1997:2317:592:9,doncaster-pilot-1:1997:2317,Arsenal,2788,Ian Wright,8,17,13,3,21,10,0,12,10,1,4,2,0,1,2,0,76
+doncaster-pilot-1:1997:2317:592:10,doncaster-pilot-1:1997:2317,Arsenal,2929,Emmanuel Petit,8,11,8,1,12,6,0,10,4,1,3,0,0,0,0,0,81
+doncaster-pilot-1:1997:2317:592:13,doncaster-pilot-1:1997:2317,Arsenal,2703,Matthew Wicks,7,8,4,0,9,5,3,3,3,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2317:592:14,doncaster-pilot-1:1997:2317,Arsenal,2949,Patrick Vieira,6,2,1,0,4,0,1,3,2,0,1,0,0,0,0,0,100
+doncaster-pilot-1:1997:2318:691:0,doncaster-pilot-1:1997:2318,Queens Park Rangers,4859,Tony Roberts,7,2,2,0,3,3,1,6,5,1,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2318:691:1,doncaster-pilot-1:1997:2318,Queens Park Rangers,638,David Bardsley,7,8,6,0,10,5,0,2,1,0,0,0,0,0,2,0,93
+doncaster-pilot-1:1997:2318:691:2,doncaster-pilot-1:1997:2318,Queens Park Rangers,3822,Keith Rowland,7,13,5,0,5,2,0,11,7,0,1,1,0,0,4,0,87
+doncaster-pilot-1:1997:2318:691:3,doncaster-pilot-1:1997:2318,Queens Park Rangers,2701,Neil Whitworth,8,17,14,0,12,8,3,11,7,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2318:691:4,doncaster-pilot-1:1997:2318,Queens Park Rangers,3809,Steve Morrow,8,10,7,0,17,7,0,8,6,2,0,0,0,0,2,0,83
+doncaster-pilot-1:1997:2318:691:5,doncaster-pilot-1:1997:2318,Queens Park Rangers,1957,Paul Murray,7,16,15,0,20,11,0,11,7,0,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2318:691:6,doncaster-pilot-1:1997:2318,Queens Park Rangers,326,Antoni Zdravkov,8,11,6,3,12,5,0,9,3,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2318:691:7,doncaster-pilot-1:1997:2318,Queens Park Rangers,2065,Gavin Peacock,9,17,14,2,28,14,3,21,11,1,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2318:691:8,doncaster-pilot-1:1997:2318,Queens Park Rangers,2346,Mike Sheron,6,7,6,0,21,10,0,7,3,0,3,1,0,0,2,0,81
+doncaster-pilot-1:1997:2318:691:9,doncaster-pilot-1:1997:2318,Queens Park Rangers,4355,John Spencer,7,18,13,0,26,10,0,11,5,0,2,0,0,0,2,0,71
+doncaster-pilot-1:1997:2318:691:10,doncaster-pilot-1:1997:2318,Queens Park Rangers,1922,Steve Morgan,7,8,7,1,9,5,0,13,10,1,1,0,0,0,0,0,77
+doncaster-pilot-1:1997:2318:691:11,doncaster-pilot-1:1997:2318,Queens Park Rangers,1305,Kevin Gallen,7,11,5,0,14,9,0,6,4,0,0,0,0,0,2,0,88
+doncaster-pilot-1:1997:2318:691:13,doncaster-pilot-1:1997:2318,Queens Park Rangers,2797,Steven Yates,6,1,1,0,6,1,1,6,5,0,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:2318:691:15,doncaster-pilot-1:1997:2318,Queens Park Rangers,95,George Kulscar,7,8,5,2,2,1,0,3,2,0,1,0,0,0,4,0,95
+doncaster-pilot-1:1997:2318:715:0,doncaster-pilot-1:1997:2318,Swindon Town,1884,Stephen Mildenhall,7,11,8,0,27,8,8,12,5,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2318:715:1,doncaster-pilot-1:1997:2318,Swindon Town,2859,Philippe Cuervo,7,10,8,0,17,7,3,6,2,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2318:715:2,doncaster-pilot-1:1997:2318,Swindon Town,1136,Jason Drysdale,6,12,8,0,23,8,0,12,4,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2318:715:3,doncaster-pilot-1:1997:2318,Swindon Town,1045,Ian Culverhouse,7,15,10,0,26,11,4,15,8,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2318:715:4,doncaster-pilot-1:1997:2318,Swindon Town,3884,Juan Villamayor,7,26,14,0,31,11,0,16,9,4,0,0,0,0,0,1,74
+doncaster-pilot-1:1997:2318:715:5,doncaster-pilot-1:1997:2318,Swindon Town,1974,George Ndah,6,12,5,0,24,6,0,9,4,0,1,0,0,0,0,1,80
+doncaster-pilot-1:1997:2318:715:6,doncaster-pilot-1:1997:2318,Swindon Town,2239,Mark Robinson,7,7,4,0,15,5,0,6,1,0,1,1,0,1,0,0,83
+doncaster-pilot-1:1997:2318:715:7,doncaster-pilot-1:1997:2318,Swindon Town,855,Darren Bullock,7,12,6,2,41,15,1,12,5,2,1,1,0,0,0,0,71
+doncaster-pilot-1:1997:2318:715:8,doncaster-pilot-1:1997:2318,Swindon Town,1019,Steven Cowe,6,2,2,0,7,3,1,10,5,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2318:715:9,doncaster-pilot-1:1997:2318,Swindon Town,1237,Stephen Finney,5,7,1,2,28,3,1,8,3,0,0,0,0,0,2,0,79
+doncaster-pilot-1:1997:2318:715:10,doncaster-pilot-1:1997:2318,Swindon Town,2614,Mark Walters,7,3,1,0,12,5,1,4,2,0,1,1,1,0,0,0,81
+doncaster-pilot-1:1997:2318:715:13,doncaster-pilot-1:1997:2318,Swindon Town,3802,Alan McDonald,7,13,10,0,16,4,3,9,4,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2318:715:14,doncaster-pilot-1:1997:2318,Swindon Town,1347,Ty Gooden,7,5,3,0,22,11,1,3,1,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2319:698:0,doncaster-pilot-1:1997:2319,Sheffield United,4064,Alan Kelly,6,4,3,0,11,7,0,9,5,3,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2319:698:1,doncaster-pilot-1:1997:2319,Sheffield United,3112,Vassilis Borbokis,6,13,9,2,13,4,0,5,3,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2319:698:2,doncaster-pilot-1:1997:2319,Sheffield United,259, Marcelo,8,11,9,0,15,8,1,20,15,3,2,1,0,0,0,0,82
+doncaster-pilot-1:1997:2319:698:3,doncaster-pilot-1:1997:2319,Sheffield United,1518,David Holdsworth,7,10,6,0,22,9,2,15,11,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2319:698:4,doncaster-pilot-1:1997:2319,Sheffield United,3114,Traianos Dellas,7,13,6,0,22,12,2,19,14,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2319:698:5,doncaster-pilot-1:1997:2319,Sheffield United,4086,Paul McGrath,7,16,11,0,19,9,2,27,15,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2319:698:6,doncaster-pilot-1:1997:2319,Sheffield United,2409,Nigel Spackman,8,12,6,0,18,10,1,16,9,2,2,2,0,0,0,0,76
+doncaster-pilot-1:1997:2319:698:7,doncaster-pilot-1:1997:2319,Sheffield United,776,Bobby Bowry,7,14,6,4,18,6,0,14,8,1,0,0,0,0,2,0,76
+doncaster-pilot-1:1997:2319:698:8,doncaster-pilot-1:1997:2319,Sheffield United,187,Petr Kachuro,6,7,5,1,13,7,0,15,10,3,2,0,0,0,0,1,79
+doncaster-pilot-1:1997:2319:698:9,doncaster-pilot-1:1997:2319,Sheffield United,2501,Robert Taylor,6,10,4,2,22,10,0,10,4,0,5,2,0,0,0,0,73
+doncaster-pilot-1:1997:2319:698:10,doncaster-pilot-1:1997:2319,Sheffield United,2684,David White,7,8,5,1,20,7,0,9,5,1,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:2319:698:13,doncaster-pilot-1:1997:2319,Sheffield United,2165,Wayne Quinn,7,3,3,0,3,1,0,7,5,0,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2319:663:0,doncaster-pilot-1:1997:2319,Leicester City,2830,Pegguy Arphexad,8,8,7,0,14,6,3,5,2,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2319:663:1,doncaster-pilot-1:1997:2319,Leicester City,4369,Stephen Wright,7,18,14,0,22,9,3,7,3,0,1,0,0,1,0,1,78
+doncaster-pilot-1:1997:2319:663:2,doncaster-pilot-1:1997:2319,Leicester City,4560,Pontus Kamark,9,11,5,0,18,11,3,12,6,3,0,0,0,0,2,0,76
+doncaster-pilot-1:1997:2319:663:3,doncaster-pilot-1:1997:2319,Leicester City,1186,Matt Elliott,7,6,3,0,14,4,0,23,13,2,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2319:663:4,doncaster-pilot-1:1997:2319,Leicester City,464,Jiri Novotny,8,12,7,1,16,8,3,16,4,4,0,0,0,0,0,1,79
+doncaster-pilot-1:1997:2319:663:5,doncaster-pilot-1:1997:2319,Leicester City,3796,Neil Lennon,7,16,12,0,14,8,1,12,4,0,2,0,0,0,0,0,79
+doncaster-pilot-1:1997:2319:663:6,doncaster-pilot-1:1997:2319,Leicester City,1866,Sam McMahon,6,8,5,2,7,0,0,4,4,0,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2319:663:7,doncaster-pilot-1:1997:2319,Leicester City,4688,Andrey Polunin,7,19,13,0,32,15,0,12,4,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2319:663:8,doncaster-pilot-1:1997:2319,Leicester City,1015,Tony Cottee,6,10,8,0,21,8,0,20,7,1,3,1,0,0,0,0,80
+doncaster-pilot-1:1997:2319:663:9,doncaster-pilot-1:1997:2319,Leicester City,1227,Graham Fenton,7,6,3,0,18,11,0,12,2,4,4,1,1,0,0,0,83
+doncaster-pilot-1:1997:2319:663:10,doncaster-pilot-1:1997:2319,Leicester City,2577,Robert Ullathorne,6,9,6,0,12,3,0,13,5,1,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:2319:663:11,doncaster-pilot-1:1997:2319,Leicester City,1399,Steve Guppy,7,3,2,0,3,3,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2319:663:14,doncaster-pilot-1:1997:2319,Leicester City,2042,Garry Parker,7,2,2,0,1,1,0,1,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2319:663:15,doncaster-pilot-1:1997:2319,Leicester City,4993,Theo Zagorakis,5,3,2,0,8,0,1,6,3,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2320:711:0,doncaster-pilot-1:1997:2320,Stoke City,4869,Neville Southall,7,7,4,0,15,7,1,14,8,2,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2320:711:1,doncaster-pilot-1:1997:2320,Stoke City,335,Ray Kalla Nkongo,6,7,4,0,10,3,1,12,8,1,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2320:711:2,doncaster-pilot-1:1997:2320,Stoke City,4325,Mark McNally,7,11,8,0,16,7,1,17,12,2,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2320:711:3,doncaster-pilot-1:1997:2320,Stoke City,2105,Ally Pickering,6,14,8,0,16,7,2,9,4,0,0,0,0,0,2,0,80
+doncaster-pilot-1:1997:2320:711:4,doncaster-pilot-1:1997:2320,Stoke City,3897,Norberto Solano,6,16,7,0,30,11,2,11,8,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2320:711:5,doncaster-pilot-1:1997:2320,Stoke City,1269,Richard Forsyth,6,8,5,1,17,4,0,14,10,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2320:711:6,doncaster-pilot-1:1997:2320,Stoke City,1675,Kevin Keen,7,11,5,1,20,12,0,14,9,1,1,1,0,0,0,0,69
+doncaster-pilot-1:1997:2320:711:7,doncaster-pilot-1:1997:2320,Stoke City,2773,Ashley Woolliscroft,7,11,5,0,25,10,0,25,13,1,0,0,0,0,3,0,79
+doncaster-pilot-1:1997:2320:711:8,doncaster-pilot-1:1997:2320,Stoke City,2533,Peter Thorne,6,8,5,1,20,6,0,17,6,0,3,0,0,0,0,1,74
+doncaster-pilot-1:1997:2320:711:9,doncaster-pilot-1:1997:2320,Stoke City,365, Zé D'Angola,6,13,8,2,19,7,0,10,5,1,2,0,0,0,0,0,79
+doncaster-pilot-1:1997:2320:711:10,doncaster-pilot-1:1997:2320,Stoke City,915,James Cartwright,6,5,2,0,14,6,0,4,2,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2320:711:14,doncaster-pilot-1:1997:2320,Stoke City,964,Clive Clarke,6,4,2,0,21,7,0,12,7,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2320:712:0,doncaster-pilot-1:1997:2320,Sunderland,1014,Tony Coton,6,9,5,0,11,4,3,10,7,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2320:712:1,doncaster-pilot-1:1997:2320,Sunderland,1372,Michael Gray,7,10,6,0,9,4,0,9,6,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2320:712:2,doncaster-pilot-1:1997:2320,Sunderland,485,Kim Heiselberg,7,10,5,0,13,6,2,17,12,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2320:712:3,doncaster-pilot-1:1997:2320,Sunderland,2023,Richard Ord,8,14,9,0,18,8,3,16,8,2,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2320:712:4,doncaster-pilot-1:1997:2320,Sunderland,4551,Jan Eriksson,7,16,10,0,21,12,2,16,8,1,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:2320:712:5,doncaster-pilot-1:1997:2320,Sunderland,4344,Alex Rae,7,21,9,0,20,11,2,17,9,0,1,0,0,0,0,0,70
+doncaster-pilot-1:1997:2320:712:6,doncaster-pilot-1:1997:2320,Sunderland,4194,Andrei Gashkin,8,5,4,0,15,9,0,13,7,0,1,1,1,0,2,0,82
+doncaster-pilot-1:1997:2320:712:7,doncaster-pilot-1:1997:2320,Sunderland,3150,Florian Albert,7,14,10,0,20,10,2,14,8,1,3,1,0,0,0,0,70
+doncaster-pilot-1:1997:2320:712:8,doncaster-pilot-1:1997:2320,Sunderland,807,Michael Bridges,7,11,6,1,20,9,0,4,0,0,0,0,0,0,0,1,87
+doncaster-pilot-1:1997:2320:712:9,doncaster-pilot-1:1997:2320,Sunderland,4111,Niall Quinn,8,15,9,2,11,4,0,9,4,0,3,2,0,1,2,0,77
+doncaster-pilot-1:1997:2320:712:10,doncaster-pilot-1:1997:2320,Sunderland,957,Lee Clark,7,16,11,2,19,9,0,12,6,0,1,0,0,0,0,0,72
+doncaster-pilot-1:1997:2320:712:14,doncaster-pilot-1:1997:2320,Sunderland,2388,Martin Smith,7,3,3,0,4,4,0,3,1,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2321:725:0,doncaster-pilot-1:1997:2321,West Ham United,4633,Ali Boumnijel,8,4,2,0,6,3,0,8,5,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2321:725:1,doncaster-pilot-1:1997:2321,West Ham United,2266,Matthew Rose,7,6,6,0,6,0,0,15,10,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2321:725:2,doncaster-pilot-1:1997:2321,West Ham United,1099,Julian Dicks,8,7,3,0,13,8,0,15,6,3,0,0,0,0,2,0,87
+doncaster-pilot-1:1997:2321:725:3,doncaster-pilot-1:1997:2321,West Ham United,1231,Rio Ferdinand,7,10,8,0,18,9,0,19,13,2,2,0,0,0,0,0,77
+doncaster-pilot-1:1997:2321:725:4,doncaster-pilot-1:1997:2321,West Ham United,4842,Robert Page,6,9,5,0,16,5,1,21,12,1,2,1,0,0,0,0,80
+doncaster-pilot-1:1997:2321:725:5,doncaster-pilot-1:1997:2321,West Ham United,3207,Eyal Berkovic,6,23,11,1,21,9,0,16,7,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2321:725:6,doncaster-pilot-1:1997:2321,West Ham United,3797,Steve Lomas,7,9,7,1,10,7,0,10,7,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2321:725:7,doncaster-pilot-1:1997:2321,West Ham United,1703,Peter Kydd,7,9,8,0,20,11,1,18,6,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2321:725:8,doncaster-pilot-1:1997:2321,West Ham United,1612,Matthew Jansen,7,14,8,1,24,15,0,17,8,3,5,1,1,0,1,0,71
+doncaster-pilot-1:1997:2321:725:9,doncaster-pilot-1:1997:2321,West Ham United,4797,John Hartson,7,14,10,1,24,15,0,14,8,0,1,1,0,0,2,0,71
+doncaster-pilot-1:1997:2321:725:10,doncaster-pilot-1:1997:2321,West Ham United,2367,Trevor Sinclair,7,4,3,2,12,2,0,9,4,2,2,1,0,0,0,0,85
+doncaster-pilot-1:1997:2321:669:0,doncaster-pilot-1:1997:2321,Manchester City,2655,Nicky Weaver,7,10,3,0,11,4,4,7,4,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2321:669:1,doncaster-pilot-1:1997:2321,Manchester City,830,Michael Brown,7,6,5,0,8,5,0,11,4,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2321:669:2,doncaster-pilot-1:1997:2321,Manchester City,3788,Kevin Horlock,7,18,15,1,15,6,1,5,2,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2321:669:3,doncaster-pilot-1:1997:2321,Manchester City,1536,Richard Hope,6,8,3,0,11,1,1,7,4,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2321:669:4,doncaster-pilot-1:1997:2321,Manchester City,1625,Richard Jobson,8,8,6,0,20,13,5,22,14,2,1,0,0,0,0,0,77
+doncaster-pilot-1:1997:2321:669:5,doncaster-pilot-1:1997:2321,Manchester City,3783,Danny Griffin,6,15,6,0,27,8,1,18,8,0,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2321:669:6,doncaster-pilot-1:1997:2321,Manchester City,4120,Tony Sheridan,6,10,6,1,21,10,0,18,8,1,2,0,0,0,0,0,82
+doncaster-pilot-1:1997:2321:669:7,doncaster-pilot-1:1997:2321,Manchester City,2964,Georgiou Kinkladze,7,9,7,0,25,12,0,9,6,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2321:669:8,doncaster-pilot-1:1997:2321,Manchester City,3047,Uwe Rosler,6,7,2,0,11,4,0,12,3,0,1,0,0,0,2,0,80
+doncaster-pilot-1:1997:2321:669:9,doncaster-pilot-1:1997:2321,Manchester City,785,Lee Bradbury,8,14,7,0,14,6,0,12,9,1,6,5,1,0,0,0,68
+doncaster-pilot-1:1997:2321:669:10,doncaster-pilot-1:1997:2321,Manchester City,1029,Lee Crooks,7,11,8,1,20,10,0,18,7,4,0,0,0,0,0,1,77
+doncaster-pilot-1:1997:2321:669:11,doncaster-pilot-1:1997:2321,Manchester City,2275,Craig Russell,7,6,5,0,4,1,1,2,1,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2321:669:14,doncaster-pilot-1:1997:2321,Manchester City,978,Nigel Clough,7,1,1,0,4,2,0,1,0,1,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:2321:669:15,doncaster-pilot-1:1997:2321,Manchester City,810,Ian Brightwell,6,3,3,0,2,0,0,3,1,1,1,0,0,0,0,0,100
+doncaster-pilot-1:1997:2322:728:0,doncaster-pilot-1:1997:2322,Wimbledon,4358,Neil Sullivan,7,2,2,0,3,1,0,1,0,0,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2322:728:1,doncaster-pilot-1:1997:2322,Wimbledon,4039,Ken Cunningham,7,13,10,0,8,5,1,9,3,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2322:728:2,doncaster-pilot-1:1997:2322,Wimbledon,2508,Ben Thatcher,7,7,5,0,9,2,0,12,6,2,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2322:728:3,doncaster-pilot-1:1997:2322,Wimbledon,745,Dean Blackwell,8,10,7,0,15,6,4,10,8,0,0,0,0,0,2,0,84
+doncaster-pilot-1:1997:2322:728:4,doncaster-pilot-1:1997:2322,Wimbledon,2091,Chris Perry,8,11,8,0,20,7,2,22,12,6,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2322:728:5,doncaster-pilot-1:1997:2322,Wimbledon,3866,Ståle Solbakken,7,10,8,0,15,5,0,20,11,0,1,1,0,1,0,0,76
+doncaster-pilot-1:1997:2322:728:6,doncaster-pilot-1:1997:2322,Wimbledon,3560,Robbie Earle,8,17,11,0,23,12,0,18,7,2,1,1,1,0,2,0,73
+doncaster-pilot-1:1997:2322:728:7,doncaster-pilot-1:1997:2322,Wimbledon,3561,Marcus Gayle,8,11,3,0,22,12,0,13,7,1,2,2,1,0,2,0,74
+doncaster-pilot-1:1997:2322:728:8,doncaster-pilot-1:1997:2322,Wimbledon,4143,Jon Goodman,7,5,2,2,5,1,0,13,7,1,1,0,0,1,0,0,78
+doncaster-pilot-1:1997:2322:728:9,doncaster-pilot-1:1997:2322,Wimbledon,3746,Efan Ekoku,7,4,2,0,8,5,0,20,12,0,5,2,1,0,0,0,73
+doncaster-pilot-1:1997:2322:728:10,doncaster-pilot-1:1997:2322,Wimbledon,383,Jose Luis Sierra,7,12,7,1,14,8,0,20,10,1,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2322:664:0,doncaster-pilot-1:1997:2322,Leyton Orient,1582,Paul Hyde,6,8,8,0,12,5,0,14,7,2,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2322:664:1,doncaster-pilot-1:1997:2322,Leyton Orient,1662,Roger Joseph,7,6,2,0,26,12,3,28,12,2,0,0,0,0,0,0,68
+doncaster-pilot-1:1997:2322:664:2,doncaster-pilot-1:1997:2322,Leyton Orient,960,Simon Clark,6,6,4,0,17,6,0,18,6,1,1,0,0,0,0,1,76
+doncaster-pilot-1:1997:2322:664:3,doncaster-pilot-1:1997:2322,Leyton Orient,1661,Matthew Joseph,7,14,9,0,18,9,1,20,11,2,1,1,1,0,0,0,71
+doncaster-pilot-1:1997:2322:664:4,doncaster-pilot-1:1997:2322,Leyton Orient,2384,Dean Smith,7,13,10,0,19,8,4,29,11,0,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2322:664:5,doncaster-pilot-1:1997:2322,Leyton Orient,1589,Alex Inglethorpe,7,18,13,1,20,11,0,24,13,1,0,0,0,0,2,0,74
+doncaster-pilot-1:1997:2322:664:6,doncaster-pilot-1:1997:2322,Leyton Orient,3814,Michael O'Neill,6,7,4,1,8,2,0,4,3,1,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2322:664:7,doncaster-pilot-1:1997:2322,Leyton Orient,823,Daniel Brown,7,3,2,0,13,5,0,10,6,1,1,1,1,0,0,0,86
+doncaster-pilot-1:1997:2322:664:8,doncaster-pilot-1:1997:2322,Leyton Orient,2756,Sam Winston,6,1,1,0,4,1,0,4,2,0,2,1,0,1,0,0,93
+doncaster-pilot-1:1997:2322:664:9,doncaster-pilot-1:1997:2322,Leyton Orient,824,David Brown,6,4,1,1,9,4,0,9,5,0,4,2,0,1,0,0,82
+doncaster-pilot-1:1997:2322:664:10,doncaster-pilot-1:1997:2322,Leyton Orient,1930,David Morrison,6,7,5,0,5,3,0,6,5,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2322:664:13,doncaster-pilot-1:1997:2322,Leyton Orient,3848,Bjørn Heidenstrøm,7,4,3,0,7,4,1,8,5,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2322:664:14,doncaster-pilot-1:1997:2322,Leyton Orient,1742,Martin Ling,6,6,3,0,6,2,0,7,5,0,0,0,0,0,0,1,89
+doncaster-pilot-1:1997:2323:730:0,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,2456,Mike Stowell,9,7,5,0,11,4,1,16,9,4,0,0,0,0,1,0,86
+doncaster-pilot-1:1997:2323:730:1,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,3913,Dariusz Kubicki,7,9,7,0,18,6,0,21,12,4,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2323:730:2,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,102,Kevin Muscat,8,9,7,0,13,7,1,10,4,2,1,1,0,0,0,0,81
+doncaster-pilot-1:1997:2323:730:3,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,4881,Adrian Williams,9,16,12,0,25,17,4,19,12,3,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2323:730:4,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,1050,Keith Curle,7,23,15,0,23,11,4,14,8,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2323:730:5,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,4482,Jesús García Sanjuán,8,10,7,0,22,12,0,23,13,1,1,1,0,1,0,0,69
+doncaster-pilot-1:1997:2323:730:6,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,612,Mark Atkins,8,5,3,0,9,2,0,25,14,5,3,0,0,0,0,0,75
+doncaster-pilot-1:1997:2323:730:7,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,2363,Paul Simpson,7,6,5,0,19,3,1,12,6,0,1,1,0,0,2,0,84
+doncaster-pilot-1:1997:2323:730:8,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,539,Robbie Keane,7,9,7,1,12,7,0,10,4,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2323:730:9,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,2374,Steve Slade,8,12,6,1,20,14,0,9,5,2,7,3,1,0,0,0,75
+doncaster-pilot-1:1997:2323:730:10,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,2021,Michael Oliver,8,8,6,3,5,4,0,4,1,0,2,1,0,0,2,0,87
+doncaster-pilot-1:1997:2323:730:14,doncaster-pilot-1:1997:2323,Wolverhampton Wanderers,2028,Simon Osborn,7,7,6,1,5,2,0,5,3,0,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:2323:646:0,doncaster-pilot-1:1997:2323,Gillingham,2727,David Williams,8,10,6,0,11,6,2,10,4,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2323:646:1,doncaster-pilot-1:1997:2323,Gillingham,4948,Brian Statham,7,7,2,0,11,6,2,6,4,0,1,1,0,0,0,0,92
+doncaster-pilot-1:1997:2323:646:2,doncaster-pilot-1:1997:2323,Gillingham,3799,Neil Masters,7,10,9,0,13,8,3,14,5,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2323:646:3,doncaster-pilot-1:1997:2323,Gillingham,795,Ged Brannan,7,13,7,0,22,9,3,12,6,3,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2323:646:4,doncaster-pilot-1:1997:2323,Gillingham,2178,Simon Ratcliffe,6,9,7,0,18,4,0,19,11,3,0,0,0,0,2,1,75
+doncaster-pilot-1:1997:2323:646:5,doncaster-pilot-1:1997:2323,Gillingham,1028,Ian Crook,6,8,4,0,24,4,2,16,10,3,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2323:646:6,doncaster-pilot-1:1997:2323,Gillingham,1247,Hayden Fleming,7,6,3,0,5,3,0,7,3,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2323:646:7,doncaster-pilot-1:1997:2323,Gillingham,848,Matthew Bryant,7,22,10,2,23,10,0,20,13,1,0,0,0,0,2,1,66
+doncaster-pilot-1:1997:2323:646:8,doncaster-pilot-1:1997:2323,Gillingham,4341,Iffy Onuora,7,1,1,0,9,2,0,7,5,2,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2323:646:9,doncaster-pilot-1:1997:2323,Gillingham,622,Dennis Bailey,6,8,4,1,29,12,0,16,7,1,5,1,0,0,0,0,75
+doncaster-pilot-1:1997:2323:646:10,doncaster-pilot-1:1997:2323,Gillingham,934,Ian Chapman,7,11,9,1,12,4,1,13,4,2,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2323:646:11,doncaster-pilot-1:1997:2323,Gillingham,876,Steve Butler,7,3,2,0,4,2,0,7,3,1,2,2,0,0,2,0,81
+doncaster-pilot-1:1997:2323:646:13,doncaster-pilot-1:1997:2323,Gillingham,4098,Mark O'Connor,6,2,1,0,6,1,2,1,0,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:2323:646:14,doncaster-pilot-1:1997:2323,Gillingham,1307,Michael Galloway,7,3,1,0,8,3,0,2,1,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2324:603:0,doncaster-pilot-1:1997:2324,Blackpool,634,Steven Banks,7,9,7,0,17,6,2,13,5,2,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:2324:603:1,doncaster-pilot-1:1997:2324,Blackpool,847,Marvin Bryan,8,13,13,0,22,13,2,9,3,1,0,0,0,0,2,0,71
+doncaster-pilot-1:1997:2324:603:2,doncaster-pilot-1:1997:2324,Blackpool,2276,Keith Russell,8,11,9,0,17,9,2,6,5,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2324:603:3,doncaster-pilot-1:1997:2324,Blackpool,1775,Jason Lydiate,8,14,9,0,16,8,6,11,6,1,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2324:603:4,doncaster-pilot-1:1997:2324,Blackpool,1746,David Linighan,7,15,8,0,25,11,2,12,10,1,0,0,0,0,0,0,68
+doncaster-pilot-1:1997:2324:603:5,doncaster-pilot-1:1997:2324,Blackpool,782,Gary Brabin,6,16,11,1,20,7,1,15,2,0,1,0,0,0,0,1,72
+doncaster-pilot-1:1997:2324:603:6,doncaster-pilot-1:1997:2324,Blackpool,2097,Mike Phelan,7,5,3,2,17,9,0,15,7,2,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2324:603:7,doncaster-pilot-1:1997:2324,Blackpool,4805,Ian Hughes,7,16,10,0,23,12,0,24,12,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2324:603:8,doncaster-pilot-1:1997:2324,Blackpool,1793,Chris Malkin,6,7,6,1,11,5,0,9,5,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2324:603:9,doncaster-pilot-1:1997:2324,Blackpool,3823,Danny Shipp,6,6,4,1,12,7,0,9,2,0,2,0,0,0,0,0,76
+doncaster-pilot-1:1997:2324:603:10,doncaster-pilot-1:1997:2324,Blackpool,651,Philip Barnes,8,11,6,2,16,11,0,3,3,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2324:590:0,doncaster-pilot-1:1997:2324,AFC Bournemouth,2662,David Wells,6,5,4,0,6,2,2,14,6,4,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2324:590:1,doncaster-pilot-1:1997:2324,AFC Bournemouth,1550,Eddie Howe,6,20,13,0,14,9,0,24,15,0,0,0,0,0,1,0,78
+doncaster-pilot-1:1997:2324:590:2,doncaster-pilot-1:1997:2324,AFC Bournemouth,2799,Neil Young,7,17,14,0,17,8,0,15,12,0,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:2324:590:3,doncaster-pilot-1:1997:2324,AFC Bournemouth,688,Russell Beardsmore,7,9,6,0,16,12,0,18,11,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2324:590:4,doncaster-pilot-1:1997:2324,AFC Bournemouth,3789,Aaron Hughes,8,10,6,0,21,8,4,13,9,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2324:590:5,doncaster-pilot-1:1997:2324,AFC Bournemouth,3820,Stephen Robinson,7,16,9,2,25,8,1,15,7,1,0,0,0,0,1,1,75
+doncaster-pilot-1:1997:2324:590:6,doncaster-pilot-1:1997:2324,AFC Bournemouth,624,John Bailey,7,7,3,0,14,5,1,13,8,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2324:590:7,doncaster-pilot-1:1997:2324,AFC Bournemouth,2556,David Town,7,18,9,3,21,14,0,17,14,0,1,0,0,0,0,0,71
+doncaster-pilot-1:1997:2324:590:8,doncaster-pilot-1:1997:2324,AFC Bournemouth,1249,Steve Fletcher,7,9,5,1,21,14,0,10,6,1,2,0,0,0,0,0,78
+doncaster-pilot-1:1997:2324:590:9,doncaster-pilot-1:1997:2324,AFC Bournemouth,2633,Chris Warren,6,4,3,0,16,2,0,7,4,0,4,2,0,0,0,0,84
+doncaster-pilot-1:1997:2324:590:10,doncaster-pilot-1:1997:2324,AFC Bournemouth,2591,Jamie Vincent,8,12,6,3,15,5,1,10,6,2,0,0,0,0,2,0,78
+doncaster-pilot-1:1997:2324:590:11,doncaster-pilot-1:1997:2324,AFC Bournemouth,814,Jason Brissett,5,4,2,0,10,1,0,4,3,1,1,0,0,0,0,0,87
+doncaster-pilot-1:1997:2325:612:0,doncaster-pilot-1:1997:2325,Burnley,2766,Chris Woods,7,3,2,0,4,2,2,14,11,3,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2325:612:1,doncaster-pilot-1:1997:2325,Burnley,2386,James Smith,7,13,9,0,18,8,1,6,5,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2325:612:2,doncaster-pilot-1:1997:2325,Burnley,2592,Chris Vinnicombe,7,8,5,0,19,12,0,20,13,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2325:612:3,doncaster-pilot-1:1997:2325,Burnley,1362,Richard Graham,7,12,9,0,19,10,0,19,15,4,1,0,0,0,0,0,77
+doncaster-pilot-1:1997:2325:612:4,doncaster-pilot-1:1997:2325,Burnley,4272,Richard Gough,8,17,10,0,22,15,1,23,13,3,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2325:612:5,doncaster-pilot-1:1997:2325,Burnley,2594,Chris Waddle,6,15,9,0,23,5,0,21,9,0,0,0,0,0,0,0,66
+doncaster-pilot-1:1997:2325:612:6,doncaster-pilot-1:1997:2325,Burnley,1750,Glen Little,7,8,5,0,9,2,0,6,2,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2325:612:7,doncaster-pilot-1:1997:2325,Burnley,1262,Mark Ford,8,12,8,1,25,7,5,22,15,1,0,0,0,0,0,0,68
+doncaster-pilot-1:1997:2325:612:8,doncaster-pilot-1:1997:2325,Burnley,2174,Isiah Rankin,8,9,5,1,18,12,0,12,8,1,2,1,1,0,2,0,71
+doncaster-pilot-1:1997:2325:612:9,doncaster-pilot-1:1997:2325,Burnley,2063,Andy Payton,7,12,8,2,22,7,0,11,3,1,1,0,0,1,0,0,77
+doncaster-pilot-1:1997:2325:612:10,doncaster-pilot-1:1997:2325,Burnley,1436,Gerry Harrison,7,9,5,1,22,11,0,7,6,0,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2325:624:0,doncaster-pilot-1:1997:2325,Chesterfield,1875,Billy Mercer,5,9,6,0,9,4,2,6,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2325:624:1,doncaster-pilot-1:1997:2325,Chesterfield,2257,Lee Rogers,6,18,12,0,19,10,1,5,3,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2325:624:2,doncaster-pilot-1:1997:2325,Chesterfield,2088,Chris Perkins,7,10,10,0,14,8,0,6,3,0,0,0,0,0,2,0,81
+doncaster-pilot-1:1997:2325:624:3,doncaster-pilot-1:1997:2325,Chesterfield,2734,Mark Williams,6,14,9,0,20,7,0,15,9,1,1,0,0,0,0,0,72
+doncaster-pilot-1:1997:2325:624:4,doncaster-pilot-1:1997:2325,Chesterfield,905,Darren Carr,7,19,15,0,19,12,1,21,13,1,0,0,0,0,2,1,68
+doncaster-pilot-1:1997:2325:624:5,doncaster-pilot-1:1997:2325,Chesterfield,1055,Tommy Curtis,7,11,4,0,20,9,0,11,6,0,2,2,1,0,0,0,79
+doncaster-pilot-1:1997:2325:624:6,doncaster-pilot-1:1997:2325,Chesterfield,693,Chris Beaumont,7,5,3,0,6,3,0,7,4,2,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2325:624:7,doncaster-pilot-1:1997:2325,Chesterfield,1522,Paul Holland,8,11,11,2,21,10,2,7,3,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2325:624:8,doncaster-pilot-1:1997:2325,Chesterfield,1149,Iain Dunn,6,7,3,0,14,7,0,15,7,0,3,0,0,0,2,1,73
+doncaster-pilot-1:1997:2325:624:9,doncaster-pilot-1:1997:2325,Chesterfield,2194,David Reeves,7,13,9,1,14,7,1,16,7,0,1,1,0,1,2,0,66
+doncaster-pilot-1:1997:2325:624:10,doncaster-pilot-1:1997:2325,Chesterfield,2744,Roger Willis,7,3,1,2,8,5,0,6,3,0,1,0,0,0,0,0,89
+doncaster-pilot-1:1997:2325:624:11,doncaster-pilot-1:1997:2325,Chesterfield,1926,Andy Morris,7,5,3,0,11,5,2,15,6,0,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2325:624:13,doncaster-pilot-1:1997:2325,Chesterfield,804,Ian Breckin,6,7,5,0,5,3,0,5,2,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2326:616:0,doncaster-pilot-1:1997:2326,Carlisle United,2497,Lee Taylor,6,5,3,0,4,0,1,17,11,3,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2326:616:1,doncaster-pilot-1:1997:2326,Carlisle United,1017,Andrew Couzens,7,21,10,0,25,16,2,15,7,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2326:616:2,doncaster-pilot-1:1997:2326,Carlisle United,1739,Richard Liburd,7,11,7,0,10,6,2,14,10,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2326:616:3,doncaster-pilot-1:1997:2326,Carlisle United,658,William Barr,7,8,4,0,13,7,0,8,7,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2326:616:4,doncaster-pilot-1:1997:2326,Carlisle United,931,Dean Chandler,9,16,8,0,23,16,2,21,15,2,0,0,0,0,2,1,74
+doncaster-pilot-1:1997:2326:616:5,doncaster-pilot-1:1997:2326,Carlisle United,761,Paul Boertien,7,10,9,1,24,8,1,11,7,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2326:616:6,doncaster-pilot-1:1997:2326,Carlisle United,4332,Ross Milligan,8,10,3,0,15,6,2,25,10,3,1,0,0,0,2,1,70
+doncaster-pilot-1:1997:2326:616:7,doncaster-pilot-1:1997:2326,Carlisle United,1456,Steve Hayward,7,13,5,0,28,16,0,20,7,0,0,0,0,0,0,0,68
+doncaster-pilot-1:1997:2326:616:8,doncaster-pilot-1:1997:2326,Carlisle United,2792,Nick Wright,6,4,2,1,18,4,0,19,12,0,2,1,0,1,0,0,85
+doncaster-pilot-1:1997:2326:616:9,doncaster-pilot-1:1997:2326,Carlisle United,4354,Allan Smart,8,10,8,3,18,9,0,12,4,0,2,2,1,0,2,0,77
+doncaster-pilot-1:1997:2326:616:10,doncaster-pilot-1:1997:2326,Carlisle United,348,Jean-Claude Pagal,6,4,1,0,10,4,0,5,4,1,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:2326:616:11,doncaster-pilot-1:1997:2326,Carlisle United,4041,Rory Delap,7,2,0,1,2,1,0,2,1,0,1,1,0,0,0,0,100
+doncaster-pilot-1:1997:2326:616:13,doncaster-pilot-1:1997:2326,Carlisle United,1663,Joe Joyce,6,1,0,0,4,2,0,6,3,0,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:2326:607:0,doncaster-pilot-1:1997:2326,Brentford,1087,Kevin Dearden,8,3,3,0,6,3,4,6,5,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2326:607:1,doncaster-pilot-1:1997:2326,Brentford,1577,Carl Hutchings,7,11,8,0,27,13,0,16,8,1,1,0,0,0,0,0,76
+doncaster-pilot-1:1997:2326:607:2,doncaster-pilot-1:1997:2326,Brentford,2647,Paul Watson,7,12,8,0,14,9,0,10,4,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2326:607:3,doncaster-pilot-1:1997:2326,Brentford,4284,Graeme Hogg,7,13,10,0,14,7,1,9,6,1,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2326:607:4,doncaster-pilot-1:1997:2326,Brentford,675,Jamie Bates,7,12,6,0,20,10,2,12,6,0,1,0,0,0,3,0,76
+doncaster-pilot-1:1997:2326:607:5,doncaster-pilot-1:1997:2326,Brentford,1411,Stephen Halliday,7,18,7,1,19,10,1,21,12,0,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2326:607:6,doncaster-pilot-1:1997:2326,Brentford,2177,Kevin Rapley,6,5,4,0,7,1,0,3,2,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2326:607:7,doncaster-pilot-1:1997:2326,Brentford,1573,Gus Hurdle,7,5,4,0,10,3,2,11,4,2,0,0,0,0,0,1,89
+doncaster-pilot-1:1997:2326:607:8,doncaster-pilot-1:1997:2326,Brentford,1850,David McGhee,6,5,1,0,15,5,0,7,4,0,2,1,0,0,0,0,80
+doncaster-pilot-1:1997:2326:607:9,doncaster-pilot-1:1997:2326,Brentford,4328,Malcolm McPherson,6,21,10,2,19,8,1,20,11,0,4,0,0,0,0,1,72
+doncaster-pilot-1:1997:2326:607:10,doncaster-pilot-1:1997:2326,Brentford,2777,Simon Wormull,7,10,3,4,15,10,0,9,6,0,1,0,0,0,0,0,72
+doncaster-pilot-1:1997:2326:607:11,doncaster-pilot-1:1997:2326,Brentford,1089,Kevin Dennis,6,5,4,2,5,4,0,5,2,0,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2326:607:13,doncaster-pilot-1:1997:2326,Brentford,575,Ijah Anderson,8,4,0,0,7,6,0,3,2,1,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2327:648:0,doncaster-pilot-1:1997:2327,Grimsby Town,2074,Jason Pearcey,5,6,3,0,9,3,2,5,2,1,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2327:648:1,doncaster-pilot-1:1997:2327,Grimsby Town,1843,John McDermott,7,6,6,0,12,7,0,10,8,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2327:648:2,doncaster-pilot-1:1997:2327,Grimsby Town,1306,Tony Gallimore,7,12,9,0,13,5,1,9,5,0,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2327:648:3,doncaster-pilot-1:1997:2327,Grimsby Town,866,Wayne Burnett,8,13,8,1,15,8,4,14,6,1,1,0,0,0,0,1,79
+doncaster-pilot-1:1997:2327:648:4,doncaster-pilot-1:1997:2327,Grimsby Town,2397,Richard Smith,8,18,11,0,21,8,2,22,13,0,1,1,1,0,0,0,76
+doncaster-pilot-1:1997:2327:648:5,doncaster-pilot-1:1997:2327,Grimsby Town,1396,Paul Groves,8,16,10,2,16,3,2,20,15,0,1,1,0,0,2,1,67
+doncaster-pilot-1:1997:2327:648:6,doncaster-pilot-1:1997:2327,Grimsby Town,1121,Kevin Donovan,8,5,5,1,15,6,0,3,1,0,1,1,1,0,0,1,82
+doncaster-pilot-1:1997:2327:648:7,doncaster-pilot-1:1997:2327,Grimsby Town,1234,Ashley Fickling,8,13,9,0,16,10,2,15,9,2,3,1,0,0,0,0,84
+doncaster-pilot-1:1997:2327:648:8,doncaster-pilot-1:1997:2327,Grimsby Town,2768,Neil Woods,8,21,11,2,15,7,1,8,3,0,6,4,1,1,0,0,63
+doncaster-pilot-1:1997:2327:648:9,doncaster-pilot-1:1997:2327,Grimsby Town,4048,Neale Fenn,8,12,10,2,13,5,0,18,11,1,1,0,0,2,0,0,75
+doncaster-pilot-1:1997:2327:648:10,doncaster-pilot-1:1997:2327,Grimsby Town,3770,Kingsley Black,7,9,6,0,12,8,0,7,2,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2327:648:11,doncaster-pilot-1:1997:2327,Grimsby Town,4835,Lee Nogan,7,1,1,0,8,4,0,1,1,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:2327:648:13,doncaster-pilot-1:1997:2327,Grimsby Town,4349,Graham Rodger,9,1,1,0,3,2,0,8,6,0,1,1,1,0,0,0,97
+doncaster-pilot-1:1997:2327:676:0,doncaster-pilot-1:1997:2327,Millwall,2417,Nigel Spink,8,8,5,0,12,1,3,11,4,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2327:676:1,doncaster-pilot-1:1997:2327,Millwall,4293,Gerard Lavin,7,11,6,0,19,9,3,11,5,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2327:676:2,doncaster-pilot-1:1997:2327,Millwall,4114,Robbie Ryan,6,8,3,0,18,7,3,15,7,1,1,0,0,0,1,0,76
+doncaster-pilot-1:1997:2327:676:3,doncaster-pilot-1:1997:2327,Millwall,1978,Stuart Nethercott,6,11,6,0,27,11,4,20,12,1,0,0,0,0,0,1,79
+doncaster-pilot-1:1997:2327:676:4,doncaster-pilot-1:1997:2327,Millwall,2657,Damien Webber,7,11,9,0,16,9,1,20,10,2,1,0,0,0,0,0,71
+doncaster-pilot-1:1997:2327:676:5,doncaster-pilot-1:1997:2327,Millwall,1985,Ricky Newman,7,7,3,0,22,7,1,13,7,2,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2327:676:6,doncaster-pilot-1:1997:2327,Millwall,1528,Lee Holsgrove,6,6,2,2,15,6,0,12,7,0,1,1,1,0,0,0,71
+doncaster-pilot-1:1997:2327:676:7,doncaster-pilot-1:1997:2327,Millwall,1367,Andy Gray,7,14,10,3,20,9,0,13,6,2,1,0,0,0,2,0,72
+doncaster-pilot-1:1997:2327:676:8,doncaster-pilot-1:1997:2327,Millwall,2720,Paul Wilkinson,6,10,6,2,22,8,2,20,7,1,0,0,0,1,0,0,81
+doncaster-pilot-1:1997:2327:676:9,doncaster-pilot-1:1997:2327,Millwall,111,Carl Veart,6,6,3,0,16,6,0,10,6,1,1,0,0,0,2,0,82
+doncaster-pilot-1:1997:2327:676:10,doncaster-pilot-1:1997:2327,Millwall,997,Andy Cook,6,12,8,0,17,10,1,16,7,1,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2327:676:11,doncaster-pilot-1:1997:2327,Millwall,1128,Maurice Doyle,5,1,0,0,3,2,1,7,1,0,0,0,0,0,0,1,94
+doncaster-pilot-1:1997:2327:676:13,doncaster-pilot-1:1997:2327,Millwall,4050,Scott Fitzgerald,5,4,3,0,5,1,1,9,4,2,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2328:667:0,doncaster-pilot-1:1997:2328,Luton Town,541,Nathan Abbey,5,6,4,0,12,4,1,5,3,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2328:667:1,doncaster-pilot-1:1997:2328,Luton Town,1607,Julian James,7,15,10,0,12,5,1,9,8,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2328:667:2,doncaster-pilot-1:1997:2328,Luton Town,2516,Mitchell Thomas,6,14,12,1,17,6,0,5,1,1,0,0,0,0,0,1,84
+doncaster-pilot-1:1997:2328:667:3,doncaster-pilot-1:1997:2328,Luton Town,3815,Darren Patterson,7,18,12,0,22,13,1,17,10,2,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2328:667:4,doncaster-pilot-1:1997:2328,Luton Town,1669,Robert Kean,7,15,10,0,22,11,0,16,6,1,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2328:667:5,doncaster-pilot-1:1997:2328,Luton Town,4126,Gary Waddock,7,23,11,1,30,15,1,19,11,2,0,0,0,0,0,1,67
+doncaster-pilot-1:1997:2328:667:6,doncaster-pilot-1:1997:2328,Luton Town,561,Graham Alexander,6,3,2,0,14,1,1,9,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2328:667:7,doncaster-pilot-1:1997:2328,Luton Town,4780,Simon Davies,6,20,11,0,31,10,0,14,9,1,1,0,0,0,0,0,71
+doncaster-pilot-1:1997:2328:667:8,doncaster-pilot-1:1997:2328,Luton Town,3782,Phil Gray,6,14,8,0,20,8,0,11,5,1,4,1,0,0,2,1,74
+doncaster-pilot-1:1997:2328:667:9,doncaster-pilot-1:1997:2328,Luton Town,3564,Dwight Marshall,7,11,5,1,19,11,0,6,3,0,2,0,0,0,6,0,77
+doncaster-pilot-1:1997:2328:667:10,doncaster-pilot-1:1997:2328,Luton Town,2432,Paul Stephenson,8,10,7,2,14,10,0,6,4,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2328:667:13,doncaster-pilot-1:1997:2328,Luton Town,2682,Alan White,7,8,6,0,7,4,0,2,1,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2328:704:0,doncaster-pilot-1:1997:2328,Southend United,2271,Simon Royce,6,5,2,0,10,3,2,10,5,2,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2328:704:1,doncaster-pilot-1:1997:2328,Southend United,2529,Ian Thompstone,6,12,9,0,18,6,1,10,7,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2328:704:2,doncaster-pilot-1:1997:2328,Southend United,1648,Mark Jones,7,11,10,0,22,7,2,13,8,1,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:2328:704:3,doncaster-pilot-1:1997:2328,Southend United,983,Simon Coleman,9,17,11,0,24,14,6,16,9,2,0,0,0,0,0,1,80
+doncaster-pilot-1:1997:2328:704:4,doncaster-pilot-1:1997:2328,Southend United,1139,Keith Dublin,7,18,11,0,19,11,1,13,7,2,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2328:704:5,doncaster-pilot-1:1997:2328,Southend United,4373,Sada N'Diaye,7,24,14,0,37,15,0,13,7,1,0,0,0,0,0,1,74
+doncaster-pilot-1:1997:2328:704:6,doncaster-pilot-1:1997:2328,Southend United,1801,Mike Marsh,7,9,7,0,14,7,0,6,3,0,1,0,0,0,2,0,80
+doncaster-pilot-1:1997:2328:704:7,doncaster-pilot-1:1997:2328,Southend United,4969,Alex Notman,7,17,11,2,33,16,0,12,6,0,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2328:704:8,doncaster-pilot-1:1997:2328,Southend United,2700,Steve Whitton,6,9,5,0,29,13,0,10,4,0,2,0,0,0,0,0,71
+doncaster-pilot-1:1997:2328:704:9,doncaster-pilot-1:1997:2328,Southend United,2739,Paul Williams,7,8,5,0,19,11,0,8,5,0,1,0,0,0,0,0,91
+doncaster-pilot-1:1997:2328:704:10,doncaster-pilot-1:1997:2328,Southend United,961,Adrian Clarke,6,3,2,0,18,4,0,7,3,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2328:704:11,doncaster-pilot-1:1997:2328,Southend United,4362,Andy Thomson,7,5,3,1,3,1,0,6,1,2,1,0,0,0,2,0,83
+doncaster-pilot-1:1997:2329:684:0,doncaster-pilot-1:1997:2329,Oldham Athletic,4067,Gary Kelly,9,5,3,0,18,6,5,9,4,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2329:684:1,doncaster-pilot-1:1997:2329,Oldham Athletic,1952,Gerard Murphy,6,11,6,0,11,6,0,11,5,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2329:684:2,doncaster-pilot-1:1997:2329,Oldham Athletic,2326,Carl Serrant,7,10,10,0,16,6,4,10,6,0,0,0,0,0,0,1,79
+doncaster-pilot-1:1997:2329:684:3,doncaster-pilot-1:1997:2329,Oldham Athletic,1438,Barrie Hart,7,21,13,0,27,12,7,14,10,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2329:684:4,doncaster-pilot-1:1997:2329,Oldham Athletic,2368,Lee Sinnott,6,12,6,0,24,11,1,19,11,1,0,0,0,0,0,1,74
+doncaster-pilot-1:1997:2329:684:5,doncaster-pilot-1:1997:2329,Oldham Athletic,3198,Thorvaldur Orlygsson,7,19,10,2,24,12,0,23,15,2,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2329:684:6,doncaster-pilot-1:1997:2329,Oldham Athletic,4113,Matthew Rush,8,13,7,1,25,15,1,13,11,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2329:684:7,doncaster-pilot-1:1997:2329,Oldham Athletic,1153,Lee Duxbury,7,10,7,2,11,5,1,10,5,1,1,0,0,1,0,0,74
+doncaster-pilot-1:1997:2329:684:8,doncaster-pilot-1:1997:2329,Oldham Athletic,2224,Andy Ritchie,6,2,1,1,8,3,0,6,3,0,1,0,0,0,0,0,89
+doncaster-pilot-1:1997:2329:684:9,doncaster-pilot-1:1997:2329,Oldham Athletic,4828,Sean McCarthy,8,2,2,0,14,7,0,13,12,1,2,1,1,0,0,0,72
+doncaster-pilot-1:1997:2329:684:10,doncaster-pilot-1:1997:2329,Oldham Athletic,645,Stuart Barlow,7,5,3,1,10,7,0,10,7,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2329:684:11,doncaster-pilot-1:1997:2329,Oldham Athletic,1621,Ron Jepson,6,2,2,0,5,3,0,7,3,0,1,0,0,0,0,0,86
+doncaster-pilot-1:1997:2329:684:13,doncaster-pilot-1:1997:2329,Oldham Athletic,1314,Shaun Garnett,7,8,5,0,8,4,2,6,5,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2329:609:0,doncaster-pilot-1:1997:2329,Bristol City,2659,Keith Welch,6,11,9,0,6,4,2,7,4,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2329:609:1,doncaster-pilot-1:1997:2329,Bristol City,901,Louis Carey,6,1,1,0,2,0,0,3,1,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:2329:609:2,doncaster-pilot-1:1997:2329,Bristol City,973,Michael Clegg,6,4,2,0,18,6,2,6,5,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2329:609:3,doncaster-pilot-1:1997:2329,Bristol City,4360,Iain Swan,8,17,9,0,16,9,2,15,7,0,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2329:609:4,doncaster-pilot-1:1997:2329,Bristol City,1901,Graham Mitchell,7,18,14,0,26,8,2,10,6,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2329:609:5,doncaster-pilot-1:1997:2329,Bristol City,2544,Brian Tinnion,7,11,7,1,20,14,0,14,5,2,1,0,0,0,0,1,71
+doncaster-pilot-1:1997:2329:609:6,doncaster-pilot-1:1997:2329,Bristol City,148,Greg Goodridge,6,2,1,0,5,0,0,4,0,0,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:2329:609:7,doncaster-pilot-1:1997:2329,Bristol City,2328,Mark Shail,9,12,6,0,25,9,2,20,13,1,2,2,1,1,0,0,69
+doncaster-pilot-1:1997:2329:609:8,doncaster-pilot-1:1997:2329,Bristol City,657,Jamie Barnwell-Edinboro,8,12,8,5,22,15,0,14,8,2,3,1,0,1,2,0,69
+doncaster-pilot-1:1997:2329:609:9,doncaster-pilot-1:1997:2329,Bristol City,637,Dominic Barclay,8,13,9,0,15,8,4,12,5,0,4,1,1,0,2,0,74
+doncaster-pilot-1:1997:2329:609:10,doncaster-pilot-1:1997:2329,Bristol City,3826,Anthony Thirlby,8,11,6,3,19,9,0,9,5,0,1,1,0,0,2,0,74
+doncaster-pilot-1:1997:2329:609:11,doncaster-pilot-1:1997:2329,Bristol City,179,Shaun Goater,7,11,6,0,19,8,0,11,4,1,2,2,0,0,0,0,74
+doncaster-pilot-1:1997:2329:609:13,doncaster-pilot-1:1997:2329,Bristol City,1711,Kevin Langan,6,5,1,0,8,2,1,8,3,0,1,0,0,0,0,0,82
+doncaster-pilot-1:1997:2330:687:0,doncaster-pilot-1:1997:2330,Plymouth Argyle,2341,Jon Sheffield,6,9,5,0,13,5,5,7,4,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2330:687:1,doncaster-pilot-1:1997:2330,Plymouth Argyle,1463,Mike Heathcote,7,8,6,0,15,7,2,12,5,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2330:687:2,doncaster-pilot-1:1997:2330,Plymouth Argyle,2738,Paul Williams,6,11,8,1,21,8,1,14,9,1,1,0,0,0,1,0,81
+doncaster-pilot-1:1997:2330:687:3,doncaster-pilot-1:1997:2330,Plymouth Argyle,4263,Jamie Fullarton,7,12,5,0,23,10,3,11,7,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2330:687:4,doncaster-pilot-1:1997:2330,Plymouth Argyle,1758,Richard Logan,8,10,6,0,23,8,4,17,12,0,1,1,1,0,0,0,75
+doncaster-pilot-1:1997:2330:687:5,doncaster-pilot-1:1997:2330,Plymouth Argyle,2339,Peter Shearer,7,15,7,0,29,16,1,18,10,0,0,0,0,0,0,1,71
+doncaster-pilot-1:1997:2330:687:6,doncaster-pilot-1:1997:2330,Plymouth Argyle,733,Chris Billy,7,6,4,0,9,5,0,4,2,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2330:687:7,doncaster-pilot-1:1997:2330,Plymouth Argyle,989,Simon Collins,7,27,16,0,27,11,1,16,11,0,0,0,0,0,0,0,68
+doncaster-pilot-1:1997:2330:687:8,doncaster-pilot-1:1997:2330,Plymouth Argyle,574,Julian Alsop,8,9,4,0,17,8,0,11,5,2,3,3,1,1,0,0,71
+doncaster-pilot-1:1997:2330:687:9,doncaster-pilot-1:1997:2330,Plymouth Argyle,356,Carlo Corazzin,7,5,4,0,15,7,0,7,4,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2330:687:10,doncaster-pilot-1:1997:2330,Plymouth Argyle,643,Martin Barlow,7,7,5,0,11,5,0,5,2,0,1,1,0,0,0,0,87
+doncaster-pilot-1:1997:2330:687:11,doncaster-pilot-1:1997:2330,Plymouth Argyle,1751,Adrian Littlejohn,8,3,2,1,8,5,1,4,1,0,2,2,0,2,0,0,92
+doncaster-pilot-1:1997:2330:687:13,doncaster-pilot-1:1997:2330,Plymouth Argyle,1609,Tony James,6,3,2,0,4,2,0,4,2,0,0,0,0,0,0,0,98
+doncaster-pilot-1:1997:2330:732:0,doncaster-pilot-1:1997:2330,Wycombe Wanderers,2044,Brian Parkin,8,5,3,0,14,8,2,9,5,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2330:732:1,doncaster-pilot-1:1997:2330,Wycombe Wanderers,1016,Jason Cousins,8,9,4,1,18,12,0,18,10,3,0,0,0,0,2,1,78
+doncaster-pilot-1:1997:2330:732:2,doncaster-pilot-1:1997:2330,Wycombe Wanderers,1268,Mike Forsyth,6,8,5,0,16,9,1,17,8,0,1,0,0,0,0,1,79
+doncaster-pilot-1:1997:2330:732:3,doncaster-pilot-1:1997:2330,Wycombe Wanderers,4080,Paul McCarthy,6,13,8,0,22,11,0,12,3,2,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2330:732:4,doncaster-pilot-1:1997:2330,Wycombe Wanderers,946,Paul Cherry,6,16,12,1,15,7,1,15,6,1,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2330:732:5,doncaster-pilot-1:1997:2330,Wycombe Wanderers,2282,Keith Ryan,7,23,13,1,30,11,1,23,13,1,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2330:732:6,doncaster-pilot-1:1997:2330,Wycombe Wanderers,4769,John Cornforth,7,14,9,0,10,3,1,13,10,0,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2330:732:7,doncaster-pilot-1:1997:2330,Wycombe Wanderers,2420,Mark Stallard,7,12,7,1,21,8,0,13,7,0,1,1,1,0,0,1,76
+doncaster-pilot-1:1997:2330:732:8,doncaster-pilot-1:1997:2330,Wycombe Wanderers,2309,Keith Scott,8,12,6,2,14,9,0,14,9,3,1,1,0,0,2,0,76
+doncaster-pilot-1:1997:2330:732:9,doncaster-pilot-1:1997:2330,Wycombe Wanderers,1849,Steve McGavin,8,8,2,1,15,6,0,8,5,0,5,3,2,1,2,0,77
+doncaster-pilot-1:1997:2330:732:10,doncaster-pilot-1:1997:2330,Wycombe Wanderers,838,Steve Brown,7,7,4,1,17,10,0,15,5,2,0,0,0,1,0,0,72
+doncaster-pilot-1:1997:2330:732:11,doncaster-pilot-1:1997:2330,Wycombe Wanderers,2362,Michael Simpson,6,2,2,0,3,1,0,5,3,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:2330:732:13,doncaster-pilot-1:1997:2330,Wycombe Wanderers,1205,Richard Evans,7,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2331:727:0,doncaster-pilot-1:1997:2331,Wigan Athletic,3772,Roy Carroll,9,4,3,0,11,4,1,11,6,2,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2331:727:1,doncaster-pilot-1:1997:2331,Wigan Athletic,1379,Scott Green,7,9,6,0,13,6,0,8,5,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2331:727:2,doncaster-pilot-1:1997:2331,Wigan Athletic,2331,Kevin Sharp,7,10,7,0,7,3,0,15,10,0,0,0,0,0,1,0,83
+doncaster-pilot-1:1997:2331:727:3,doncaster-pilot-1:1997:2331,Wigan Athletic,4953,Neil Fitzhenry,8,8,6,0,9,4,3,10,5,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2331:727:4,doncaster-pilot-1:1997:2331,Wigan Athletic,3803,Pat McGibbon,9,14,12,0,11,8,5,8,5,1,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2331:727:5,doncaster-pilot-1:1997:2331,Wigan Athletic,4474,Isidro Diaz,8,17,9,2,18,11,0,21,14,0,2,1,1,0,0,0,75
+doncaster-pilot-1:1997:2331:727:6,doncaster-pilot-1:1997:2331,Wigan Athletic,1689,Ian Kilford,7,7,3,0,5,2,0,4,2,0,1,0,0,0,0,0,72
+doncaster-pilot-1:1997:2331:727:7,doncaster-pilot-1:1997:2331,Wigan Athletic,3699,Jorg Smeets,7,14,6,0,23,12,2,26,16,0,1,1,0,0,0,0,76
+doncaster-pilot-1:1997:2331:727:8,doncaster-pilot-1:1997:2331,Wigan Athletic,1962,Neil Mustoe,8,12,10,3,13,3,0,17,8,1,3,2,1,0,2,0,72
+doncaster-pilot-1:1997:2331:727:9,doncaster-pilot-1:1997:2331,Wigan Athletic,1645,Graeme Jones,8,13,12,2,11,7,0,11,7,0,4,2,0,2,0,0,71
+doncaster-pilot-1:1997:2331:727:10,doncaster-pilot-1:1997:2331,Wigan Athletic,1631,Gavin Johnson,8,4,2,0,6,2,0,27,13,5,1,0,0,0,2,0,73
+doncaster-pilot-1:1997:2331:727:13,doncaster-pilot-1:1997:2331,Wigan Athletic,788,Carl Bradshaw,7,7,7,0,4,1,0,6,1,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2331:679:0,doncaster-pilot-1:1997:2331,Northampton Town,815,Stuart Brock,6,6,4,0,15,3,2,11,2,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2331:679:1,doncaster-pilot-1:1997:2331,Northampton Town,2609,Ronnie Wallwork,7,7,5,0,14,4,2,20,12,3,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2331:679:2,doncaster-pilot-1:1997:2331,Northampton Town,1287,John Frain,6,10,8,0,11,3,1,23,10,0,0,0,0,0,2,0,77
+doncaster-pilot-1:1997:2331:679:3,doncaster-pilot-1:1997:2331,Northampton Town,2488,Dean Tallentire,6,7,4,0,11,4,0,9,2,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2331:679:4,doncaster-pilot-1:1997:2331,Northampton Town,2573,David Tuttle,7,12,10,0,28,8,5,32,15,3,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2331:679:5,doncaster-pilot-1:1997:2331,Northampton Town,611,Ian Atkins,6,14,2,1,24,9,0,17,5,1,1,1,0,0,0,0,73
+doncaster-pilot-1:1997:2331:679:6,doncaster-pilot-1:1997:2331,Northampton Town,1328,Ali Gibb,6,2,2,0,9,2,0,7,6,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2331:679:7,doncaster-pilot-1:1997:2331,Northampton Town,809,David Brightwell,6,14,11,0,19,7,0,20,8,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2331:679:8,doncaster-pilot-1:1997:2331,Northampton Town,1084,Claudio De Vito,6,6,4,1,8,5,0,6,4,0,2,1,0,0,2,0,84
+doncaster-pilot-1:1997:2331:679:9,doncaster-pilot-1:1997:2331,Northampton Town,2319,David Seal,7,8,3,2,17,6,0,14,6,0,1,1,0,0,4,0,73
+doncaster-pilot-1:1997:2331:679:10,doncaster-pilot-1:1997:2331,Northampton Town,1374,Neil Grayson,6,3,2,0,12,4,0,12,8,0,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2331:679:11,doncaster-pilot-1:1997:2331,Northampton Town,3831,Kevin Wilson,7,1,0,0,4,2,0,5,2,0,1,0,0,0,0,0,94
+doncaster-pilot-1:1997:2331:679:13,doncaster-pilot-1:1997:2331,Northampton Town,4071,Alan Kernaghan,6,5,3,0,9,5,0,5,4,0,2,1,0,0,0,0,92
+doncaster-pilot-1:1997:2332:731:0,doncaster-pilot-1:1997:2332,Wrexham,4826,Andrew Marriott,7,4,3,0,8,5,2,12,7,2,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2332:731:1,doncaster-pilot-1:1997:2332,Wrexham,1566,Tony Humes,6,13,8,0,19,9,0,17,9,1,0,0,0,0,0,1,78
+doncaster-pilot-1:1997:2332:731:2,doncaster-pilot-1:1997:2332,Wrexham,1033,Jon Cross,6,6,4,0,11,4,1,14,5,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2332:731:3,doncaster-pilot-1:1997:2332,Wrexham,2416,Dean Spink,6,10,8,0,23,9,2,20,8,1,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:2332:731:4,doncaster-pilot-1:1997:2332,Wrexham,4025,Brian Carey,7,13,11,0,22,7,2,25,16,2,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2332:731:5,doncaster-pilot-1:1997:2332,Wrexham,2625,Peter Ward,8,23,15,2,20,9,3,24,9,0,0,0,0,0,6,1,73
+doncaster-pilot-1:1997:2332:731:6,doncaster-pilot-1:1997:2332,Wrexham,2733,Lee Williams,6,12,3,1,18,7,0,10,4,0,0,0,0,0,1,0,75
+doncaster-pilot-1:1997:2332:731:7,doncaster-pilot-1:1997:2332,Wrexham,2277,Kevin Russell,6,9,5,2,22,4,1,18,11,1,1,1,0,0,0,1,73
+doncaster-pilot-1:1997:2332:731:8,doncaster-pilot-1:1997:2332,Wrexham,4832,Stephen Morris,6,2,2,0,8,0,0,9,5,2,1,1,0,2,0,0,88
+doncaster-pilot-1:1997:2332:731:9,doncaster-pilot-1:1997:2332,Wrexham,994,Karl Connolly,7,7,6,0,16,5,0,4,3,0,2,2,2,0,0,0,78
+doncaster-pilot-1:1997:2332:731:10,doncaster-pilot-1:1997:2332,Wrexham,4841,Gareth Owen,6,6,2,0,8,2,0,15,4,1,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:2332:731:11,doncaster-pilot-1:1997:2332,Wrexham,4879,Steve Watkin,7,2,1,0,6,3,0,8,7,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2332:731:13,doncaster-pilot-1:1997:2332,Wrexham,4850,Wayne Phillips,7,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2332:722:0,doncaster-pilot-1:1997:2332,Watford,1080,Chris Day,7,2,2,0,9,2,2,4,3,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2332:722:1,doncaster-pilot-1:1997:2332,Watford,681,Darren Bazeley,7,19,16,0,16,5,0,8,6,1,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2332:722:2,doncaster-pilot-1:1997:2332,Watford,3795,Peter Kennedy,8,10,7,0,18,10,4,15,7,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2332:722:3,doncaster-pilot-1:1997:2332,Watford,2621,Darren Ward,8,12,10,0,15,6,3,13,7,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2332:722:4,doncaster-pilot-1:1997:2332,Watford,2188,Steve Redmond,7,13,10,0,15,4,0,18,7,4,0,0,0,0,2,0,81
+doncaster-pilot-1:1997:2332:722:5,doncaster-pilot-1:1997:2332,Watford,1581,Mica Hyde,7,17,7,0,19,6,1,22,16,0,0,0,0,0,0,0,65
+doncaster-pilot-1:1997:2332:722:6,doncaster-pilot-1:1997:2332,Watford,1248,Terry Fleming,6,3,2,0,9,2,1,6,2,0,2,0,0,0,0,0,84
+doncaster-pilot-1:1997:2332:722:7,doncaster-pilot-1:1997:2332,Watford,3215,Alan Hazan,7,13,10,2,23,10,0,24,13,1,1,0,0,0,2,1,67
+doncaster-pilot-1:1997:2332:722:8,doncaster-pilot-1:1997:2332,Watford,4793,Carl Griffiths,7,9,8,2,18,8,0,19,11,0,4,2,0,0,2,1,70
+doncaster-pilot-1:1997:2332:722:9,doncaster-pilot-1:1997:2332,Watford,1766,Nathan Lowndes,7,10,8,2,16,8,0,21,13,0,3,1,1,0,2,1,71
+doncaster-pilot-1:1997:2332:722:10,doncaster-pilot-1:1997:2332,Watford,2268,Rodney Rowe,7,6,2,1,21,9,0,10,5,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2333:608:0,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,2280,Nicky Rust,6,4,3,0,10,5,3,4,3,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2333:608:1,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1636,Ross Johnson,7,12,7,0,9,2,3,14,9,2,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2333:608:2,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1504,Gary Hobson,6,10,7,1,13,10,0,17,7,2,0,0,0,0,2,0,72
+doncaster-pilot-1:1997:2333:608:3,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1490,Keith Hill,6,7,5,0,14,6,2,25,14,2,0,0,0,0,2,0,79
+doncaster-pilot-1:1997:2333:608:4,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,2563,Stuart Tuck,7,8,5,0,7,3,1,29,15,2,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2333:608:5,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,615,Graeme Atkinson,5,6,1,0,7,3,1,11,7,0,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2333:608:6,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1512,Kevin Hodges,6,4,2,0,15,8,1,17,8,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2333:608:7,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1810,David Martin,6,11,7,0,12,6,1,22,10,0,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2333:608:8,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,2199,Robbie Reinelt,6,11,7,0,18,10,2,15,9,1,0,0,0,0,3,0,70
+doncaster-pilot-1:1997:2333:608:9,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,584,Andy Ansah,6,6,2,2,13,6,0,11,5,0,4,2,0,1,2,0,78
+doncaster-pilot-1:1997:2333:608:10,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,4972,Paul Armstrong,7,11,8,1,12,6,1,10,6,0,1,1,1,0,4,0,79
+doncaster-pilot-1:1997:2333:608:11,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,2455,Stuart Storer,5,1,0,0,6,1,1,4,1,1,0,0,0,0,0,0,96
+doncaster-pilot-1:1997:2333:608:13,doncaster-pilot-1:1997:2333,Brighton & Hove Albion,1834,Kerry Mayo,6,1,0,0,3,2,0,8,4,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2333:683:0,doncaster-pilot-1:1997:2333,Notts County,4878,Darren Ward,6,4,3,0,3,0,2,6,4,0,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2333:683:1,doncaster-pilot-1:1997:2333,Notts County,2187,Matthew Redmile,7,10,9,0,11,5,1,14,7,0,2,1,0,1,0,0,81
+doncaster-pilot-1:1997:2333:683:2,doncaster-pilot-1:1997:2333,Notts County,1156,Alex Dyer,8,7,4,0,7,3,0,11,4,0,2,2,1,0,0,0,78
+doncaster-pilot-1:1997:2333:683:3,doncaster-pilot-1:1997:2333,Notts County,2295,Bradley Sandeman,8,14,9,0,16,8,2,16,9,4,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2333:683:4,doncaster-pilot-1:1997:2333,Notts County,4115,Pat Scully,8,14,8,0,17,10,2,12,9,0,1,0,0,0,0,0,80
+doncaster-pilot-1:1997:2333:683:5,doncaster-pilot-1:1997:2333,Notts County,4049,Steve Finnan,8,10,5,0,19,10,0,20,9,0,1,0,0,0,0,0,69
+doncaster-pilot-1:1997:2333:683:6,doncaster-pilot-1:1997:2333,Notts County,2247,Mark Robson,7,2,1,1,16,8,0,7,4,0,1,0,0,1,0,0,79
+doncaster-pilot-1:1997:2333:683:7,doncaster-pilot-1:1997:2333,Notts County,4773,Shaun Cunnington,8,9,7,1,17,8,0,17,9,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2333:683:8,doncaster-pilot-1:1997:2333,Notts County,1815,Gary Martindale,9,9,4,5,9,6,0,7,2,0,4,2,2,2,2,1,77
+doncaster-pilot-1:1997:2333:683:9,doncaster-pilot-1:1997:2333,Notts County,1142,Craig Dudley,8,4,1,0,5,1,0,7,4,1,3,2,2,1,2,0,85
+doncaster-pilot-1:1997:2333:683:10,doncaster-pilot-1:1997:2333,Notts County,635,Ian Baraclough,8,10,8,0,13,8,1,15,9,1,1,0,0,0,0,0,76
+doncaster-pilot-1:1997:2333:683:11,doncaster-pilot-1:1997:2333,Notts County,1219,Sean Farrell,8,6,4,1,9,4,0,14,8,0,0,0,0,0,0,1,79
+doncaster-pilot-1:1997:2333:683:13,doncaster-pilot-1:1997:2333,Notts County,1848,Kevin McGarrigle,7,2,2,0,3,1,0,5,2,0,1,0,0,0,0,0,92
+doncaster-pilot-1:1997:2334:615:0,doncaster-pilot-1:1997:2334,Cardiff City,1501,Shaka Hislop,7,3,3,0,9,3,1,4,4,2,0,0,0,0,0,0,94
+doncaster-pilot-1:1997:2334:615:1,doncaster-pilot-1:1997:2334,Cardiff City,1170,Jeff Eckhardt,7,14,11,0,19,11,0,13,8,1,0,0,0,0,0,1,75
+doncaster-pilot-1:1997:2334:615:2,doncaster-pilot-1:1997:2334,Cardiff City,1126,Wayne Dowell,8,4,3,0,15,9,1,4,4,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2334:615:3,doncaster-pilot-1:1997:2334,Cardiff City,2029,Russell Osman,8,17,13,0,24,10,1,14,10,2,0,0,0,0,2,0,73
+doncaster-pilot-1:1997:2334:615:4,doncaster-pilot-1:1997:2334,Cardiff City,4889,Scott Young,8,12,9,0,16,5,2,14,6,0,1,1,0,1,0,0,76
+doncaster-pilot-1:1997:2334:615:5,doncaster-pilot-1:1997:2334,Cardiff City,1878,Craig Middleton,8,15,10,0,21,13,0,26,9,1,4,2,1,0,2,1,68
+doncaster-pilot-1:1997:2334:615:6,doncaster-pilot-1:1997:2334,Cardiff City,4104,Wayne O'Sullivan,8,8,3,0,15,9,0,5,3,0,1,0,0,0,0,0,80
+doncaster-pilot-1:1997:2334:615:7,doncaster-pilot-1:1997:2334,Cardiff City,1032,John Cross,8,20,15,0,18,10,0,14,10,0,3,1,1,0,2,0,68
+doncaster-pilot-1:1997:2334:615:8,doncaster-pilot-1:1997:2334,Cardiff City,2103,Tony Philliskirk,7,13,9,0,10,5,1,11,7,1,2,0,0,0,0,0,81
+doncaster-pilot-1:1997:2334:615:9,doncaster-pilot-1:1997:2334,Cardiff City,4775,Carl Dale,9,10,6,0,18,8,0,13,8,0,8,5,1,1,6,0,64
+doncaster-pilot-1:1997:2334:615:10,doncaster-pilot-1:1997:2334,Cardiff City,1278,Jason Fowler,8,9,7,2,6,2,0,8,3,0,3,1,0,0,0,0,80
+doncaster-pilot-1:1997:2334:717:0,doncaster-pilot-1:1997:2334,Torquay United,898,Mel Capleton,8,8,3,0,21,8,4,19,11,3,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2334:717:1,doncaster-pilot-1:1997:2334,Torquay United,992,Andy Comyn,5,10,6,0,24,3,3,15,5,2,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2334:717:2,doncaster-pilot-1:1997:2334,Torquay United,1725,Chris Leadbitter,6,13,6,0,13,9,1,15,6,0,0,0,0,0,1,0,76
+doncaster-pilot-1:1997:2334:717:3,doncaster-pilot-1:1997:2334,Torquay United,1338,Jon Gittens,5,9,3,0,16,6,3,17,4,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2334:717:4,doncaster-pilot-1:1997:2334,Torquay United,2236,Jamie Robinson,6,8,4,0,22,10,3,24,17,0,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:2334:717:5,doncaster-pilot-1:1997:2334,Torquay United,2251,Simon Rodger,6,6,5,0,29,12,0,12,6,0,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2334:717:6,doncaster-pilot-1:1997:2334,Torquay United,971,Gary Clayton,7,3,2,1,9,5,0,18,6,4,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2334:717:7,doncaster-pilot-1:1997:2334,Torquay United,1966,Chris Myers,7,8,4,1,9,3,0,13,7,1,0,0,0,0,2,0,81
+doncaster-pilot-1:1997:2334:717:8,doncaster-pilot-1:1997:2334,Torquay United,1847,Andy McFarlane,5,7,4,1,15,4,0,11,5,0,2,1,0,0,0,0,83
+doncaster-pilot-1:1997:2334:717:9,doncaster-pilot-1:1997:2334,Torquay United,4537,Rodney Jack,6,13,10,0,15,5,0,13,8,2,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2334:717:10,doncaster-pilot-1:1997:2334,Torquay United,1241,Scott Fitchett,6,7,5,1,16,8,0,9,2,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2334:717:11,doncaster-pilot-1:1997:2334,Torquay United,1330,Paul Gibbs,6,6,3,1,9,5,0,11,5,1,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2334:717:13,doncaster-pilot-1:1997:2334,Torquay United,1902,Paul Mitchell,6,9,7,0,7,4,1,6,2,2,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2335:623:0,doncaster-pilot-1:1997:2335,Chester City,4353,Ron Sinclair,5,12,9,0,7,3,0,4,2,1,0,0,0,0,0,0,92
+doncaster-pilot-1:1997:2335:623:1,doncaster-pilot-1:1997:2335,Chester City,2680,Spencer Whelan,6,5,5,0,13,3,1,6,3,0,1,0,0,0,0,0,90
+doncaster-pilot-1:1997:2335:623:2,doncaster-pilot-1:1997:2335,Chester City,3792,Iain Jenkins,6,12,7,0,7,3,0,13,7,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2335:623:3,doncaster-pilot-1:1997:2335,Chester City,573,Julian Alsford,9,11,9,0,21,13,1,13,11,2,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2335:623:4,doncaster-pilot-1:1997:2335,Chester City,2767,Matthew Woods,8,14,12,1,11,6,1,12,9,0,0,0,0,0,2,0,83
+doncaster-pilot-1:1997:2335:623:5,doncaster-pilot-1:1997:2335,Chester City,2342,Gary Shelton,7,19,7,1,15,6,0,27,9,1,1,1,0,0,0,0,72
+doncaster-pilot-1:1997:2335:623:6,doncaster-pilot-1:1997:2335,Chester City,1250,David Flitcroft,7,2,2,0,15,7,0,11,7,1,1,1,1,0,0,0,81
+doncaster-pilot-1:1997:2335:623:7,doncaster-pilot-1:1997:2335,Chester City,2198,Shaun Reid,7,22,17,3,16,7,0,25,11,0,1,0,0,0,0,0,69
+doncaster-pilot-1:1997:2335:623:8,doncaster-pilot-1:1997:2335,Chester City,1845,Rod McDonald,7,13,8,2,16,12,0,21,11,1,1,0,0,0,2,1,70
+doncaster-pilot-1:1997:2335:623:9,doncaster-pilot-1:1997:2335,Chester City,4810,Jonathan Jones,6,10,6,0,12,7,0,16,6,1,4,0,0,1,2,0,69
+doncaster-pilot-1:1997:2335:623:10,doncaster-pilot-1:1997:2335,Chester City,2211,Nick Richardson,8,5,3,1,7,4,1,7,4,1,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2335:623:13,doncaster-pilot-1:1997:2335,Chester City,1067,Ross Davidson,6,7,5,0,7,3,0,2,0,1,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2335:696:0,doncaster-pilot-1:1997:2335,Scarborough,1189,Tony Elliott,8,6,4,0,15,6,2,23,12,6,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2335:696:1,doncaster-pilot-1:1997:2335,Scarborough,1349,Mick Gooding,7,2,2,0,1,0,0,1,1,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2335:696:2,doncaster-pilot-1:1997:2335,Scarborough,1120,Paul Donnelly,7,14,8,0,17,7,1,16,10,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2335:696:3,doncaster-pilot-1:1997:2335,Scarborough,1667,John Kay,7,8,7,0,21,11,0,11,7,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2335:696:4,doncaster-pilot-1:1997:2335,Scarborough,713,Gary Bennett,6,15,8,0,28,12,3,25,15,1,0,0,0,0,0,0,67
+doncaster-pilot-1:1997:2335:696:5,doncaster-pilot-1:1997:2335,Scarborough,4333,Jamie Mitchell,6,12,6,1,23,8,1,16,11,2,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2335:696:6,doncaster-pilot-1:1997:2335,Scarborough,2778,Ben Worrall,6,6,3,0,11,5,0,10,3,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2335:696:7,doncaster-pilot-1:1997:2335,Scarborough,717,Troy Bennett,7,15,9,1,27,15,2,19,11,0,0,0,0,0,2,0,69
+doncaster-pilot-1:1997:2335:696:8,doncaster-pilot-1:1997:2335,Scarborough,817,Steve Brodie,6,9,4,2,21,4,1,10,3,0,1,1,1,0,0,0,74
+doncaster-pilot-1:1997:2335:696:9,doncaster-pilot-1:1997:2335,Scarborough,893,Neil Campbell,5,6,3,0,26,5,0,11,6,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2335:696:10,doncaster-pilot-1:1997:2335,Scarborough,610,Paul Atkin,8,7,5,0,6,4,0,31,19,7,1,0,0,1,0,0,70
+doncaster-pilot-1:1997:2335:696:11,doncaster-pilot-1:1997:2335,Scarborough,682,Eammon Bazelya,6,4,2,0,6,4,0,4,3,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2335:696:13,doncaster-pilot-1:1997:2335,Scarborough,2250,Jason Rockett,6,3,1,0,3,1,0,4,1,0,0,0,0,0,0,0,95
+doncaster-pilot-1:1997:2336:655:0,doncaster-pilot-1:1997:2336,Hull City,4019,Pat Bonner,5,8,4,0,4,2,0,11,7,1,0,0,0,0,0,0,88
+doncaster-pilot-1:1997:2336:655:1,doncaster-pilot-1:1997:2336,Hull City,1300,Kevin Gage,7,8,6,0,12,6,0,16,9,0,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2336:655:2,doncaster-pilot-1:1997:2336,Hull City,1377,Mark Greaves,7,11,8,0,19,11,0,14,8,0,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2336:655:3,doncaster-pilot-1:1997:2336,Hull City,2719,Ian Wilkinson,6,12,10,0,15,6,1,15,9,0,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2336:655:4,doncaster-pilot-1:1997:2336,Hull City,1383,Chris Greenman,7,9,8,0,10,7,0,15,4,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2336:655:5,doncaster-pilot-1:1997:2336,Hull City,1794,Neil Mann,7,9,6,0,11,3,0,19,8,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2336:655:6,doncaster-pilot-1:1997:2336,Hull City,1767,Adam Lowthorpe,7,4,1,0,5,2,0,2,0,0,1,1,0,0,2,0,89
+doncaster-pilot-1:1997:2336:655:7,doncaster-pilot-1:1997:2336,Hull City,1664,Warren Joyce,7,18,9,0,15,5,1,19,11,0,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:2336:655:8,doncaster-pilot-1:1997:2336,Hull City,1233,Paul Fewings,7,10,6,1,22,6,0,17,9,0,2,1,1,0,0,0,65
+doncaster-pilot-1:1997:2336:655:9,doncaster-pilot-1:1997:2336,Hull City,1443,Mark Hateley,7,10,4,1,12,5,0,17,9,1,2,0,0,1,2,0,79
+doncaster-pilot-1:1997:2336:655:10,doncaster-pilot-1:1997:2336,Hull City,2066,Richard Peacock,6,6,4,1,15,3,1,7,3,0,1,0,0,0,0,0,74
+doncaster-pilot-1:1997:2336:655:11,doncaster-pilot-1:1997:2336,Hull City,1063,Duane Darby,6,8,5,0,12,6,0,14,5,0,1,0,0,0,0,0,68
+doncaster-pilot-1:1997:2336:655:13,doncaster-pilot-1:1997:2336,Hull City,2787,Ian Wright,6,1,1,0,2,0,0,2,1,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2336:641:0,doncaster-pilot-1:1997:2336,Exeter City,679,Ashley Bayes,6,8,6,0,17,8,4,8,4,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2336:641:1,doncaster-pilot-1:1997:2336,Exeter City,2206,Jon Richardson,6,15,14,0,20,8,1,16,6,0,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2336:641:2,doncaster-pilot-1:1997:2336,Exeter City,955,Billy Clark,7,11,8,0,23,9,1,19,11,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2336:641:3,doncaster-pilot-1:1997:2336,Exeter City,4755,Lee Baddeley,7,12,10,0,12,2,1,31,21,2,0,0,0,0,0,0,73
+doncaster-pilot-1:1997:2336:641:4,doncaster-pilot-1:1997:2336,Exeter City,1051,Chris Curran,6,9,5,0,10,2,1,15,9,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2336:641:5,doncaster-pilot-1:1997:2336,Exeter City,737,Paul Birch,6,8,3,0,18,6,0,16,10,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2336:641:6,doncaster-pilot-1:1997:2336,Exeter City,2559,Robert Trees,6,3,0,0,7,2,0,15,6,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2336:641:7,doncaster-pilot-1:1997:2336,Exeter City,1327,Sufyan Ghazghazi,6,9,6,0,19,6,0,17,6,0,0,0,0,0,2,0,74
+doncaster-pilot-1:1997:2336:641:8,doncaster-pilot-1:1997:2336,Exeter City,4862,Darren Rowbotham,5,6,3,0,21,6,0,8,6,0,4,0,0,0,0,0,80
+doncaster-pilot-1:1997:2336:641:9,doncaster-pilot-1:1997:2336,Exeter City,1242,Steve Flack,7,8,5,2,19,5,0,12,6,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2336:641:10,doncaster-pilot-1:1997:2336,Exeter City,2245,Gary Robson,7,9,7,1,17,5,0,17,6,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2336:641:13,doncaster-pilot-1:1997:2336,Exeter City,1896,Jason Minett,7,5,3,0,4,3,0,1,1,0,0,0,0,0,0,0,97
+doncaster-pilot-1:1997:2337:665:0,doncaster-pilot-1:1997:2337,Lincoln City,2204,Barry Richardson,6,6,4,0,13,5,2,17,7,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2337:665:1,doncaster-pilot-1:1997:2337,Lincoln City,1527,Steve Holmes,8,11,8,1,13,5,1,22,15,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2337:665:2,doncaster-pilot-1:1997:2337,Lincoln City,734,Stuart Bimson,7,6,2,0,12,5,2,13,9,1,0,0,0,0,1,0,83
+doncaster-pilot-1:1997:2337:665:3,doncaster-pilot-1:1997:2337,Lincoln City,2232,John Robertson,6,6,3,0,9,2,0,17,7,0,0,0,0,0,2,0,87
+doncaster-pilot-1:1997:2337:665:4,doncaster-pilot-1:1997:2337,Lincoln City,2608,Dean Walling,8,8,6,0,10,6,3,20,13,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2337:665:5,doncaster-pilot-1:1997:2337,Lincoln City,2394,Paul Smith,9,11,9,2,16,12,0,12,6,0,2,2,1,1,6,0,73
+doncaster-pilot-1:1997:2337:665:6,doncaster-pilot-1:1997:2337,Lincoln City,2623,Mark Ward,7,13,7,1,20,5,0,22,10,1,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2337:665:7,doncaster-pilot-1:1997:2337,Lincoln City,2248,Stewart Robson,7,12,5,2,16,6,1,26,9,0,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2337:665:8,doncaster-pilot-1:1997:2337,Lincoln City,1355,Gavin Gordon,7,10,5,0,11,4,0,12,4,1,4,2,0,1,0,1,76
+doncaster-pilot-1:1997:2337:665:9,doncaster-pilot-1:1997:2337,Lincoln City,1811,Jae Martin,7,6,4,0,9,2,0,6,3,1,1,1,1,0,0,0,86
+doncaster-pilot-1:1997:2337:665:10,doncaster-pilot-1:1997:2337,Lincoln City,656,Jason Barnett,7,2,1,1,8,6,1,7,3,0,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2337:665:11,doncaster-pilot-1:1997:2337,Lincoln City,2427,Phil Stant,7,0,0,0,6,2,0,7,3,1,1,0,0,0,0,0,91
+doncaster-pilot-1:1997:2337:665:13,doncaster-pilot-1:1997:2337,Lincoln City,2695,Jonathan Whitney,7,8,4,0,9,4,0,6,3,0,1,0,0,0,0,0,85
+doncaster-pilot-1:1997:2337:671:0,doncaster-pilot-1:1997:2337,Mansfield Town,775,Ian Bowling,7,1,1,0,5,2,1,6,3,2,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2337:671:1,doncaster-pilot-1:1997:2337,Mansfield Town,2640,Stuart Watkiss,8,8,3,0,10,7,2,13,10,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2337:671:2,doncaster-pilot-1:1997:2337,Mansfield Town,1200,Darren Evans,6,14,8,0,24,8,3,16,7,0,0,0,0,0,2,0,79
+doncaster-pilot-1:1997:2337:671:3,doncaster-pilot-1:1997:2337,Mansfield Town,1199,Scott Eustace,6,8,5,1,10,5,0,9,5,0,1,0,0,0,2,0,78
+doncaster-pilot-1:1997:2337:671:4,doncaster-pilot-1:1997:2337,Mansfield Town,4848,Mark Peters,6,14,8,0,22,9,1,15,11,0,0,0,0,0,0,0,71
+doncaster-pilot-1:1997:2337:671:5,doncaster-pilot-1:1997:2337,Mansfield Town,2304,Jon Schofield,6,9,9,0,13,3,1,16,7,2,1,1,0,0,0,0,75
+doncaster-pilot-1:1997:2337:671:6,doncaster-pilot-1:1997:2337,Mansfield Town,1432,Steve Harper,7,3,2,1,3,3,0,7,3,0,1,0,0,0,2,0,93
+doncaster-pilot-1:1997:2337:671:7,doncaster-pilot-1:1997:2337,Mansfield Town,1264,Tony Ford,7,11,7,0,24,10,2,21,12,0,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2337:671:8,doncaster-pilot-1:1997:2337,Mansfield Town,951,Iyseden Christie,6,5,3,1,9,2,0,9,5,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2337:671:9,doncaster-pilot-1:1997:2337,Mansfield Town,2690,Steve Whitehall,7,12,8,1,18,10,0,19,13,1,1,0,0,0,4,1,72
+doncaster-pilot-1:1997:2337:671:10,doncaster-pilot-1:1997:2337,Mansfield Town,2322,Ben Sedgemore,7,8,2,0,10,6,1,13,4,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2337:671:11,doncaster-pilot-1:1997:2337,Mansfield Town,4342,Lee Peacock,7,2,2,2,4,3,0,5,1,0,2,0,0,0,0,0,88
+doncaster-pilot-1:1997:2337:671:13,doncaster-pilot-1:1997:2337,Mansfield Town,4290,David Kerr,7,5,4,0,9,5,1,10,3,1,1,0,0,0,4,0,87
+doncaster-pilot-1:1997:2338:668:0,doncaster-pilot-1:1997:2338,Macclesfield Town,4766,Glynn Clyde,8,3,2,0,19,6,2,12,7,0,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2338:668:1,doncaster-pilot-1:1997:2338,Macclesfield Town,2545,Darren Tinson,6,5,3,0,5,0,2,8,5,2,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2338:668:2,doncaster-pilot-1:1997:2338,Macclesfield Town,1503,Steve Hitchen,6,9,6,0,13,6,0,15,8,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2338:668:3,doncaster-pilot-1:1997:2338,Macclesfield Town,1309,Mark Gardiner,7,13,8,0,18,12,4,36,22,1,1,0,0,0,0,0,69
+doncaster-pilot-1:1997:2338:668:4,doncaster-pilot-1:1997:2338,Macclesfield Town,2062,Steve Payne,5,2,1,0,7,2,0,14,6,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2338:668:5,doncaster-pilot-1:1997:2338,Macclesfield Town,2762,Steve Wood,5,6,4,0,9,3,0,10,3,1,0,0,0,0,0,0,86
+doncaster-pilot-1:1997:2338:668:6,doncaster-pilot-1:1997:2338,Macclesfield Town,606,John Askey,6,5,4,2,16,9,0,6,2,0,1,0,0,0,2,0,70
+doncaster-pilot-1:1997:2338:668:7,doncaster-pilot-1:1997:2338,Macclesfield Town,2108,Darren Pitcher,7,12,5,1,22,6,1,20,9,2,0,0,0,0,5,0,69
+doncaster-pilot-1:1997:2338:668:8,doncaster-pilot-1:1997:2338,Macclesfield Town,1819,Andy Mason,6,8,4,0,19,4,1,20,13,1,2,1,0,0,0,0,73
+doncaster-pilot-1:1997:2338:668:9,doncaster-pilot-1:1997:2338,Macclesfield Town,1710,Richard Landon,7,2,1,1,12,7,1,13,6,2,2,0,0,0,0,1,74
+doncaster-pilot-1:1997:2338:668:10,doncaster-pilot-1:1997:2338,Macclesfield Town,2264,Colin Rose,5,6,4,0,13,5,1,9,3,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2338:668:11,doncaster-pilot-1:1997:2338,Macclesfield Town,1066,Peter Davenport,5,9,5,0,13,4,1,16,4,3,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2338:668:13,doncaster-pilot-1:1997:2338,Macclesfield Town,3766,Efetobe Sodje,6,14,8,0,11,7,0,11,5,1,0,0,0,0,2,0,84
+doncaster-pilot-1:1997:2338:686:0,doncaster-pilot-1:1997:2338,Peterborough United,3673,Bart Griemink,6,1,1,0,2,2,0,5,2,1,0,0,0,0,0,0,93
+doncaster-pilot-1:1997:2338:686:1,doncaster-pilot-1:1997:2338,Peterborough United,766,Aidy Boothroyd,8,11,8,0,2,1,0,6,3,1,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2338:686:2,doncaster-pilot-1:1997:2338,Peterborough United,1738,Neil Lewis,8,8,5,0,11,4,3,11,8,0,0,0,0,0,2,0,79
+doncaster-pilot-1:1997:2338:686:3,doncaster-pilot-1:1997:2338,Peterborough United,4345,David Rennie,8,9,6,0,16,12,1,13,8,1,2,1,0,1,0,0,83
+doncaster-pilot-1:1997:2338:686:4,doncaster-pilot-1:1997:2338,Peterborough United,760,Mickey Bodley,7,11,6,1,11,6,1,13,10,0,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2338:686:5,doncaster-pilot-1:1997:2338,Peterborough United,2061,Derek Payne,8,19,12,2,25,11,0,13,4,0,0,0,0,0,0,1,72
+doncaster-pilot-1:1997:2338:686:6,doncaster-pilot-1:1997:2338,Peterborough United,1747,Des Linton,7,3,3,0,10,4,0,13,6,1,2,1,0,1,0,0,79
+doncaster-pilot-1:1997:2338:686:7,doncaster-pilot-1:1997:2338,Peterborough United,922,Steve Castle,9,14,11,1,12,7,0,18,13,0,2,2,1,0,0,0,75
+doncaster-pilot-1:1997:2338:686:8,doncaster-pilot-1:1997:2338,Peterborough United,910,Martin Carruthers,8,11,7,0,10,3,0,14,8,0,5,3,1,0,0,1,78
+doncaster-pilot-1:1997:2338:686:9,doncaster-pilot-1:1997:2338,Peterborough United,3818,Jimmy Quinn,8,11,9,1,18,9,1,12,6,0,4,2,1,0,0,0,67
+doncaster-pilot-1:1997:2338:686:10,doncaster-pilot-1:1997:2338,Peterborough United,854,Wayne Bullimore,8,3,2,0,12,5,0,13,11,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2338:686:11,doncaster-pilot-1:1997:2338,Peterborough United,972,Chris Cleaver,7,3,1,0,9,3,0,6,2,0,2,1,1,0,0,0,96
+doncaster-pilot-1:1997:2338:686:13,doncaster-pilot-1:1997:2338,Peterborough United,1134,Adam Drury,7,0,0,0,8,1,0,4,1,0,0,0,0,0,0,0,99
+doncaster-pilot-1:1997:2339:693:0,doncaster-pilot-1:1997:2339,Rochdale,1178,Neil Edwards,8,4,3,0,9,7,3,19,11,2,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2339:693:1,doncaster-pilot-1:1997:2339,Rochdale,1225,Andy Fensome,8,9,6,0,14,8,1,16,9,3,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2339:693:2,doncaster-pilot-1:1997:2339,Rochdale,2307,Andrew Scott,7,7,7,0,10,6,0,6,2,0,0,0,0,0,0,0,89
+doncaster-pilot-1:1997:2339:693:3,doncaster-pilot-1:1997:2339,Rochdale,4106,John Pender,8,15,12,0,12,4,2,21,10,4,1,0,0,0,0,0,80
+doncaster-pilot-1:1997:2339:693:4,doncaster-pilot-1:1997:2339,Rochdale,680,Dave Bayliss,7,10,8,0,24,10,3,20,12,0,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2339:693:5,doncaster-pilot-1:1997:2339,Rochdale,4233,Ian Bryson,8,14,11,2,17,6,0,19,16,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2339:693:6,doncaster-pilot-1:1997:2339,Rochdale,1217,Andy Farrell,7,9,5,0,9,1,0,10,7,1,1,0,0,0,0,0,78
+doncaster-pilot-1:1997:2339:693:7,doncaster-pilot-1:1997:2339,Rochdale,2660,Richard Wellens,7,5,4,0,14,6,1,9,5,0,0,0,0,0,0,1,83
+doncaster-pilot-1:1997:2339:693:8,doncaster-pilot-1:1997:2339,Rochdale,913,Mark Carter,9,9,5,1,20,13,0,12,5,1,10,6,3,1,2,0,72
+doncaster-pilot-1:1997:2339:693:9,doncaster-pilot-1:1997:2339,Rochdale,1709,Graham Lancashire,7,16,7,2,19,13,1,12,4,1,1,0,0,0,2,0,76
+doncaster-pilot-1:1997:2339:693:10,doncaster-pilot-1:1997:2339,Rochdale,1627,Alan Johnson,7,11,6,0,11,3,0,10,7,0,2,1,1,0,0,0,81
+doncaster-pilot-1:1997:2339:693:11,doncaster-pilot-1:1997:2339,Rochdale,2463,Mark Stuart,7,2,2,0,10,4,0,7,2,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2339:693:13,doncaster-pilot-1:1997:2339,Rochdale,642,Andy Barlow,7,4,3,0,4,2,0,5,2,0,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2339:634:0,doncaster-pilot-1:1997:2339,Darlington,3131,Loukas Papaconstantinou,7,9,3,0,26,8,3,10,7,1,0,0,0,0,0,0,78
+doncaster-pilot-1:1997:2339:634:1,doncaster-pilot-1:1997:2339,Darlington,2313,Richard Scott,6,12,9,0,13,2,1,10,7,0,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2339:634:2,doncaster-pilot-1:1997:2339,Darlington,359,Willie Guimarra,7,9,7,0,10,3,1,18,13,2,1,0,0,0,0,0,75
+doncaster-pilot-1:1997:2339:634:3,doncaster-pilot-1:1997:2339,Darlington,2336,Simon Shaw,7,6,4,0,11,4,1,11,5,1,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2339:634:4,doncaster-pilot-1:1997:2339,Darlington,1030,Andy Crosby,8,16,9,0,18,10,4,14,10,1,0,0,0,0,0,0,75
+doncaster-pilot-1:1997:2339:634:5,doncaster-pilot-1:1997:2339,Darlington,919,Darren Caskey,7,12,9,0,17,6,0,8,5,0,1,1,1,0,0,0,78
+doncaster-pilot-1:1997:2339:634:6,doncaster-pilot-1:1997:2339,Darlington,613,Brian Atkinson,7,10,6,1,9,3,0,14,9,1,0,0,0,0,0,0,80
+doncaster-pilot-1:1997:2339:634:7,doncaster-pilot-1:1997:2339,Darlington,1360,Mark Gower,6,15,7,0,26,9,0,15,6,1,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2339:634:8,doncaster-pilot-1:1997:2339,Darlington,2567,Lee Turnbull,7,10,5,3,15,5,0,15,6,2,3,2,0,1,2,0,79
+doncaster-pilot-1:1997:2339:634:9,doncaster-pilot-1:1997:2339,Darlington,1969,Glenn Naylor,6,1,1,0,0,0,0,2,0,0,0,0,0,0,0,0,100
+doncaster-pilot-1:1997:2339:634:10,doncaster-pilot-1:1997:2339,Darlington,4116,Tony Scully,7,5,3,1,12,7,0,8,4,1,2,1,1,0,0,0,82
+doncaster-pilot-1:1997:2339:634:11,doncaster-pilot-1:1997:2339,Darlington,2356,Carl Shutt,6,7,4,0,19,8,0,15,7,2,3,0,0,0,2,1,73
+doncaster-pilot-1:1997:2339:634:13,doncaster-pilot-1:1997:2339,Darlington,357,Jason De Vos,5,9,4,0,9,3,0,12,4,1,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2308:694:0,doncaster-pilot-1:1997:2308,Rotherham United,2095,Paul Pettinger,6,9,7,0,15,7,1,10,6,1,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2308:694:1,doncaster-pilot-1:1997:2308,Rotherham United,1334,Phil Gilchrist,7,11,11,0,25,9,1,16,9,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2308:694:2,doncaster-pilot-1:1997:2308,Rotherham United,1862,Robert McKenzie,7,17,11,0,20,13,1,9,7,1,0,0,0,0,0,0,72
+doncaster-pilot-1:1997:2308:694:3,doncaster-pilot-1:1997:2308,Rotherham United,2210,Neil Richardson,6,9,7,0,23,6,1,8,2,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2308:694:4,doncaster-pilot-1:1997:2308,Rotherham United,2632,Vance Warner,6,12,10,0,17,8,1,8,3,0,0,0,0,0,0,0,87
+doncaster-pilot-1:1997:2308:694:5,doncaster-pilot-1:1997:2308,Rotherham United,2686,Jason White,7,17,10,3,31,14,0,10,6,0,0,0,0,0,2,0,71
+doncaster-pilot-1:1997:2308:694:6,doncaster-pilot-1:1997:2308,Rotherham United,2528,Steve Thompson,7,14,10,2,24,10,0,5,1,0,0,0,0,0,1,0,72
+doncaster-pilot-1:1997:2308:694:7,doncaster-pilot-1:1997:2308,Rotherham United,958,Martin Clark,6,27,10,0,28,12,0,15,8,1,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2308:694:8,doncaster-pilot-1:1997:2308,Rotherham United,1133,Mark Druce,6,12,8,0,23,9,1,13,7,1,2,0,0,0,2,0,78
+doncaster-pilot-1:1997:2308:694:9,doncaster-pilot-1:1997:2308,Rotherham United,4270,Lee Glover,5,5,4,0,13,2,0,7,4,0,0,0,0,0,0,0,81
+doncaster-pilot-1:1997:2308:694:10,doncaster-pilot-1:1997:2308,Rotherham United,4090,Chris Morris,6,6,1,1,10,4,0,12,8,2,0,0,0,0,0,1,78
+doncaster-pilot-1:1997:2308:694:11,doncaster-pilot-1:1997:2308,Rotherham United,2263,Andrew Roscoe,6,0,0,0,4,2,0,2,0,0,0,0,0,0,0,1,95
+doncaster-pilot-1:1997:2308:694:13,doncaster-pilot-1:1997:2308,Rotherham United,1906,Mark Monington,6,7,5,0,12,6,0,5,4,0,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2308:636:0,doncaster-pilot-1:1997:2308,Doncaster Rovers,2712,Paul Wilkerson,7,5,5,0,11,8,3,6,3,1,0,0,0,0,0,0,90
+doncaster-pilot-1:1997:2308:636:1,doncaster-pilot-1:1997:2308,Doncaster Rovers,2440,Matthew Stevenson,7,11,7,0,14,8,0,11,9,1,0,0,0,0,0,0,77
+doncaster-pilot-1:1997:2308:636:2,doncaster-pilot-1:1997:2308,Doncaster Rovers,1583,Christian Hyslop,7,8,6,0,14,6,1,3,2,0,0,0,0,0,2,0,84
+doncaster-pilot-1:1997:2308:636:3,doncaster-pilot-1:1997:2308,Doncaster Rovers,1036,Matthew Crossley,7,21,16,0,14,4,1,10,5,0,0,0,0,0,0,0,70
+doncaster-pilot-1:1997:2308:636:4,doncaster-pilot-1:1997:2308,Doncaster Rovers,1324,Daniel George,8,10,8,0,15,8,3,10,4,1,0,0,0,0,0,0,79
+doncaster-pilot-1:1997:2308:636:5,doncaster-pilot-1:1997:2308,Doncaster Rovers,2082,Martin Pemberton,7,12,10,0,30,11,0,5,3,0,1,0,0,0,0,0,71
+doncaster-pilot-1:1997:2308:636:6,doncaster-pilot-1:1997:2308,Doncaster Rovers,1997,Lee Norfolk,8,16,7,0,25,17,1,10,7,0,1,1,0,0,0,0,74
+doncaster-pilot-1:1997:2308:636:7,doncaster-pilot-1:1997:2308,Doncaster Rovers,979,Robert Codner,7,20,13,1,29,13,1,15,9,0,0,0,0,0,2,0,70
+doncaster-pilot-1:1997:2308:636:8,doncaster-pilot-1:1997:2308,Doncaster Rovers,2702,David Whyte,6,12,6,0,15,9,0,11,9,0,3,0,0,0,0,0,74
+doncaster-pilot-1:1997:2308:636:9,doncaster-pilot-1:1997:2308,Doncaster Rovers,1048,Daniel Cunningham,8,16,9,2,33,11,0,13,6,1,1,1,1,0,0,0,76
+doncaster-pilot-1:1997:2308:636:10,doncaster-pilot-1:1997:2308,Doncaster Rovers,2525,Mark Thompson,7,17,12,0,28,13,1,18,9,0,2,0,0,0,2,0,74
+doncaster-pilot-1:1997:2340:700:0,doncaster-pilot-1:1997:2340,Shrewsbury Town,1179,Paul Edwards,7,13,9,0,21,11,6,7,5,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2340:700:1,doncaster-pilot-1:1997:2340,Shrewsbury Town,1473,Craig Herbert,6,16,9,0,16,8,1,11,8,1,1,0,0,0,0,0,79
+doncaster-pilot-1:1997:2340:700:2,doncaster-pilot-1:1997:2340,Shrewsbury Town,2496,Lee Taylor,6,9,8,1,18,5,3,11,5,0,0,0,0,0,0,0,85
+doncaster-pilot-1:1997:2340:700:3,doncaster-pilot-1:1997:2340,Shrewsbury Town,2627,Shaun Ward,6,5,3,0,22,7,1,9,5,1,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2340:700:4,doncaster-pilot-1:1997:2340,Shrewsbury Town,724,Austin Berkley,6,13,8,0,24,5,0,13,9,0,0,0,0,0,0,0,69
+doncaster-pilot-1:1997:2340:700:5,doncaster-pilot-1:1997:2340,Shrewsbury Town,832,Mickey Brown,7,12,4,1,15,6,0,11,6,2,2,1,1,0,0,0,75
+doncaster-pilot-1:1997:2340:700:6,doncaster-pilot-1:1997:2340,Shrewsbury Town,2317,Kevin Seabury,7,13,7,1,13,11,0,4,1,0,0,0,0,1,0,0,80
+doncaster-pilot-1:1997:2340:700:7,doncaster-pilot-1:1997:2340,Shrewsbury Town,1204,Paul Evans,7,19,10,0,27,12,2,14,7,1,0,0,0,0,0,1,69
+doncaster-pilot-1:1997:2340:700:8,doncaster-pilot-1:1997:2340,Shrewsbury Town,1752,Simon Livett,7,17,9,1,17,7,0,23,11,5,1,0,0,0,0,0,74
+doncaster-pilot-1:1997:2340:700:9,doncaster-pilot-1:1997:2340,Shrewsbury Town,2685,Devon White,6,8,2,0,18,5,0,14,9,1,0,0,0,0,0,0,74
+doncaster-pilot-1:1997:2340:700:10,doncaster-pilot-1:1997:2340,Shrewsbury Town,2499,Mark Taylor,7,9,3,0,15,9,0,8,5,1,0,0,0,0,2,0,76
+doncaster-pilot-1:1997:2340:700:13,doncaster-pilot-1:1997:2340,Shrewsbury Town,2560,Andy Tretton,7,9,7,0,10,6,0,9,6,0,0,0,0,0,0,0,84
+doncaster-pilot-1:1997:2340:714:0,doncaster-pilot-1:1997:2340,Swansea City,4788,Roger Freestone,6,5,3,0,10,9,0,10,7,1,0,0,0,0,0,0,91
+doncaster-pilot-1:1997:2340:714:1,doncaster-pilot-1:1997:2340,Swansea City,2491,Andy Taylor,8,13,11,0,22,12,1,11,6,2,0,0,0,0,0,0,82
+doncaster-pilot-1:1997:2340:714:2,doncaster-pilot-1:1997:2340,Swansea City,976,Mark Clode,7,14,9,1,13,4,0,11,5,1,0,0,0,0,0,0,76
+doncaster-pilot-1:1997:2340:714:3,doncaster-pilot-1:1997:2340,Swansea City,3975,Joao Moriera,7,18,12,0,22,13,2,18,9,2,3,0,0,0,0,0,73
+doncaster-pilot-1:1997:2340:714:4,doncaster-pilot-1:1997:2340,Swansea City,4367,Keith Walker,7,6,5,0,19,10,1,10,8,1,0,0,0,0,0,0,83
+doncaster-pilot-1:1997:2340:714:5,doncaster-pilot-1:1997:2340,Swansea City,933,Daniel Chapman,8,20,14,1,25,13,0,13,5,0,1,1,1,0,0,0,67
+doncaster-pilot-1:1997:2340:714:6,doncaster-pilot-1:1997:2340,Swansea City,829,Linton Brown,7,15,9,1,29,11,0,9,4,0,0,0,0,0,0,0,67
+doncaster-pilot-1:1997:2340:714:7,doncaster-pilot-1:1997:2340,Swansea City,496,Jan Molby,7,16,10,0,15,7,0,15,10,0,1,1,0,0,0,0,80
+doncaster-pilot-1:1997:2340:714:8,doncaster-pilot-1:1997:2340,Swansea City,589,Richie Appleby,7,12,8,1,19,8,0,7,4,1,2,1,0,1,2,0,86
+doncaster-pilot-1:1997:2340:714:9,doncaster-pilot-1:1997:2340,Swansea City,1692,Robert King,7,6,3,0,10,8,0,12,5,1,3,1,0,0,2,0,78
+doncaster-pilot-1:1997:2340:714:10,doncaster-pilot-1:1997:2340,Swansea City,4015,Kwame Ampadu,7,4,2,0,13,7,1,9,6,0,1,0,0,0,0,0,81
+doncaster-pilot-1:1997:2340:714:11,doncaster-pilot-1:1997:2340,Swansea City,4837,Dave O'Gorman,7,1,1,1,4,2,0,5,2,0,1,0,0,0,0,0,91
+doncaster-pilot-1:1997:2340:714:13,doncaster-pilot-1:1997:2340,Swansea City,4783,Christian Edwards,8,6,4,0,2,1,0,3,1,0,3,1,1,0,0,0,94
