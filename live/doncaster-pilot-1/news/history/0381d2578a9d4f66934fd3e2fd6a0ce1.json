@@ -1,0 +1,10 @@
+{
+  "event_id": "0381d2578a9d4f66934fd3e2fd6a0ce1",
+  "observed_at_utc": "2026-12-30T10:10:51.352601+00:00",
+  "heading": "Approach For Gore",
+  "message": "Brentford's £190,000 offer for Ian Gore of Doncaster Rovers has been accepted.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

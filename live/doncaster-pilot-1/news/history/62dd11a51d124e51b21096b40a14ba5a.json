@@ -1,0 +1,15 @@
+{
+  "event_id": "62dd11a51d124e51b21096b40a14ba5a",
+  "observed_at_utc": "2026-12-30T10:10:54.136739+00:00",
+  "heading": "Gore Agrees To Rotherham",
+  "message": "Ian Gore has agreed to join Rotherham United. Rotherham United must pay £190,000 to complete the deal. >Go ahead and complete the deal?",
+  "source": "decision",
+  "operator_confirmed": false,
+  "game_date": "1998-02-23",
+  "date_note": "Game date from the matching rendered heading.",
+  "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
+  "automatic_decision": true,
+  "requires_manager_decision": true,
+  "decision_type": "transfer_agreement",
+  "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
+}

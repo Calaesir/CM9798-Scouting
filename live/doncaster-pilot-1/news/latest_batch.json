@@ -3,47 +3,29 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "59dbd10c1b1d4cbf86e318fa3c6fb2a7",
-      "observed_at_utc": "2026-12-30T10:09:09.976125+00:00",
+      "event_id": "0381d2578a9d4f66934fd3e2fd6a0ce1",
+      "observed_at_utc": "2026-12-30T10:10:51.352601+00:00",
       "heading": "Approach For Gore",
-      "message": "Rotherham United's £190,000 offer for Ian Gore of Doncaster Rovers has been accepted.",
+      "message": "Brentford's £190,000 offer for Ian Gore of Doncaster Rovers has been accepted.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "31b30661e74e4aa5918d7e3b5a299cf2",
-      "observed_at_utc": "2026-12-30T10:09:11.354816+00:00",
-      "heading": "Approach For Gore",
-      "message": "Brentford made an offer for Ian Gore. >Please accept or refuse the offer.\nCash Offering: £190k\nAvailable actions: Accept Offer or Refuse Offer (Consider is no longer available).",
+      "event_id": "62dd11a51d124e51b21096b40a14ba5a",
+      "observed_at_utc": "2026-12-30T10:10:54.136739+00:00",
+      "heading": "Gore Agrees To Rotherham",
+      "message": "Ian Gore has agreed to join Rotherham United. Rotherham United must pay £190,000 to complete the deal. >Go ahead and complete the deal?",
       "source": "decision",
       "operator_confirmed": false,
       "game_date": "1998-02-23",
-      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "date_note": "Game date from the matching rendered heading.",
       "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
       "automatic_decision": true,
       "requires_manager_decision": true,
-      "decision_type": "transfer_offer",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
-      "transfer_offer": {
-        "cash_offer_display": "£190k",
-        "cash_offer_gbp": 190000,
-        "game_date": "1998-02-23",
-        "cash_offer_source": "stable heading-linked rendered game screen",
-        "exchange_terms_status": "not decoded",
-        "offer_stage": "final_accept_or_refuse",
-        "available_actions": [
-          "Accept Offer",
-          "Refuse Offer"
-        ]
-      },
-      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero.",
-      "offer_stage": "final_accept_or_refuse",
-      "available_actions": [
-        "Accept Offer",
-        "Refuse Offer"
-      ]
+      "decision_type": "transfer_agreement",
+      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
     }
   ],
   "limitations": [
