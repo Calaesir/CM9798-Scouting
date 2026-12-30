@@ -3,19 +3,14 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "03f6ca3c2e1042679de6db1b9b2fa483",
-      "observed_at_utc": "2026-12-30T23:06:13.922924+00:00",
-      "heading": "Simpson Agrees To Doncaster",
-      "message": "Robert Simpson has agreed to join Doncaster Rovers. Doncaster Rovers must pay £300,000 to complete the deal. >Go ahead and complete the deal?",
-      "source": "decision",
+      "event_id": "f2c0ed560cba4ebc8ac2caa76facf3df",
+      "observed_at_utc": "2026-12-30T23:06:16.083492+00:00",
+      "heading": "Robert Simpson Signs",
+      "message": "Doncaster Rovers have signed Robert Simpson for a club record fee of £300,000 from Portsmouth.",
+      "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date.",
-      "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
-      "automatic_decision": true,
-      "requires_manager_decision": true,
-      "decision_type": "transfer_agreement",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [
