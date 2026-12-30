@@ -1,0 +1,10 @@
+{
+  "event_id": "b062eeac961243dda3f095bee9525d88",
+  "observed_at_utc": "2026-12-30T06:03:22.899881+00:00",
+  "heading": "Stevenson Agrees To Doncaster",
+  "message": "Matthew Stevenson has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

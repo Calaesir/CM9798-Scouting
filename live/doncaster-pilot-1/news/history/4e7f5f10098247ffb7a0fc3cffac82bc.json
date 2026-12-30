@@ -1,0 +1,10 @@
+{
+  "event_id": "4e7f5f10098247ffb7a0fc3cffac82bc",
+  "observed_at_utc": "2026-12-30T06:03:16.256769+00:00",
+  "heading": "Turnbull Injured",
+  "message": "Jonathan Turnbull will be out for about a month with fractured ribs sustained during training today.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

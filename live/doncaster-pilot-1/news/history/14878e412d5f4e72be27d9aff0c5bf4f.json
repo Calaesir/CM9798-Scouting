@@ -1,0 +1,10 @@
+{
+  "event_id": "14878e412d5f4e72be27d9aff0c5bf4f",
+  "observed_at_utc": "2026-12-30T06:03:18.521251+00:00",
+  "heading": "Birch Rejects",
+  "message": "Mark Birch has rejected the move to Doncaster. He stays on a free transfer.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
