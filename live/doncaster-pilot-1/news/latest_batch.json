@@ -3,19 +3,14 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "380f8886f78947e485a3c43070e419a2",
-      "observed_at_utc": "2026-12-30T23:02:55.364132+00:00",
-      "heading": "Knarvik Agrees To Doncaster",
-      "message": "Tommy Knarvik has agreed to join Doncaster Rovers. Doncaster Rovers must pay £61,000 to complete the deal. >Go ahead and complete the deal?",
-      "source": "decision",
+      "event_id": "ba38b3be915b46e787ee6eafbb1cb28a",
+      "observed_at_utc": "2026-12-30T23:03:04.876805+00:00",
+      "heading": "Tommy Knarvik Signs",
+      "message": "Doncaster Rovers have signed current Norwegian Under 21 star Tommy Knarvik for a fee of £61,000 from Leeds United.",
+      "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date.",
-      "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
-      "automatic_decision": true,
-      "requires_manager_decision": true,
-      "decision_type": "transfer_agreement",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
+      "date_note": "Capture time is real-world UTC, not the game date."
     }
   ],
   "limitations": [
