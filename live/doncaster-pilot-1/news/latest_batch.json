@@ -3,20 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "c173c48ec8ae449ebbedd60643ed5cf5",
-      "observed_at_utc": "2026-12-30T18:30:44.441966+00:00",
-      "heading": "Approach For Norfolk",
-      "message": "Wimbledon's £825,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "1dcd714476fe4b779455ca9ea2555530",
-      "observed_at_utc": "2026-12-30T18:30:58.713334+00:00",
-      "heading": "Norfolk Agrees To Wimbledon",
-      "message": "Lee Norfolk has agreed to join Wimbledon. The tribunal sets the fee at £850,000.",
+      "event_id": "1f7b440200c8472ba602b53c4c74c73d",
+      "observed_at_utc": "2026-12-30T18:31:09.846914+00:00",
+      "heading": "Lee Norfolk Signs",
+      "message": "Wimbledon have signed Lee Norfolk for a fee of £850,000 from Doncaster Rovers. Norfolk rejected the moves to Sheff Utd, Aberdeen and Huddersfield.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
