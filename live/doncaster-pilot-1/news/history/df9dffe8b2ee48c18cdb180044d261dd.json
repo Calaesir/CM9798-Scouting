@@ -1,0 +1,10 @@
+{
+  "event_id": "df9dffe8b2ee48c18cdb180044d261dd",
+  "observed_at_utc": "2026-12-30T18:28:37.843895+00:00",
+  "heading": "Approach For Norfolk",
+  "message": "Aberdeen's £825,000 offer for Lee Norfolk of Doncaster Rovers has been refused.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

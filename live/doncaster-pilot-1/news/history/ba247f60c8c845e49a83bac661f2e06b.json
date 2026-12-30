@@ -1,0 +1,23 @@
+{
+  "event_id": "ba247f60c8c845e49a83bac661f2e06b",
+  "observed_at_utc": "2026-12-30T18:28:45.424836+00:00",
+  "heading": "Approach For Whyte",
+  "message": "Bury have made an offer for David Whyte.\nCash Offering: £350k",
+  "source": "decision",
+  "operator_confirmed": false,
+  "game_date": "1998-03-25",
+  "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+  "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
+  "automatic_decision": true,
+  "requires_manager_decision": true,
+  "decision_type": "transfer_offer",
+  "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
+  "transfer_offer": {
+    "cash_offer_display": "£350k",
+    "cash_offer_gbp": 350000,
+    "game_date": "1998-03-25",
+    "cash_offer_source": "stable heading-linked rendered game screen",
+    "exchange_terms_status": "not decoded"
+  },
+  "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
+}
