@@ -3,39 +3,37 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "36e3cde19ce04586abd1ca00be8c68c2",
-      "observed_at_utc": "2026-12-30T18:31:35.802410+00:00",
-      "heading": "Whyte Agrees To Bury",
-      "message": "David Whyte has agreed to join Bury. The tribunal sets the fee at £350,000.",
+      "event_id": "e42ad32fdb3d4eefb7d29d0b1eb96a53",
+      "observed_at_utc": "2026-12-30T18:33:14.951686+00:00",
+      "heading": "Ireland Told To Stay",
+      "message": "Simon Ireland has been told to stay at Doncaster.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "af125f10f0214efb961e34e7e0806ab2",
-      "observed_at_utc": "2026-12-30T18:31:38.324975+00:00",
-      "heading": "David Whyte Signs",
-      "message": "Bury have signed David Whyte for a fee of £350,000 from Doncaster Rovers.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "d3b3769ff1c34b8990904f8bbf5445a4",
-      "observed_at_utc": "2026-12-30T18:31:41.653359+00:00",
-      "heading": "Ireland Requests Move",
-      "message": "Simon Ireland has requested a transfer. He wants to move to a bigger club. >Place him on the transfer list?",
+      "event_id": "fdef1346a90d44b7a994e5ee81e96f31",
+      "observed_at_utc": "2026-12-30T18:33:29.015218+00:00",
+      "heading": "Approach For Ireland",
+      "message": "Barnet have made an offer for Simon Ireland.\nCash Offering: £475k",
       "source": "decision",
       "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date.",
+      "game_date": "1998-03-27",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
       "decision_capture_method": "automatically detected stable known decision screen; no operator confirmation",
       "automatic_decision": true,
       "requires_manager_decision": true,
-      "decision_type": "transfer_request",
-      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it."
+      "decision_type": "transfer_offer",
+      "verification_note": "Automatically detected known decision text; operator has not independently confirmed it.",
+      "transfer_offer": {
+        "cash_offer_display": "£475k",
+        "cash_offer_gbp": 475000,
+        "game_date": "1998-03-27",
+        "cash_offer_source": "stable heading-linked rendered game screen",
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [

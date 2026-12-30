@@ -1,0 +1,10 @@
+{
+  "event_id": "e42ad32fdb3d4eefb7d29d0b1eb96a53",
+  "observed_at_utc": "2026-12-30T18:33:14.951686+00:00",
+  "heading": "Ireland Told To Stay",
+  "message": "Simon Ireland has been told to stay at Doncaster.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
