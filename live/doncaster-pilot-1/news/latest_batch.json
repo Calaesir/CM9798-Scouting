@@ -3,32 +3,12 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "4e7f5f10098247ffb7a0fc3cffac82bc",
-      "observed_at_utc": "2026-12-30T06:03:16.256769+00:00",
-      "heading": "Turnbull Injured",
-      "message": "Jonathan Turnbull will be out for about a month with fractured ribs sustained during training today.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "14878e412d5f4e72be27d9aff0c5bf4f",
-      "observed_at_utc": "2026-12-30T06:03:18.521251+00:00",
-      "heading": "Birch Rejects",
-      "message": "Mark Birch has rejected the move to Doncaster. He stays on a free transfer.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "b062eeac961243dda3f095bee9525d88",
-      "observed_at_utc": "2026-12-30T06:03:22.899881+00:00",
+      "event_id": "fab5a85669cd4fbca41727986cb7b369",
+      "observed_at_utc": "2026-12-30T06:04:01.321071+00:00",
       "heading": "Stevenson Agrees To Doncaster",
       "message": "Matthew Stevenson has agreed to join Doncaster Rovers on a free transfer. >Go ahead and complete the deal?",
-      "source": "listener_observed",
-      "operator_confirmed": false,
+      "source": "decision",
+      "operator_confirmed": true,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     }
