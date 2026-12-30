@@ -3,18 +3,28 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "a083cdd005114834b5b903e79a6b62da",
-      "observed_at_utc": "2026-12-30T09:37:27.518329+00:00",
+      "event_id": "4450aaa1b740414fb7012da9c659681f",
+      "observed_at_utc": "2026-12-30T09:50:44.509844+00:00",
       "heading": "Approach For Gore",
-      "message": "Brentford's £190,000 offer for Ian Gore of Doncaster Rovers is under consideration. They will contact you soon for your decision.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
+      "message": "Rotherham United have made a new offer for Ian Gore.\nCash Offering: £190k",
+      "source": "decision",
+      "operator_confirmed": true,
+      "game_date": "1998-02-19",
+      "date_note": "Game date from the same rendered offer heading; capture timestamp is real-world UTC.",
+      "decision_capture_method": "operator confirmed separate memory heading and message strings; listener calibration unchanged",
+      "transfer_offer": {
+        "cash_offer_display": "£190k",
+        "cash_offer_gbp": 190000,
+        "game_date": "1998-02-19",
+        "cash_offer_source": "heading-linked rendered game screen",
+        "matching_render_copies": 1,
+        "exchange_terms_status": "not decoded"
+      },
+      "offer_note": "Cash amount is the displayed value; player exchanges and other terms are not decoded. Blank/unconfirmed does not mean zero."
     }
   ],
   "limitations": [
     "Listener-observed news is provisional; verify on-screen if action is needed.",
-    "Passive news uses calibrated positions. A confirmed rendered transfer-offer field may include the displayed game date."
+    "Known stable decision prompts are uploaded immediately; auto-detected decisions are explicitly not operator-confirmed. Passive news uses calibrated positions."
   ]
 }
