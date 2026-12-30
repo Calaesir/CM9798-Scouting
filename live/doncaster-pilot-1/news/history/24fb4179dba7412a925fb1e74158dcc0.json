@@ -1,0 +1,10 @@
+{
+  "event_id": "24fb4179dba7412a925fb1e74158dcc0",
+  "observed_at_utc": "2026-12-30T07:06:33.578691+00:00",
+  "heading": "Kovacevic Rejects",
+  "message": "Goran Kovacevic has rejected the move to Cosenza. He stays on a free transfer.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

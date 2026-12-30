@@ -3,20 +3,30 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "50acb5d944414a32bdeea6583bcf7455",
-      "observed_at_utc": "2026-12-30T07:02:38.068667+00:00",
-      "heading": "Crossley Injured",
-      "message": "Matthew Crossley will be out for a few days with bruised ribs sustained during today's match.",
+      "event_id": "24fb4179dba7412a925fb1e74158dcc0",
+      "observed_at_utc": "2026-12-30T07:06:33.578691+00:00",
+      "heading": "Kovacevic Rejects",
+      "message": "Goran Kovacevic has rejected the move to Cosenza. He stays on a free transfer.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     },
     {
-      "event_id": "a9a7608329cd4da1af003747abd7487d",
-      "observed_at_utc": "2026-12-30T07:02:47.926246+00:00",
-      "heading": "Mark McGhee Sacked",
-      "message": "Mark McGhee has been sacked as manager of Wolverhampton Wanderers. Wolves are now looking for a new manager.",
+      "event_id": "14f2b5b76af8464e9f0e6b3c6ea4f805",
+      "observed_at_utc": "2026-12-30T07:06:35.192407+00:00",
+      "heading": "Crossley Returns",
+      "message": "Matthew Crossley has recovered from bruised ribs. His physical condition is currently at 79%.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "df068f4dedf84f52953568e5544321e4",
+      "observed_at_utc": "2026-12-30T07:06:38.020823+00:00",
+      "heading": "Esdaille Injured",
+      "message": "Darren Esdaille will be out for a couple of weeks with a back strain sustained during training today.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,

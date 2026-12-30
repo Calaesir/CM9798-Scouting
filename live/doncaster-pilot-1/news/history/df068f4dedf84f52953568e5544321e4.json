@@ -1,0 +1,10 @@
+{
+  "event_id": "df068f4dedf84f52953568e5544321e4",
+  "observed_at_utc": "2026-12-30T07:06:38.020823+00:00",
+  "heading": "Esdaille Injured",
+  "message": "Darren Esdaille will be out for a couple of weeks with a back strain sustained during training today.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
