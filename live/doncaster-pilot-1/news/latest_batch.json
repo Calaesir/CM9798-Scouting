@@ -3,10 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "13e16c4608c94fd3a8beda3b44f4a48b",
-      "observed_at_utc": "2026-12-31T06:29:14.367700+00:00",
-      "heading": "Simpson Injured",
-      "message": "Robert Simpson will be out for a few days with a sprained wrist sustained during training today.",
+      "event_id": "8220309b09d74a358022075d0436d862",
+      "observed_at_utc": "2026-12-31T06:29:32.782026+00:00",
+      "heading": "Simpson Returns",
+      "message": "Robert Simpson has recovered from a sprained wrist. His physical condition is currently at 93%.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,
