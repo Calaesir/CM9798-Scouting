@@ -3,30 +3,10 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "d62542999cff493da1f3ed50528a6cc7",
-      "observed_at_utc": "2026-12-31T06:46:00.883276+00:00",
-      "heading": "Crossley Injured",
-      "message": "Matthew Crossley will be out for about six weeks with broken ribs sustained during today's match.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "56688a35d28540eda72b649c416e84b3",
-      "observed_at_utc": "2026-12-31T06:46:02.517154+00:00",
-      "heading": "Cunningham Returns",
-      "message": "Daniel Cunningham has returned from his suspension from domestic competition.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
-      "game_date": null,
-      "date_note": "Capture time is real-world UTC, not the game date."
-    },
-    {
-      "event_id": "f82d5aa227ec4702b292c292ab42db40",
-      "observed_at_utc": "2026-12-31T06:46:04.033814+00:00",
-      "heading": "Sheerin Injured",
-      "message": "Joe Sheerin will be out for a couple of months with a broken cheekbone sustained during today's match.",
+      "event_id": "e028626f46a4457fa56e1dbb80f83d0d",
+      "observed_at_utc": "2026-12-31T06:51:35.335522+00:00",
+      "heading": "George Injured",
+      "message": "Daniel George will be out for about a month with a broken cheekbone sustained during today's match.",
       "source": "listener_observed",
       "operator_confirmed": false,
       "game_date": null,

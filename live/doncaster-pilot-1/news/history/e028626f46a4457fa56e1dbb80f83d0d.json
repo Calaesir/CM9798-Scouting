@@ -1,0 +1,10 @@
+{
+  "event_id": "e028626f46a4457fa56e1dbb80f83d0d",
+  "observed_at_utc": "2026-12-31T06:51:35.335522+00:00",
+  "heading": "George Injured",
+  "message": "Daniel George will be out for about a month with a broken cheekbone sustained during today's match.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
