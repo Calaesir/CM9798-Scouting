@@ -3,12 +3,12 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "d459c0a9052b4b608fa9fcaeeb672ce5",
-      "observed_at_utc": "2026-12-31T06:35:21.276654+00:00",
-      "heading": "Cunningham Suspended",
-      "message": "Daniel Cunningham will be suspended from domestic competition for one match after reaching 21 disciplinary points. The ban takes effect on the 2nd of May.",
-      "source": "listener_observed",
-      "operator_confirmed": false,
+      "event_id": "15a1aef7f2344d1c96b63ae4ce7b70aa",
+      "observed_at_utc": "2026-12-31T06:40:41.014715+00:00",
+      "heading": "Ireland Requests Move",
+      "message": "Simon Ireland has requested a transfer. He wants to move to a bigger club. >Place him on the transfer list?",
+      "source": "decision",
+      "operator_confirmed": true,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     }
