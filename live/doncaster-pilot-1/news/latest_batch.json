@@ -3,12 +3,22 @@
   "run": "doncaster-pilot-1",
   "events": [
     {
-      "event_id": "15a1aef7f2344d1c96b63ae4ce7b70aa",
-      "observed_at_utc": "2026-12-31T06:40:41.014715+00:00",
-      "heading": "Ireland Requests Move",
-      "message": "Simon Ireland has requested a transfer. He wants to move to a bigger club. >Place him on the transfer list?",
-      "source": "decision",
-      "operator_confirmed": true,
+      "event_id": "c03978d8ae1b42bd9fe8a718149c8af6",
+      "observed_at_utc": "2026-12-31T06:41:15.157746+00:00",
+      "heading": "Overall Performance",
+      "message": "The Doncaster Rovers directors are very pleased with your overall performance as manager. Keep up the good work! Our current financial position is excellent. However in the last month we made a loss of £79,596.",
+      "source": "board_confidence",
+      "operator_confirmed": false,
+      "game_date": null,
+      "date_note": "Capture time is real-world UTC, not the game date."
+    },
+    {
+      "event_id": "2ac930c7edf64a4eb01cf4ec3507273b",
+      "observed_at_utc": "2026-12-31T06:41:18.132645+00:00",
+      "heading": "Hyslop Injured",
+      "message": "Christian Hyslop will be out for about a week with a bruised shin sustained during training today.",
+      "source": "listener_observed",
+      "operator_confirmed": false,
       "game_date": null,
       "date_note": "Capture time is real-world UTC, not the game date."
     }
