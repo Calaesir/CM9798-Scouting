@@ -1,0 +1,10 @@
+{
+  "event_id": "246b0063eb704f50a73a922cdd03efba",
+  "observed_at_utc": "2026-12-31T06:57:04.986466+00:00",
+  "heading": "Kevin Cullis Sacked",
+  "message": "Kevin Cullis has been sacked as manager of Oxford United. Oxford are now looking for a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
