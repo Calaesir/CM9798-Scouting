@@ -1,0 +1,10 @@
+{
+  "event_id": "7b6be59fcc784923a2900c5e15bed1ca",
+  "observed_at_utc": "2026-12-31T06:52:31.213051+00:00",
+  "heading": "Hyslop Returns",
+  "message": "Christian Hyslop has recovered from a bruised shin. His physical condition is currently at 87%.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

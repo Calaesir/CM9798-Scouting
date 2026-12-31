@@ -1,0 +1,10 @@
+{
+  "event_id": "ee9508578766412dbc7c8c74917be1f3",
+  "observed_at_utc": "2026-12-31T06:52:35.926406+00:00",
+  "heading": "Jimmy Nicholl Appointed",
+  "message": "The Southport directors have appointed Jimmy Nicholl as the new manager. As a result, Rotherham United now require a new manager.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
