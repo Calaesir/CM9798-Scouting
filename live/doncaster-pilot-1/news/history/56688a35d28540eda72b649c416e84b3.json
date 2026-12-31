@@ -1,0 +1,10 @@
+{
+  "event_id": "56688a35d28540eda72b649c416e84b3",
+  "observed_at_utc": "2026-12-31T06:46:02.517154+00:00",
+  "heading": "Cunningham Returns",
+  "message": "Daniel Cunningham has returned from his suspension from domestic competition.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}

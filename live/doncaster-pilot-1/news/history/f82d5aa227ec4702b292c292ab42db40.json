@@ -1,0 +1,10 @@
+{
+  "event_id": "f82d5aa227ec4702b292c292ab42db40",
+  "observed_at_utc": "2026-12-31T06:46:04.033814+00:00",
+  "heading": "Sheerin Injured",
+  "message": "Joe Sheerin will be out for a couple of months with a broken cheekbone sustained during today's match.",
+  "source": "listener_observed",
+  "operator_confirmed": false,
+  "game_date": null,
+  "date_note": "Capture time is real-world UTC, not the game date."
+}
