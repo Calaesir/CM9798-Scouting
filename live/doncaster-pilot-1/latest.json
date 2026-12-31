@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "capture_id": "20261231T065552_404600Z_1c7565",
-  "captured_at_utc": "2026-12-31T06:55:52.404600+00:00",
+  "capture_id": "20261231T065708_571814Z_4f34bd",
+  "captured_at_utc": "2026-12-31T06:57:08.571814+00:00",
   "fixture": {
     "date": "1998-05-09",
     "home_id": 615,
@@ -786,27 +786,26 @@
     "record_kind": "live",
     "active_candidate_count": 1,
     "selected_candidate": 1,
-    "selected_record_sha256": "113e3b7cf585f1cea5ea2c036e36a41b3a6d3e0981ab42051fc0b4ab7aefb134"
+    "selected_record_sha256": "66285dc28d86fa93eb612d31ef1f59e74366ff7f7f791bfbcdadf6f551a251a4"
   },
-  "minute": 45,
-  "phase": "HT",
-  "is_halftime": true,
-  "match_clock_decoded": true,
+  "minute": null,
+  "phase": null,
+  "is_halftime": null,
+  "match_clock_decoded": false,
   "match_clock": {
-    "status": "observed",
+    "status": "unknown",
     "stadium": "Ninian Park",
-    "matching_copies": 2,
-    "labels": [
-      "Half Time"
-    ],
-    "minute": 45,
-    "phase": "HT",
-    "is_halftime": true,
-    "minute_source": "Half Time display; minute 45 is conventional, not a numeric clock reading",
-    "rendered_fixture_date_matches": 1,
-    "source": "expected stadium match-screen text; read-only memory scan"
+    "matching_copies": 0,
+    "labels": [],
+    "minute": null,
+    "phase": null,
+    "is_halftime": null,
+    "minute_source": null,
+    "rendered_fixture_date_matches": 0,
+    "source": "expected stadium match-screen text; read-only memory scan",
+    "reason": "No supported clock text matched the expected stadium."
   },
-  "stop_reason": "HT",
+  "stop_reason": null,
   "pending_managed_club_injuries": [],
   "managed_club_red_cards": [],
   "clock_incident_source": "Match clock from stable stadium-anchored display text when observed; injury and dismissal status and incident minute decoded separately. Dismissal status 3 validated by operator-labelled Walker example.",
